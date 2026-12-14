@@ -1,0 +1,21 @@
+{
+  "source": "mMARCO-French V2 training split only",
+  "training_examples": 16000,
+  "validation_examples": 2000,
+  "vocab_size": 8000,
+  "pad_id": 0,
+  "unk_id": 1,
+  "max_length_for_future_encoder": 128,
+  "train": {
+    "texts": 48000,
+    "mean_tokens_per_text": 73.87,
+    "unknown_token_pct": 0.0,
+    "texts_over_128_pct": 16.31
+  },
+  "validation": {
+    "texts": 6000,
+    "mean_tokens_per_text": 75.14,
+    "unknown_token_pct": 0.0,
+    "texts_over_128_pct": 16.63
+  }
+}

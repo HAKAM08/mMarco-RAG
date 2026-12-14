@@ -1,0 +1,149 @@
+{
+  "dataset": "spark-synthetic-pdf-v1",
+  "execution_status": "passed",
+  "runtime_version": "0.35.1",
+  "model_resident_before": false,
+  "loaded_model": {
+    "name": "qwen2.5:3b",
+    "model": "qwen2.5:3b",
+    "size": 2164166490,
+    "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen2",
+      "families": [
+        "qwen2"
+      ],
+      "parameter_size": "3.1B",
+      "quantization_level": "Q4_K_M"
+    },
+    "expires_at": "2026-12-07T15:39:17.5951244+01:00",
+    "size_vram": 0,
+    "context_length": 4096
+  },
+  "health": {
+    "status": "available",
+    "available": true,
+    "provider": "ollama",
+    "model": "qwen2.5:3b"
+  },
+  "settings": {
+    "provider": "ollama",
+    "model": "qwen2.5:3b",
+    "timeout_seconds": 180,
+    "connect_seconds": 2,
+    "context_window": 4096,
+    "max_output_tokens": 384,
+    "temperature": 0.1,
+    "evidence_budget": 2400,
+    "max_passages": 5
+  },
+  "upload": {
+    "document_id": "bfe93612e34338c8e06094176cb608a3c1bdf625887092ee126b31c71fee793c",
+    "filename": "spark-synthetique.pdf",
+    "pages_with_text": 2,
+    "chunks": 2,
+    "embedding_dimensions": 128,
+    "generation_id": "08c66020251348999833eb915a84f146",
+    "embedding_space_id": "dcaba3359a50e93e9b55b3ef7106cc57575ccd0e13a3ca2ce607918c13f5b880"
+  },
+  "retrieval": {
+    "mode": "bm25",
+    "top_k": 10
+  },
+  "cases": [
+    {
+      "http_status": 200,
+      "response": {
+        "answer_id": "93ad3a09-b8dd-4e25-82d8-c1e936dab6b3",
+        "question": "Quel composant de Spark permet de traiter les données en temps réel ?",
+        "status": "answered",
+        "answer": "Spark Structured Streaming [S1]",
+        "reason": null,
+        "citations": [
+          {
+            "citation_id": "S1",
+            "document_id": "bfe93612e34338c8e06094176cb608a3c1bdf625887092ee126b31c71fee793c",
+            "generation_id": "08c66020251348999833eb915a84f146",
+            "chunk_id": "bfe93612e34338c8e06094176cb608a3c1bdf625887092ee126b31c71fee793c:p2:c0",
+            "filename": "spark-synthetique.pdf",
+            "page": 2,
+            "extraction_method": "pdf_text",
+            "supporting_excerpt": "Spark Structured Streaming permet de traiter les données en temps réel.",
+            "truncated": false
+          }
+        ],
+        "retrieval": {
+          "requested_mode": "bm25",
+          "effective_mode": "bm25",
+          "top_k": 10,
+          "candidate_count": 2,
+          "context_passage_count": 2,
+          "fallback_reason": null,
+          "omitted_ranks": {},
+          "truncated_ranks": [],
+          "estimated_input_tokens": 1362
+        },
+        "generation": {
+          "provider": "ollama",
+          "model": "qwen2.5:3b",
+          "prompt_version": "fr-grounded-v2",
+          "duration_ms": 16780.64,
+          "input_tokens": 290,
+          "output_tokens": 13,
+          "model_load_ms": 5654.051,
+          "tokens_per_second": 8.794
+        },
+        "timings": {
+          "snapshot_ms": 9.043,
+          "retrieval_ms": 0.648,
+          "context_ms": 0.168,
+          "parsing_ms": 0.06,
+          "citation_validation_ms": 0.665,
+          "total_ms": 16791.74
+        }
+      }
+    },
+    {
+      "http_status": 200,
+      "response": {
+        "answer_id": "64846fa5-333b-4e0a-94f4-950a7d38a34b",
+        "question": "Quel est le budget annuel en euros du projet Spark ?",
+        "status": "insufficient_evidence",
+        "answer": "Les passages consultés ne suffisent pas pour répondre de manière fiable à cette question.",
+        "reason": "model_abstained",
+        "citations": [],
+        "retrieval": {
+          "requested_mode": "bm25",
+          "effective_mode": "bm25",
+          "top_k": 10,
+          "candidate_count": 2,
+          "context_passage_count": 2,
+          "fallback_reason": null,
+          "omitted_ranks": {},
+          "truncated_ranks": [],
+          "estimated_input_tokens": 1343
+        },
+        "generation": {
+          "provider": "ollama",
+          "model": "qwen2.5:3b",
+          "prompt_version": "fr-grounded-v2",
+          "duration_ms": 3906.826,
+          "input_tokens": 286,
+          "output_tokens": 5,
+          "model_load_ms": 8.091,
+          "tokens_per_second": 10.223
+        },
+        "timings": {
+          "snapshot_ms": 1.525,
+          "retrieval_ms": 0.19,
+          "context_ms": 0.163,
+          "parsing_ms": 0.041,
+          "citation_validation_ms": 0.01,
+          "total_ms": 3909.04
+        }
+      }
+    }
+  ]
+}

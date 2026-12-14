@@ -1,0 +1,332 @@
+{
+  "queries": 1717,
+  "passages": 2923,
+  "profiles": {
+    "v3-control": {
+      "cold_seconds": 0.05516769999985627,
+      "passages_per_second": 757.8612941672984
+    },
+    "v7-bigru": {
+      "cold_seconds": 1.1957320000001346,
+      "passages_per_second": 747.7334378131292
+    },
+    "v7-compact": {
+      "cold_seconds": 1.3239229999999225,
+      "passages_per_second": 587.467097923409
+    }
+  },
+  "ranked": {
+    "L0": {
+      "median_ms": 4.802100000233622,
+      "p95_ms": 9.676439999930144,
+      "Recall@1": 0.6436,
+      "Recall@3": 0.8108,
+      "Recall@5": 0.8589,
+      "Recall@10": 0.8924,
+      "MRR@10": 0.7384,
+      "nDCG@10": 0.7756,
+      "Hit@5": 0.8602
+    },
+    "L1": {
+      "median_ms": 5.040800000188028,
+      "p95_ms": 9.496879999915103,
+      "Recall@1": 0.6552,
+      "Recall@3": 0.826,
+      "Recall@5": 0.8682,
+      "Recall@10": 0.9069,
+      "MRR@10": 0.7518,
+      "nDCG@10": 0.7893,
+      "Hit@5": 0.8695
+    },
+    "v3-control": {
+      "median_ms": 2.1581000005426176,
+      "p95_ms": 3.8511200002176302,
+      "Recall@1": 0.1685,
+      "Recall@3": 0.2486,
+      "Recall@5": 0.2957,
+      "Recall@10": 0.3533,
+      "MRR@10": 0.223,
+      "nDCG@10": 0.2531,
+      "Hit@5": 0.2982
+    },
+    "v7-bigru": {
+      "median_ms": 2.219599999534694,
+      "p95_ms": 3.870580000057088,
+      "Recall@1": 0.241,
+      "Recall@3": 0.3746,
+      "Recall@5": 0.424,
+      "Recall@10": 0.4974,
+      "MRR@10": 0.3231,
+      "nDCG@10": 0.364,
+      "Hit@5": 0.4257
+    },
+    "v7-compact": {
+      "median_ms": 1.7643999999563675,
+      "p95_ms": 2.7819000001727545,
+      "Recall@1": 0.2961,
+      "Recall@3": 0.4134,
+      "Recall@5": 0.4752,
+      "Recall@10": 0.5413,
+      "MRR@10": 0.3727,
+      "nDCG@10": 0.4124,
+      "Hit@5": 0.477
+    },
+    "L0+v7-bigru:0.5": {
+      "median_ms": 7.578100000046106,
+      "p95_ms": 12.920179999400702,
+      "Recall@1": 0.4914,
+      "Recall@3": 0.7387,
+      "Recall@5": 0.8217,
+      "Recall@10": 0.8934,
+      "MRR@10": 0.6342,
+      "nDCG@10": 0.6968,
+      "Hit@5": 0.8235
+    },
+    "L0+v7-bigru:0.85": {
+      "median_ms": 7.530400000177906,
+      "p95_ms": 12.841479999497086,
+      "Recall@1": 0.6305,
+      "Recall@3": 0.8176,
+      "Recall@5": 0.8647,
+      "Recall@10": 0.897,
+      "MRR@10": 0.7344,
+      "nDCG@10": 0.7738,
+      "Hit@5": 0.866
+    },
+    "L0+v7-bigru:0.95": {
+      "median_ms": 7.529999999405845,
+      "p95_ms": 12.917479999850908,
+      "Recall@1": 0.6436,
+      "Recall@3": 0.8108,
+      "Recall@5": 0.8583,
+      "Recall@10": 0.8941,
+      "MRR@10": 0.7388,
+      "nDCG@10": 0.7763,
+      "Hit@5": 0.8596
+    },
+    "L0+v7-bigru:lexical_first": {
+      "median_ms": 7.388799999716866,
+      "p95_ms": 12.656399999195852,
+      "Recall@1": 0.6436,
+      "Recall@3": 0.8108,
+      "Recall@5": 0.8589,
+      "Recall@10": 0.8868,
+      "MRR@10": 0.738,
+      "nDCG@10": 0.7741,
+      "Hit@5": 0.8602
+    },
+    "L0+v7-compact:0.5": {
+      "median_ms": 6.928200000402285,
+      "p95_ms": 12.230060000001684,
+      "Recall@1": 0.5199,
+      "Recall@3": 0.7618,
+      "Recall@5": 0.8322,
+      "Recall@10": 0.8941,
+      "MRR@10": 0.6538,
+      "nDCG@10": 0.7119,
+      "Hit@5": 0.8346
+    },
+    "L0+v7-compact:0.85": {
+      "median_ms": 6.910700000389625,
+      "p95_ms": 12.214339999991353,
+      "Recall@1": 0.6494,
+      "Recall@3": 0.8204,
+      "Recall@5": 0.8659,
+      "Recall@10": 0.8993,
+      "MRR@10": 0.7459,
+      "nDCG@10": 0.783,
+      "Hit@5": 0.8672
+    },
+    "L0+v7-compact:0.95": {
+      "median_ms": 6.907099999807542,
+      "p95_ms": 12.214000000312806,
+      "Recall@1": 0.6436,
+      "Recall@3": 0.8108,
+      "Recall@5": 0.86,
+      "Recall@10": 0.8947,
+      "MRR@10": 0.7388,
+      "nDCG@10": 0.7764,
+      "Hit@5": 0.8614
+    },
+    "L0+v7-compact:lexical_first": {
+      "median_ms": 6.749600000148348,
+      "p95_ms": 12.03053999970507,
+      "Recall@1": 0.6436,
+      "Recall@3": 0.8108,
+      "Recall@5": 0.8589,
+      "Recall@10": 0.8909,
+      "MRR@10": 0.7386,
+      "nDCG@10": 0.7754,
+      "Hit@5": 0.8602
+    },
+    "L1+v7-bigru:0.5": {
+      "median_ms": 7.659900000362541,
+      "p95_ms": 12.584279999737188,
+      "Recall@1": 0.4972,
+      "Recall@3": 0.7471,
+      "Recall@5": 0.8339,
+      "Recall@10": 0.8981,
+      "MRR@10": 0.6396,
+      "nDCG@10": 0.7022,
+      "Hit@5": 0.8358
+    },
+    "L1+v7-bigru:0.85": {
+      "median_ms": 7.654799999727402,
+      "p95_ms": 12.608139999429113,
+      "Recall@1": 0.6421,
+      "Recall@3": 0.8329,
+      "Recall@5": 0.8728,
+      "Recall@10": 0.911,
+      "MRR@10": 0.7471,
+      "nDCG@10": 0.7868,
+      "Hit@5": 0.8742
+    },
+    "L1+v7-bigru:0.95": {
+      "median_ms": 7.651800000076037,
+      "p95_ms": 12.586339999961634,
+      "Recall@1": 0.6552,
+      "Recall@3": 0.826,
+      "Recall@5": 0.8682,
+      "Recall@10": 0.9075,
+      "MRR@10": 0.752,
+      "nDCG@10": 0.7896,
+      "Hit@5": 0.8695
+    },
+    "L1+v7-bigru:lexical_first": {
+      "median_ms": 7.497199999761506,
+      "p95_ms": 12.388739999641981,
+      "Recall@1": 0.6552,
+      "Recall@3": 0.826,
+      "Recall@5": 0.8682,
+      "Recall@10": 0.8932,
+      "MRR@10": 0.7502,
+      "nDCG@10": 0.785,
+      "Hit@5": 0.8695
+    },
+    "L1+v7-compact:0.5": {
+      "median_ms": 7.12359999988621,
+      "p95_ms": 11.811340000076594,
+      "Recall@1": 0.5283,
+      "Recall@3": 0.7705,
+      "Recall@5": 0.8452,
+      "Recall@10": 0.902,
+      "MRR@10": 0.6637,
+      "nDCG@10": 0.7214,
+      "Hit@5": 0.8474
+    },
+    "L1+v7-compact:0.85": {
+      "median_ms": 7.131599999866012,
+      "p95_ms": 11.797720000686237,
+      "Recall@1": 0.6605,
+      "Recall@3": 0.8379,
+      "Recall@5": 0.8769,
+      "Recall@10": 0.9098,
+      "MRR@10": 0.7578,
+      "nDCG@10": 0.7947,
+      "Hit@5": 0.8783
+    },
+    "L1+v7-compact:0.95": {
+      "median_ms": 7.115599999906408,
+      "p95_ms": 11.81969999997818,
+      "Recall@1": 0.6552,
+      "Recall@3": 0.826,
+      "Recall@5": 0.8699,
+      "Recall@10": 0.9081,
+      "MRR@10": 0.7521,
+      "nDCG@10": 0.7898,
+      "Hit@5": 0.8713
+    },
+    "L1+v7-compact:lexical_first": {
+      "median_ms": 6.986099999721773,
+      "p95_ms": 11.62481999972442,
+      "Recall@1": 0.6552,
+      "Recall@3": 0.826,
+      "Recall@5": 0.8682,
+      "Recall@10": 0.8944,
+      "MRR@10": 0.7503,
+      "nDCG@10": 0.7854,
+      "Hit@5": 0.8695
+    },
+    "adaptive:v7-bigru": {
+      "median_ms": 5.758100000093691,
+      "p95_ms": 11.348360000647498,
+      "Recall@1": 0.6436,
+      "Recall@3": 0.8108,
+      "Recall@5": 0.8589,
+      "Recall@10": 0.8935,
+      "MRR@10": 0.7386,
+      "nDCG@10": 0.776,
+      "Hit@5": 0.8602
+    },
+    "adaptive:v7-compact": {
+      "median_ms": 5.634699999518489,
+      "p95_ms": 11.051959999713288,
+      "Recall@1": 0.6436,
+      "Recall@3": 0.8108,
+      "Recall@5": 0.8594,
+      "Recall@10": 0.8929,
+      "MRR@10": 0.7386,
+      "nDCG@10": 0.7758,
+      "Hit@5": 0.8608
+    },
+    "all_branches": {
+      "median_ms": 9.614100000362669,
+      "p95_ms": 15.371020000748102,
+      "Recall@1": 0.6436,
+      "Recall@3": 0.8108,
+      "Recall@5": 0.8589,
+      "Recall@10": 0.8941,
+      "MRR@10": 0.7388,
+      "nDCG@10": 0.7763,
+      "Hit@5": 0.8602
+    }
+  },
+  "oracle_union_recall_at_depth_20_each": {
+    "L0+v7-bigru": 0.9421471558920599,
+    "L0+v7-compact": 0.9436031838477966,
+    "L1+v7-bigru": 0.9462240341681227,
+    "L1+v7-compact": 0.9459328285769754
+  },
+  "route_reasons": {
+    "lexical_coverage": 1330,
+    "low_lexical_coverage": 353,
+    "exact_term_signal": 33,
+    "few_lexical_candidates": 1
+  },
+  "exclusive_relevant_passages": {
+    "L0+v7-bigru:lexical_exclusive@5": 804,
+    "L0+v7-bigru:dense_exclusive@5": 47,
+    "L0+v7-compact:lexical_exclusive@5": 724,
+    "L0+v7-compact:dense_exclusive@5": 54,
+    "L1+v7-bigru:lexical_exclusive@5": 816,
+    "L1+v7-bigru:dense_exclusive@5": 43,
+    "L1+v7-compact:lexical_exclusive@5": 730,
+    "L1+v7-compact:dense_exclusive@5": 44
+  },
+  "peak_process_memory": {
+    "bytes": 440532992,
+    "method": "Windows peak working set for entire benchmark process"
+  },
+  "latency_note": "Hybrid sums warm branch and fusion times. Cold loads are measured separately.",
+  "fixture": {
+    "rows": 2000,
+    "unique_exact_queries": 1717,
+    "sampled_queries": 1717,
+    "repeated_query_rows": 283,
+    "repeated_passage_occurrences": 1077,
+    "exact_duplicate_triplet_rows": 0,
+    "candidate_count": 2923,
+    "positive_texts": 1729,
+    "negative_texts": 1209,
+    "texts_in_both_roles": 15,
+    "normalized_query_count": 1717,
+    "normalized_passage_count": 2923,
+    "queries_with_exact_label_conflicts": 0,
+    "multi_positive_queries": 19,
+    "sampled_multi_positive_queries": 19,
+    "ordered_corpus_sha256": "35750567626bf3a5e7ccdaf6654008907dd2cd2fdb5a658fbe6a727094a2de03",
+    "ordered_queries_sha256": "703a5643f971cc8c764c909a43b2a5bd0411100d399d5faec37348c875b7c3ed",
+    "qrels_sha256": "38d2015c016112f11991df012c9dfb37bb34d93dd21087ad6fb8068b71da2f74",
+    "passage_ids": "p + eight-digit zero-based index of lexicographically sorted exact text"
+  }
+}

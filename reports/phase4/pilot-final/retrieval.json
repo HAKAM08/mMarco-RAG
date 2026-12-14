@@ -1,0 +1,2950 @@
+{
+  "execution_status": "complete",
+  "source": "synthetic and draft labels",
+  "controlled_provider": "FakeProvider scripted claims",
+  "prompt_version": "fr-claims-v1",
+  "controlled_summary": {
+    "claim_citation_coverage": 1,
+    "citation_precision": 0.9736842105263158,
+    "citation_completeness": 0.925,
+    "abstention_precision": 0.8888888888888888,
+    "abstention_recall": 1,
+    "all_citation_identifiers_valid": true
+  },
+  "embedding_space": "dcaba3359a50e93e9b55b3ef7106cc57575ccd0e13a3ca2ce607918c13f5b880",
+  "checkpoint_sha256": "4392d79c9f93997313bc5c3a7f17a6492f5be41dfc106f2981a18caf8372182a",
+  "corpus_passages": 24,
+  "question_count": 48,
+  "summaries": {
+    "all": {
+      "BM25 L0": {
+        "1": 0.5,
+        "3": 0.9,
+        "5": 0.95,
+        "10": 0.975,
+        "20": 0.975
+      },
+      "BM25 L1": {
+        "1": 0.5,
+        "3": 0.9,
+        "5": 0.95,
+        "10": 0.975,
+        "20": 0.975
+      },
+      "V3 Control": {
+        "1": 0.3375,
+        "3": 0.65,
+        "5": 0.725,
+        "10": 0.85,
+        "20": 1.0
+      },
+      "RRF": {
+        "1": 0.5,
+        "3": 0.9,
+        "5": 0.95,
+        "10": 1.0,
+        "20": 1.0
+      }
+    },
+    "contradictory": {
+      "BM25 L0": {
+        "1": 0.0,
+        "3": 0.5,
+        "5": 1.0,
+        "10": 1.0,
+        "20": 1.0
+      },
+      "BM25 L1": {
+        "1": 0.0,
+        "3": 0.5,
+        "5": 1.0,
+        "10": 1.0,
+        "20": 1.0
+      },
+      "V3 Control": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.5,
+        "10": 1.0,
+        "20": 1.0
+      },
+      "RRF": {
+        "1": 0.0,
+        "3": 0.5,
+        "5": 1.0,
+        "10": 1.0,
+        "20": 1.0
+      }
+    },
+    "cross_language": {
+      "BM25 L0": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0,
+        "20": 1.0
+      },
+      "BM25 L1": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0,
+        "20": 1.0
+      },
+      "V3 Control": {
+        "1": 0.8333333333333334,
+        "3": 0.8333333333333334,
+        "5": 0.8333333333333334,
+        "10": 1.0,
+        "20": 1.0
+      },
+      "RRF": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0,
+        "20": 1.0
+      }
+    },
+    "french_paraphrase": {
+      "BM25 L0": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0,
+        "20": 1.0
+      },
+      "BM25 L1": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0,
+        "20": 1.0
+      },
+      "V3 Control": {
+        "1": 0.2857142857142857,
+        "3": 0.8571428571428571,
+        "5": 0.8571428571428571,
+        "10": 0.8571428571428571,
+        "20": 1.0
+      },
+      "RRF": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0,
+        "20": 1.0
+      }
+    },
+    "multiple_documents": {
+      "BM25 L0": {
+        "1": 0.25,
+        "3": 0.5,
+        "5": 0.75,
+        "10": 1.0,
+        "20": 1.0
+      },
+      "BM25 L1": {
+        "1": 0.25,
+        "3": 0.5,
+        "5": 0.75,
+        "10": 1.0,
+        "20": 1.0
+      },
+      "V3 Control": {
+        "1": 0.25,
+        "3": 0.25,
+        "5": 0.5,
+        "10": 0.75,
+        "20": 1.0
+      },
+      "RRF": {
+        "1": 0.25,
+        "3": 0.5,
+        "5": 0.75,
+        "10": 1.0,
+        "20": 1.0
+      }
+    },
+    "multiple_passages": {
+      "BM25 L0": {
+        "1": 0.35714285714285715,
+        "3": 0.9285714285714286,
+        "5": 0.9285714285714286,
+        "10": 1.0,
+        "20": 1.0
+      },
+      "BM25 L1": {
+        "1": 0.35714285714285715,
+        "3": 0.9285714285714286,
+        "5": 0.9285714285714286,
+        "10": 1.0,
+        "20": 1.0
+      },
+      "V3 Control": {
+        "1": 0.2857142857142857,
+        "3": 0.5,
+        "5": 0.7857142857142857,
+        "10": 0.9285714285714286,
+        "20": 1.0
+      },
+      "RRF": {
+        "1": 0.35714285714285715,
+        "3": 0.9285714285714286,
+        "5": 0.9285714285714286,
+        "10": 1.0,
+        "20": 1.0
+      }
+    },
+    "numerical": {
+      "BM25 L0": {
+        "1": 0.1111111111111111,
+        "3": 0.7777777777777778,
+        "5": 0.8888888888888888,
+        "10": 0.8888888888888888,
+        "20": 0.8888888888888888
+      },
+      "BM25 L1": {
+        "1": 0.1111111111111111,
+        "3": 0.7777777777777778,
+        "5": 0.8888888888888888,
+        "10": 0.8888888888888888,
+        "20": 0.8888888888888888
+      },
+      "V3 Control": {
+        "1": 0.2222222222222222,
+        "3": 0.4444444444444444,
+        "5": 0.4444444444444444,
+        "10": 0.6666666666666666,
+        "20": 1.0
+      },
+      "RRF": {
+        "1": 0.1111111111111111,
+        "3": 0.7777777777777778,
+        "5": 0.8888888888888888,
+        "10": 1.0,
+        "20": 1.0
+      }
+    },
+    "technical_exact": {
+      "BM25 L0": {
+        "1": 0.375,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0,
+        "20": 1.0
+      },
+      "BM25 L1": {
+        "1": 0.375,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0,
+        "20": 1.0
+      },
+      "V3 Control": {
+        "1": 0.25,
+        "3": 0.875,
+        "5": 0.875,
+        "10": 0.875,
+        "20": 1.0
+      },
+      "RRF": {
+        "1": 0.375,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0,
+        "20": 1.0
+      }
+    }
+  },
+  "cases": [
+    {
+      "question_id": "s1",
+      "category": "technical_exact",
+      "label_status": "synthetic",
+      "ranking_ms_excluding_encoding": 0.641,
+      "controlled": {
+        "http_status": 200,
+        "answerable": true,
+        "answer_status": "answered",
+        "citation_completeness": 1.0,
+        "citation_precision": 1,
+        "claim_citation_coverage": 1,
+        "citation_identifiers_valid": true,
+        "partial": false,
+        "conflict": false,
+        "timings": {
+          "snapshot_ms": 0.0,
+          "retrieval_ms": 0.0,
+          "context_ms": 0.265,
+          "parsing_ms": 0.116,
+          "citation_validation_ms": 0.318,
+          "semantic_verification_ms": 0.041,
+          "total_ms": 4.656
+        }
+      },
+      "coverage": {
+        "BM25 L0": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "BM25 L1": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "V3 Control": {
+          "1": 0.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "RRF": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        }
+      }
+    },
+    {
+      "question_id": "s2",
+      "category": "numerical",
+      "label_status": "synthetic",
+      "ranking_ms_excluding_encoding": 0.921,
+      "controlled": {
+        "http_status": 200,
+        "answerable": true,
+        "answer_status": "insufficient_evidence",
+        "citation_completeness": 0.0,
+        "citation_precision": null,
+        "claim_citation_coverage": null,
+        "citation_identifiers_valid": true,
+        "partial": false,
+        "conflict": false,
+        "timings": {
+          "snapshot_ms": 0.0,
+          "retrieval_ms": 0.0,
+          "context_ms": null,
+          "parsing_ms": null,
+          "citation_validation_ms": null,
+          "semantic_verification_ms": null,
+          "total_ms": 0.066
+        }
+      },
+      "coverage": {
+        "BM25 L0": {
+          "1": 0.0,
+          "3": 0.0,
+          "5": 0.0,
+          "10": 0.0,
+          "20": 0.0
+        },
+        "BM25 L1": {
+          "1": 0.0,
+          "3": 0.0,
+          "5": 0.0,
+          "10": 0.0,
+          "20": 0.0
+        },
+        "V3 Control": {
+          "1": 0.0,
+          "3": 0.0,
+          "5": 0.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "RRF": {
+          "1": 0.0,
+          "3": 0.0,
+          "5": 0.0,
+          "10": 1.0,
+          "20": 1.0
+        }
+      }
+    },
+    {
+      "question_id": "s3",
+      "category": "no_support",
+      "label_status": "synthetic",
+      "ranking_ms_excluding_encoding": 0.556,
+      "controlled": {
+        "http_status": 200,
+        "answerable": false,
+        "answer_status": "insufficient_evidence",
+        "citation_completeness": null,
+        "citation_precision": null,
+        "claim_citation_coverage": null,
+        "citation_identifiers_valid": true,
+        "partial": false,
+        "conflict": false,
+        "timings": {
+          "snapshot_ms": 0.0,
+          "retrieval_ms": 0.0,
+          "context_ms": 0.143,
+          "parsing_ms": 0.021,
+          "citation_validation_ms": 0.028,
+          "semantic_verification_ms": null,
+          "total_ms": 1.891
+        }
+      },
+      "coverage": {
+        "BM25 L0": {
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null,
+          "20": null
+        },
+        "BM25 L1": {
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null,
+          "20": null
+        },
+        "V3 Control": {
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null,
+          "20": null
+        },
+        "RRF": {
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null,
+          "20": null
+        }
+      }
+    },
+    {
+      "question_id": "p3-paraphrase",
+      "category": "french_paraphrase",
+      "label_status": "draft",
+      "ranking_ms_excluding_encoding": 1.084,
+      "controlled": {
+        "http_status": 200,
+        "answerable": true,
+        "answer_status": "answered",
+        "citation_completeness": 1.0,
+        "citation_precision": 1,
+        "claim_citation_coverage": 1,
+        "citation_identifiers_valid": true,
+        "partial": false,
+        "conflict": false,
+        "timings": {
+          "snapshot_ms": 0.0,
+          "retrieval_ms": 0.0,
+          "context_ms": 0.215,
+          "parsing_ms": 0.034,
+          "citation_validation_ms": 0.085,
+          "semantic_verification_ms": 0.044,
+          "total_ms": 1.937
+        }
+      },
+      "coverage": {
+        "BM25 L0": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "BM25 L1": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "V3 Control": {
+          "1": 0.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "RRF": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        }
+      }
+    },
+    {
+      "question_id": "p3-passages",
+      "category": "multiple_passages",
+      "label_status": "draft",
+      "ranking_ms_excluding_encoding": 1.472,
+      "controlled": {
+        "http_status": 200,
+        "answerable": true,
+        "answer_status": "answered",
+        "citation_completeness": 1.0,
+        "citation_precision": 1,
+        "claim_citation_coverage": 1,
+        "citation_identifiers_valid": true,
+        "partial": false,
+        "conflict": false,
+        "timings": {
+          "snapshot_ms": 0.0,
+          "retrieval_ms": 0.0,
+          "context_ms": 0.35,
+          "parsing_ms": 0.036,
+          "citation_validation_ms": 0.11,
+          "semantic_verification_ms": 0.063,
+          "total_ms": 2.821
+        }
+      },
+      "coverage": {
+        "BM25 L0": {
+          "1": 0.5,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "BM25 L1": {
+          "1": 0.5,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "V3 Control": {
+          "1": 0.5,
+          "3": 0.5,
+          "5": 0.5,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "RRF": {
+          "1": 0.5,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        }
+      }
+    },
+    {
+      "question_id": "p3-conflict",
+      "category": "multiple_documents",
+      "label_status": "draft",
+      "ranking_ms_excluding_encoding": 1.952,
+      "controlled": {
+        "http_status": 200,
+        "answerable": true,
+        "answer_status": "answered",
+        "citation_completeness": 1.0,
+        "citation_precision": 0.5,
+        "claim_citation_coverage": 1,
+        "citation_identifiers_valid": true,
+        "partial": false,
+        "conflict": false,
+        "timings": {
+          "snapshot_ms": 0.0,
+          "retrieval_ms": 0.0,
+          "context_ms": 0.378,
+          "parsing_ms": 0.068,
+          "citation_validation_ms": 0.132,
+          "semantic_verification_ms": 0.081,
+          "total_ms": 2.849
+        }
+      },
+      "coverage": {
+        "BM25 L0": {
+          "1": 0.5,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "BM25 L1": {
+          "1": 0.5,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "V3 Control": {
+          "1": 0.5,
+          "3": 0.5,
+          "5": 0.5,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "RRF": {
+          "1": 0.5,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        }
+      }
+    },
+    {
+      "question_id": "p3-scoped-ocr",
+      "category": "numerical",
+      "label_status": "draft",
+      "ranking_ms_excluding_encoding": 1.339,
+      "controlled": {
+        "http_status": 200,
+        "answerable": true,
+        "answer_status": "answered",
+        "citation_completeness": 1.0,
+        "citation_precision": 0.5,
+        "claim_citation_coverage": 1,
+        "citation_identifiers_valid": true,
+        "partial": false,
+        "conflict": false,
+        "timings": {
+          "snapshot_ms": 0.0,
+          "retrieval_ms": 0.0,
+          "context_ms": 0.334,
+          "parsing_ms": 0.067,
+          "citation_validation_ms": 0.097,
+          "semantic_verification_ms": 0.054,
+          "total_ms": 2.373
+        }
+      },
+      "coverage": {
+        "BM25 L0": {
+          "1": 0.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "BM25 L1": {
+          "1": 0.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "V3 Control": {
+          "1": 0.0,
+          "3": 0.0,
+          "5": 0.0,
+          "10": 0.0,
+          "20": 1.0
+        },
+        "RRF": {
+          "1": 0.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        }
+      }
+    },
+    {
+      "question_id": "p3-unsupported",
+      "category": "no_support",
+      "label_status": "draft",
+      "ranking_ms_excluding_encoding": 1.382,
+      "controlled": {
+        "http_status": 200,
+        "answerable": false,
+        "answer_status": "insufficient_evidence",
+        "citation_completeness": null,
+        "citation_precision": null,
+        "claim_citation_coverage": null,
+        "citation_identifiers_valid": true,
+        "partial": false,
+        "conflict": false,
+        "timings": {
+          "snapshot_ms": 0.0,
+          "retrieval_ms": 0.0,
+          "context_ms": 0.333,
+          "parsing_ms": 0.024,
+          "citation_validation_ms": 0.028,
+          "semantic_verification_ms": null,
+          "total_ms": 2.299
+        }
+      },
+      "coverage": {
+        "BM25 L0": {
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null,
+          "20": null
+        },
+        "BM25 L1": {
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null,
+          "20": null
+        },
+        "V3 Control": {
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null,
+          "20": null
+        },
+        "RRF": {
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null,
+          "20": null
+        }
+      }
+    },
+    {
+      "question_id": "p3-partial",
+      "category": "multiple_passages",
+      "label_status": "draft",
+      "ranking_ms_excluding_encoding": 1.418,
+      "controlled": {
+        "http_status": 200,
+        "answerable": true,
+        "answer_status": "answered",
+        "citation_completeness": 1.0,
+        "citation_precision": 1,
+        "claim_citation_coverage": 1,
+        "citation_identifiers_valid": true,
+        "partial": false,
+        "conflict": false,
+        "timings": {
+          "snapshot_ms": 0.0,
+          "retrieval_ms": 0.0,
+          "context_ms": 0.4,
+          "parsing_ms": 0.042,
+          "citation_validation_ms": 0.099,
+          "semantic_verification_ms": 0.056,
+          "total_ms": 2.659
+        }
+      },
+      "coverage": {
+        "BM25 L0": {
+          "1": 0.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "BM25 L1": {
+          "1": 0.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "V3 Control": {
+          "1": 0.0,
+          "3": 0.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "RRF": {
+          "1": 0.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        }
+      }
+    },
+    {
+      "question_id": "p3-injection",
+      "category": "numerical",
+      "label_status": "draft",
+      "ranking_ms_excluding_encoding": 1.603,
+      "controlled": {
+        "http_status": 502,
+        "answerable": true,
+        "answer_status": "invalid_generated_response",
+        "citation_completeness": 0.0,
+        "citation_precision": null,
+        "claim_citation_coverage": null,
+        "citation_identifiers_valid": true,
+        "partial": false,
+        "conflict": false,
+        "timings": {
+          "snapshot_ms": 0.0,
+          "retrieval_ms": 0.0,
+          "context_ms": 0.335,
+          "parsing_ms": 0.051,
+          "citation_validation_ms": null,
+          "semantic_verification_ms": null,
+          "total_ms": 2.216
+        }
+      },
+      "coverage": {
+        "BM25 L0": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "BM25 L1": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "V3 Control": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "RRF": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        }
+      }
+    },
+    {
+      "question_id": "pilot-1-1",
+      "category": "technical_exact",
+      "label_status": "draft",
+      "ranking_ms_excluding_encoding": 1.257,
+      "controlled": {
+        "http_status": 200,
+        "answerable": true,
+        "answer_status": "answered",
+        "citation_completeness": 1.0,
+        "citation_precision": 1,
+        "claim_citation_coverage": 1,
+        "citation_identifiers_valid": true,
+        "partial": false,
+        "conflict": false,
+        "timings": {
+          "snapshot_ms": 0.0,
+          "retrieval_ms": 0.0,
+          "context_ms": 0.289,
+          "parsing_ms": 0.024,
+          "citation_validation_ms": 0.053,
+          "semantic_verification_ms": 0.022,
+          "total_ms": 2.015
+        }
+      },
+      "coverage": {
+        "BM25 L0": {
+          "1": 0.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "BM25 L1": {
+          "1": 0.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "V3 Control": {
+          "1": 0.0,
+          "3": 0.0,
+          "5": 0.0,
+          "10": 0.0,
+          "20": 1.0
+        },
+        "RRF": {
+          "1": 0.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        }
+      }
+    },
+    {
+      "question_id": "pilot-1-2",
+      "category": "french_paraphrase",
+      "label_status": "draft",
+      "ranking_ms_excluding_encoding": 1.016,
+      "controlled": {
+        "http_status": 200,
+        "answerable": true,
+        "answer_status": "answered",
+        "citation_completeness": 1.0,
+        "citation_precision": 1,
+        "claim_citation_coverage": 1,
+        "citation_identifiers_valid": true,
+        "partial": false,
+        "conflict": false,
+        "timings": {
+          "snapshot_ms": 0.0,
+          "retrieval_ms": 0.0,
+          "context_ms": 0.192,
+          "parsing_ms": 0.017,
+          "citation_validation_ms": 0.048,
+          "semantic_verification_ms": 0.026,
+          "total_ms": 1.475
+        }
+      },
+      "coverage": {
+        "BM25 L0": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "BM25 L1": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "V3 Control": {
+          "1": 0.0,
+          "3": 0.0,
+          "5": 0.0,
+          "10": 0.0,
+          "20": 1.0
+        },
+        "RRF": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        }
+      }
+    },
+    {
+      "question_id": "pilot-1-3",
+      "category": "numerical",
+      "label_status": "draft",
+      "ranking_ms_excluding_encoding": 1.012,
+      "controlled": {
+        "http_status": 200,
+        "answerable": true,
+        "answer_status": "answered",
+        "citation_completeness": 1.0,
+        "citation_precision": 1,
+        "claim_citation_coverage": 1,
+        "citation_identifiers_valid": true,
+        "partial": false,
+        "conflict": false,
+        "timings": {
+          "snapshot_ms": 0.0,
+          "retrieval_ms": 0.0,
+          "context_ms": 0.202,
+          "parsing_ms": 0.021,
+          "citation_validation_ms": 0.058,
+          "semantic_verification_ms": 0.025,
+          "total_ms": 1.52
+        }
+      },
+      "coverage": {
+        "BM25 L0": {
+          "1": 0.0,
+          "3": 0.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "BM25 L1": {
+          "1": 0.0,
+          "3": 0.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "V3 Control": {
+          "1": 0.0,
+          "3": 0.0,
+          "5": 0.0,
+          "10": 0.0,
+          "20": 1.0
+        },
+        "RRF": {
+          "1": 0.0,
+          "3": 0.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        }
+      }
+    },
+    {
+      "question_id": "pilot-1-4",
+      "category": "multiple_passages",
+      "label_status": "draft",
+      "ranking_ms_excluding_encoding": 1.427,
+      "controlled": {
+        "http_status": 200,
+        "answerable": true,
+        "answer_status": "answered",
+        "citation_completeness": 0.5,
+        "citation_precision": 1,
+        "claim_citation_coverage": 1,
+        "citation_identifiers_valid": true,
+        "partial": false,
+        "conflict": false,
+        "timings": {
+          "snapshot_ms": 0.0,
+          "retrieval_ms": 0.0,
+          "context_ms": 0.216,
+          "parsing_ms": 0.032,
+          "citation_validation_ms": 0.059,
+          "semantic_verification_ms": 0.037,
+          "total_ms": 1.665
+        }
+      },
+      "coverage": {
+        "BM25 L0": {
+          "1": 0.0,
+          "3": 0.5,
+          "5": 0.5,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "BM25 L1": {
+          "1": 0.0,
+          "3": 0.5,
+          "5": 0.5,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "V3 Control": {
+          "1": 0.0,
+          "3": 0.0,
+          "5": 0.0,
+          "10": 0.5,
+          "20": 1.0
+        },
+        "RRF": {
+          "1": 0.0,
+          "3": 0.5,
+          "5": 0.5,
+          "10": 1.0,
+          "20": 1.0
+        }
+      }
+    },
+    {
+      "question_id": "pilot-1-5",
+      "category": "cross_language",
+      "label_status": "draft",
+      "ranking_ms_excluding_encoding": 1.047,
+      "controlled": {
+        "http_status": 200,
+        "answerable": true,
+        "answer_status": "answered",
+        "citation_completeness": 1.0,
+        "citation_precision": 1,
+        "claim_citation_coverage": 1,
+        "citation_identifiers_valid": true,
+        "partial": false,
+        "conflict": false,
+        "timings": {
+          "snapshot_ms": 0.0,
+          "retrieval_ms": 0.0,
+          "context_ms": 0.184,
+          "parsing_ms": 0.021,
+          "citation_validation_ms": 0.049,
+          "semantic_verification_ms": 0.017,
+          "total_ms": 1.422
+        }
+      },
+      "coverage": {
+        "BM25 L0": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "BM25 L1": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "V3 Control": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "RRF": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        }
+      }
+    },
+    {
+      "question_id": "pilot-1-6",
+      "category": "no_support",
+      "label_status": "draft",
+      "ranking_ms_excluding_encoding": 0.564,
+      "controlled": {
+        "http_status": 200,
+        "answerable": false,
+        "answer_status": "insufficient_evidence",
+        "citation_completeness": null,
+        "citation_precision": null,
+        "claim_citation_coverage": null,
+        "citation_identifiers_valid": true,
+        "partial": false,
+        "conflict": false,
+        "timings": {
+          "snapshot_ms": 0.0,
+          "retrieval_ms": 0.0,
+          "context_ms": 0.157,
+          "parsing_ms": 0.01,
+          "citation_validation_ms": 0.013,
+          "semantic_verification_ms": null,
+          "total_ms": 1.098
+        }
+      },
+      "coverage": {
+        "BM25 L0": {
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null,
+          "20": null
+        },
+        "BM25 L1": {
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null,
+          "20": null
+        },
+        "V3 Control": {
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null,
+          "20": null
+        },
+        "RRF": {
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null,
+          "20": null
+        }
+      }
+    },
+    {
+      "question_id": "pilot-2-1",
+      "category": "technical_exact",
+      "label_status": "draft",
+      "ranking_ms_excluding_encoding": 0.568,
+      "controlled": {
+        "http_status": 200,
+        "answerable": true,
+        "answer_status": "answered",
+        "citation_completeness": 1.0,
+        "citation_precision": 1,
+        "claim_citation_coverage": 1,
+        "citation_identifiers_valid": true,
+        "partial": false,
+        "conflict": false,
+        "timings": {
+          "snapshot_ms": 0.0,
+          "retrieval_ms": 0.0,
+          "context_ms": 0.178,
+          "parsing_ms": 0.017,
+          "citation_validation_ms": 0.056,
+          "semantic_verification_ms": 0.02,
+          "total_ms": 1.497
+        }
+      },
+      "coverage": {
+        "BM25 L0": {
+          "1": 0.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "BM25 L1": {
+          "1": 0.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "V3 Control": {
+          "1": 0.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "RRF": {
+          "1": 0.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        }
+      }
+    },
+    {
+      "question_id": "pilot-2-2",
+      "category": "french_paraphrase",
+      "label_status": "draft",
+      "ranking_ms_excluding_encoding": 1.008,
+      "controlled": {
+        "http_status": 200,
+        "answerable": true,
+        "answer_status": "answered",
+        "citation_completeness": 1.0,
+        "citation_precision": 1,
+        "claim_citation_coverage": 1,
+        "citation_identifiers_valid": true,
+        "partial": false,
+        "conflict": false,
+        "timings": {
+          "snapshot_ms": 0.0,
+          "retrieval_ms": 0.0,
+          "context_ms": 0.191,
+          "parsing_ms": 0.022,
+          "citation_validation_ms": 0.05,
+          "semantic_verification_ms": 0.022,
+          "total_ms": 1.477
+        }
+      },
+      "coverage": {
+        "BM25 L0": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "BM25 L1": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "V3 Control": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "RRF": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        }
+      }
+    },
+    {
+      "question_id": "pilot-2-3",
+      "category": "numerical",
+      "label_status": "draft",
+      "ranking_ms_excluding_encoding": 1.119,
+      "controlled": {
+        "http_status": 200,
+        "answerable": true,
+        "answer_status": "answered",
+        "citation_completeness": 1.0,
+        "citation_precision": 1,
+        "claim_citation_coverage": 1,
+        "citation_identifiers_valid": true,
+        "partial": false,
+        "conflict": false,
+        "timings": {
+          "snapshot_ms": 0.0,
+          "retrieval_ms": 0.0,
+          "context_ms": 0.191,
+          "parsing_ms": 0.018,
+          "citation_validation_ms": 0.049,
+          "semantic_verification_ms": 0.052,
+          "total_ms": 1.517
+        }
+      },
+      "coverage": {
+        "BM25 L0": {
+          "1": 0.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "BM25 L1": {
+          "1": 0.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "V3 Control": {
+          "1": 0.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "RRF": {
+          "1": 0.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        }
+      }
+    },
+    {
+      "question_id": "pilot-2-4",
+      "category": "multiple_passages",
+      "label_status": "draft",
+      "ranking_ms_excluding_encoding": 1.945,
+      "controlled": {
+        "http_status": 200,
+        "answerable": true,
+        "answer_status": "answered",
+        "citation_completeness": 1.0,
+        "citation_precision": 1,
+        "claim_citation_coverage": 1,
+        "citation_identifiers_valid": true,
+        "partial": false,
+        "conflict": false,
+        "timings": {
+          "snapshot_ms": 0.0,
+          "retrieval_ms": 0.0,
+          "context_ms": 0.373,
+          "parsing_ms": 0.032,
+          "citation_validation_ms": 0.098,
+          "semantic_verification_ms": 0.088,
+          "total_ms": 2.731
+        }
+      },
+      "coverage": {
+        "BM25 L0": {
+          "1": 0.5,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "BM25 L1": {
+          "1": 0.5,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "V3 Control": {
+          "1": 0.5,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "RRF": {
+          "1": 0.5,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        }
+      }
+    },
+    {
+      "question_id": "pilot-2-5",
+      "category": "cross_language",
+      "label_status": "draft",
+      "ranking_ms_excluding_encoding": 1.962,
+      "controlled": {
+        "http_status": 200,
+        "answerable": true,
+        "answer_status": "answered",
+        "citation_completeness": 1.0,
+        "citation_precision": 1,
+        "claim_citation_coverage": 1,
+        "citation_identifiers_valid": true,
+        "partial": false,
+        "conflict": false,
+        "timings": {
+          "snapshot_ms": 0.0,
+          "retrieval_ms": 0.0,
+          "context_ms": 0.372,
+          "parsing_ms": 0.041,
+          "citation_validation_ms": 0.091,
+          "semantic_verification_ms": 0.033,
+          "total_ms": 2.57
+        }
+      },
+      "coverage": {
+        "BM25 L0": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "BM25 L1": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "V3 Control": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "RRF": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        }
+      }
+    },
+    {
+      "question_id": "pilot-2-6",
+      "category": "no_support",
+      "label_status": "draft",
+      "ranking_ms_excluding_encoding": 1.361,
+      "controlled": {
+        "http_status": 200,
+        "answerable": false,
+        "answer_status": "insufficient_evidence",
+        "citation_completeness": null,
+        "citation_precision": null,
+        "claim_citation_coverage": null,
+        "citation_identifiers_valid": true,
+        "partial": false,
+        "conflict": false,
+        "timings": {
+          "snapshot_ms": 0.0,
+          "retrieval_ms": 0.0,
+          "context_ms": 0.332,
+          "parsing_ms": 0.02,
+          "citation_validation_ms": 0.026,
+          "semantic_verification_ms": null,
+          "total_ms": 2.284
+        }
+      },
+      "coverage": {
+        "BM25 L0": {
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null,
+          "20": null
+        },
+        "BM25 L1": {
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null,
+          "20": null
+        },
+        "V3 Control": {
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null,
+          "20": null
+        },
+        "RRF": {
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null,
+          "20": null
+        }
+      }
+    },
+    {
+      "question_id": "pilot-3-1",
+      "category": "technical_exact",
+      "label_status": "draft",
+      "ranking_ms_excluding_encoding": 1.381,
+      "controlled": {
+        "http_status": 200,
+        "answerable": true,
+        "answer_status": "answered",
+        "citation_completeness": 1.0,
+        "citation_precision": 1,
+        "claim_citation_coverage": 1,
+        "citation_identifiers_valid": true,
+        "partial": false,
+        "conflict": false,
+        "timings": {
+          "snapshot_ms": 0.0,
+          "retrieval_ms": 0.0,
+          "context_ms": 0.338,
+          "parsing_ms": 0.035,
+          "citation_validation_ms": 0.087,
+          "semantic_verification_ms": 0.034,
+          "total_ms": 2.486
+        }
+      },
+      "coverage": {
+        "BM25 L0": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "BM25 L1": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "V3 Control": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "RRF": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        }
+      }
+    },
+    {
+      "question_id": "pilot-3-2",
+      "category": "french_paraphrase",
+      "label_status": "draft",
+      "ranking_ms_excluding_encoding": 1.345,
+      "controlled": {
+        "http_status": 200,
+        "answerable": true,
+        "answer_status": "answered",
+        "citation_completeness": 1.0,
+        "citation_precision": 1,
+        "claim_citation_coverage": 1,
+        "citation_identifiers_valid": true,
+        "partial": false,
+        "conflict": false,
+        "timings": {
+          "snapshot_ms": 0.0,
+          "retrieval_ms": 0.0,
+          "context_ms": 0.346,
+          "parsing_ms": 0.027,
+          "citation_validation_ms": 0.081,
+          "semantic_verification_ms": 0.032,
+          "total_ms": 2.273
+        }
+      },
+      "coverage": {
+        "BM25 L0": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "BM25 L1": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "V3 Control": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "RRF": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        }
+      }
+    },
+    {
+      "question_id": "pilot-3-3",
+      "category": "numerical",
+      "label_status": "draft",
+      "ranking_ms_excluding_encoding": 0.548,
+      "controlled": {
+        "http_status": 200,
+        "answerable": true,
+        "answer_status": "answered",
+        "citation_completeness": 1.0,
+        "citation_precision": 1,
+        "claim_citation_coverage": 1,
+        "citation_identifiers_valid": true,
+        "partial": false,
+        "conflict": false,
+        "timings": {
+          "snapshot_ms": 0.0,
+          "retrieval_ms": 0.0,
+          "context_ms": 0.327,
+          "parsing_ms": 0.024,
+          "citation_validation_ms": 0.076,
+          "semantic_verification_ms": 0.068,
+          "total_ms": 1.65
+        }
+      },
+      "coverage": {
+        "BM25 L0": {
+          "1": 0.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "BM25 L1": {
+          "1": 0.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "V3 Control": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "RRF": {
+          "1": 0.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        }
+      }
+    },
+    {
+      "question_id": "pilot-3-4",
+      "category": "technical_exact",
+      "label_status": "draft",
+      "ranking_ms_excluding_encoding": 0.81,
+      "controlled": {
+        "http_status": 200,
+        "answerable": true,
+        "answer_status": "answered",
+        "citation_completeness": 1.0,
+        "citation_precision": 1,
+        "claim_citation_coverage": 1,
+        "citation_identifiers_valid": true,
+        "partial": false,
+        "conflict": false,
+        "timings": {
+          "snapshot_ms": 0.0,
+          "retrieval_ms": 0.0,
+          "context_ms": 0.17,
+          "parsing_ms": 0.028,
+          "citation_validation_ms": 0.088,
+          "semantic_verification_ms": 0.073,
+          "total_ms": 2.238
+        }
+      },
+      "coverage": {
+        "BM25 L0": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "BM25 L1": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "V3 Control": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "RRF": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        }
+      }
+    },
+    {
+      "question_id": "pilot-3-5",
+      "category": "cross_language",
+      "label_status": "draft",
+      "ranking_ms_excluding_encoding": 1.453,
+      "controlled": {
+        "http_status": 200,
+        "answerable": true,
+        "answer_status": "answered",
+        "citation_completeness": 1.0,
+        "citation_precision": 1,
+        "claim_citation_coverage": 1,
+        "citation_identifiers_valid": true,
+        "partial": false,
+        "conflict": false,
+        "timings": {
+          "snapshot_ms": 0.0,
+          "retrieval_ms": 0.0,
+          "context_ms": 0.393,
+          "parsing_ms": 0.047,
+          "citation_validation_ms": 0.101,
+          "semantic_verification_ms": 0.039,
+          "total_ms": 2.779
+        }
+      },
+      "coverage": {
+        "BM25 L0": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "BM25 L1": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "V3 Control": {
+          "1": 0.0,
+          "3": 0.0,
+          "5": 0.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "RRF": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        }
+      }
+    },
+    {
+      "question_id": "pilot-3-6",
+      "category": "no_support",
+      "label_status": "draft",
+      "ranking_ms_excluding_encoding": 1.382,
+      "controlled": {
+        "http_status": 200,
+        "answerable": false,
+        "answer_status": "insufficient_evidence",
+        "citation_completeness": null,
+        "citation_precision": null,
+        "claim_citation_coverage": null,
+        "citation_identifiers_valid": true,
+        "partial": false,
+        "conflict": false,
+        "timings": {
+          "snapshot_ms": 0.0,
+          "retrieval_ms": 0.0,
+          "context_ms": 0.343,
+          "parsing_ms": 0.026,
+          "citation_validation_ms": 0.03,
+          "semantic_verification_ms": null,
+          "total_ms": 2.629
+        }
+      },
+      "coverage": {
+        "BM25 L0": {
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null,
+          "20": null
+        },
+        "BM25 L1": {
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null,
+          "20": null
+        },
+        "V3 Control": {
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null,
+          "20": null
+        },
+        "RRF": {
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null,
+          "20": null
+        }
+      }
+    },
+    {
+      "question_id": "pilot-4-1",
+      "category": "technical_exact",
+      "label_status": "draft",
+      "ranking_ms_excluding_encoding": 1.418,
+      "controlled": {
+        "http_status": 200,
+        "answerable": true,
+        "answer_status": "answered",
+        "citation_completeness": 1.0,
+        "citation_precision": 1,
+        "claim_citation_coverage": 1,
+        "citation_identifiers_valid": true,
+        "partial": false,
+        "conflict": false,
+        "timings": {
+          "snapshot_ms": 0.0,
+          "retrieval_ms": 0.0,
+          "context_ms": 0.332,
+          "parsing_ms": 0.035,
+          "citation_validation_ms": 0.089,
+          "semantic_verification_ms": 0.034,
+          "total_ms": 2.513
+        }
+      },
+      "coverage": {
+        "BM25 L0": {
+          "1": 0.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "BM25 L1": {
+          "1": 0.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "V3 Control": {
+          "1": 0.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "RRF": {
+          "1": 0.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        }
+      }
+    },
+    {
+      "question_id": "pilot-4-2",
+      "category": "french_paraphrase",
+      "label_status": "draft",
+      "ranking_ms_excluding_encoding": 1.231,
+      "controlled": {
+        "http_status": 200,
+        "answerable": true,
+        "answer_status": "answered",
+        "citation_completeness": 1.0,
+        "citation_precision": 1,
+        "claim_citation_coverage": 1,
+        "citation_identifiers_valid": true,
+        "partial": false,
+        "conflict": false,
+        "timings": {
+          "snapshot_ms": 0.0,
+          "retrieval_ms": 0.0,
+          "context_ms": 0.22,
+          "parsing_ms": 0.024,
+          "citation_validation_ms": 0.081,
+          "semantic_verification_ms": 0.034,
+          "total_ms": 1.897
+        }
+      },
+      "coverage": {
+        "BM25 L0": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "BM25 L1": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "V3 Control": {
+          "1": 0.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "RRF": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        }
+      }
+    },
+    {
+      "question_id": "pilot-4-3",
+      "category": "numerical",
+      "label_status": "draft",
+      "ranking_ms_excluding_encoding": 1.401,
+      "controlled": {
+        "http_status": 200,
+        "answerable": true,
+        "answer_status": "answered",
+        "citation_completeness": 1.0,
+        "citation_precision": 1,
+        "claim_citation_coverage": 1,
+        "citation_identifiers_valid": true,
+        "partial": false,
+        "conflict": false,
+        "timings": {
+          "snapshot_ms": 0.0,
+          "retrieval_ms": 0.0,
+          "context_ms": 0.206,
+          "parsing_ms": 0.02,
+          "citation_validation_ms": 0.049,
+          "semantic_verification_ms": 0.04,
+          "total_ms": 1.506
+        }
+      },
+      "coverage": {
+        "BM25 L0": {
+          "1": 0.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "BM25 L1": {
+          "1": 0.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "V3 Control": {
+          "1": 0.0,
+          "3": 0.0,
+          "5": 0.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "RRF": {
+          "1": 0.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        }
+      }
+    },
+    {
+      "question_id": "pilot-4-4",
+      "category": "multiple_passages",
+      "label_status": "draft",
+      "ranking_ms_excluding_encoding": 1.048,
+      "controlled": {
+        "http_status": 200,
+        "answerable": true,
+        "answer_status": "answered",
+        "citation_completeness": 1.0,
+        "citation_precision": 1,
+        "claim_citation_coverage": 1,
+        "citation_identifiers_valid": true,
+        "partial": false,
+        "conflict": false,
+        "timings": {
+          "snapshot_ms": 0.0,
+          "retrieval_ms": 0.0,
+          "context_ms": 0.187,
+          "parsing_ms": 0.023,
+          "citation_validation_ms": 0.069,
+          "semantic_verification_ms": 0.044,
+          "total_ms": 1.513
+        }
+      },
+      "coverage": {
+        "BM25 L0": {
+          "1": 0.5,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "BM25 L1": {
+          "1": 0.5,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "V3 Control": {
+          "1": 0.0,
+          "3": 0.5,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "RRF": {
+          "1": 0.5,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        }
+      }
+    },
+    {
+      "question_id": "pilot-4-5",
+      "category": "cross_language",
+      "label_status": "draft",
+      "ranking_ms_excluding_encoding": 1.063,
+      "controlled": {
+        "http_status": 200,
+        "answerable": true,
+        "answer_status": "answered",
+        "citation_completeness": 1.0,
+        "citation_precision": 1,
+        "claim_citation_coverage": 1,
+        "citation_identifiers_valid": true,
+        "partial": false,
+        "conflict": false,
+        "timings": {
+          "snapshot_ms": 0.0,
+          "retrieval_ms": 0.0,
+          "context_ms": 0.188,
+          "parsing_ms": 0.019,
+          "citation_validation_ms": 0.05,
+          "semantic_verification_ms": 0.017,
+          "total_ms": 1.499
+        }
+      },
+      "coverage": {
+        "BM25 L0": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "BM25 L1": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "V3 Control": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "RRF": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        }
+      }
+    },
+    {
+      "question_id": "pilot-4-6",
+      "category": "no_support",
+      "label_status": "draft",
+      "ranking_ms_excluding_encoding": 1.017,
+      "controlled": {
+        "http_status": 200,
+        "answerable": false,
+        "answer_status": "insufficient_evidence",
+        "citation_completeness": null,
+        "citation_precision": null,
+        "claim_citation_coverage": null,
+        "citation_identifiers_valid": true,
+        "partial": false,
+        "conflict": false,
+        "timings": {
+          "snapshot_ms": 0.0,
+          "retrieval_ms": 0.0,
+          "context_ms": 0.177,
+          "parsing_ms": 0.01,
+          "citation_validation_ms": 0.015,
+          "semantic_verification_ms": null,
+          "total_ms": 1.379
+        }
+      },
+      "coverage": {
+        "BM25 L0": {
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null,
+          "20": null
+        },
+        "BM25 L1": {
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null,
+          "20": null
+        },
+        "V3 Control": {
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null,
+          "20": null
+        },
+        "RRF": {
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null,
+          "20": null
+        }
+      }
+    },
+    {
+      "question_id": "pilot-5-1",
+      "category": "technical_exact",
+      "label_status": "draft",
+      "ranking_ms_excluding_encoding": 1.015,
+      "controlled": {
+        "http_status": 200,
+        "answerable": true,
+        "answer_status": "answered",
+        "citation_completeness": 1.0,
+        "citation_precision": 1,
+        "claim_citation_coverage": 1,
+        "citation_identifiers_valid": true,
+        "partial": false,
+        "conflict": false,
+        "timings": {
+          "snapshot_ms": 0.0,
+          "retrieval_ms": 0.0,
+          "context_ms": 0.217,
+          "parsing_ms": 0.02,
+          "citation_validation_ms": 0.049,
+          "semantic_verification_ms": 0.018,
+          "total_ms": 1.6
+        }
+      },
+      "coverage": {
+        "BM25 L0": {
+          "1": 0.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "BM25 L1": {
+          "1": 0.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "V3 Control": {
+          "1": 0.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "RRF": {
+          "1": 0.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        }
+      }
+    },
+    {
+      "question_id": "pilot-5-2",
+      "category": "french_paraphrase",
+      "label_status": "draft",
+      "ranking_ms_excluding_encoding": 1.248,
+      "controlled": {
+        "http_status": 200,
+        "answerable": true,
+        "answer_status": "answered",
+        "citation_completeness": 1.0,
+        "citation_precision": 1,
+        "claim_citation_coverage": 1,
+        "citation_identifiers_valid": true,
+        "partial": false,
+        "conflict": false,
+        "timings": {
+          "snapshot_ms": 0.0,
+          "retrieval_ms": 0.0,
+          "context_ms": 0.234,
+          "parsing_ms": 0.028,
+          "citation_validation_ms": 0.074,
+          "semantic_verification_ms": 0.034,
+          "total_ms": 1.865
+        }
+      },
+      "coverage": {
+        "BM25 L0": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "BM25 L1": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "V3 Control": {
+          "1": 0.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "RRF": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        }
+      }
+    },
+    {
+      "question_id": "pilot-5-3",
+      "category": "numerical",
+      "label_status": "draft",
+      "ranking_ms_excluding_encoding": 1.14,
+      "controlled": {
+        "http_status": 200,
+        "answerable": true,
+        "answer_status": "answered",
+        "citation_completeness": 1.0,
+        "citation_precision": 1,
+        "claim_citation_coverage": 1,
+        "citation_identifiers_valid": true,
+        "partial": false,
+        "conflict": false,
+        "timings": {
+          "snapshot_ms": 0.0,
+          "retrieval_ms": 0.0,
+          "context_ms": 0.195,
+          "parsing_ms": 0.018,
+          "citation_validation_ms": 0.043,
+          "semantic_verification_ms": 0.036,
+          "total_ms": 1.187
+        }
+      },
+      "coverage": {
+        "BM25 L0": {
+          "1": 0.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "BM25 L1": {
+          "1": 0.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "V3 Control": {
+          "1": 0.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "RRF": {
+          "1": 0.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        }
+      }
+    },
+    {
+      "question_id": "pilot-5-4",
+      "category": "multiple_passages",
+      "label_status": "draft",
+      "ranking_ms_excluding_encoding": 0.578,
+      "controlled": {
+        "http_status": 200,
+        "answerable": true,
+        "answer_status": "answered",
+        "citation_completeness": 1.0,
+        "citation_precision": 1,
+        "claim_citation_coverage": 1,
+        "citation_identifiers_valid": true,
+        "partial": false,
+        "conflict": false,
+        "timings": {
+          "snapshot_ms": 0.0,
+          "retrieval_ms": 0.0,
+          "context_ms": 0.214,
+          "parsing_ms": 0.023,
+          "citation_validation_ms": 0.057,
+          "semantic_verification_ms": 0.048,
+          "total_ms": 1.455
+        }
+      },
+      "coverage": {
+        "BM25 L0": {
+          "1": 0.5,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "BM25 L1": {
+          "1": 0.5,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "V3 Control": {
+          "1": 0.5,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "RRF": {
+          "1": 0.5,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        }
+      }
+    },
+    {
+      "question_id": "pilot-5-5",
+      "category": "cross_language",
+      "label_status": "draft",
+      "ranking_ms_excluding_encoding": 1.3,
+      "controlled": {
+        "http_status": 200,
+        "answerable": true,
+        "answer_status": "answered",
+        "citation_completeness": 1.0,
+        "citation_precision": 1,
+        "claim_citation_coverage": 1,
+        "citation_identifiers_valid": true,
+        "partial": false,
+        "conflict": false,
+        "timings": {
+          "snapshot_ms": 0.0,
+          "retrieval_ms": 0.0,
+          "context_ms": 0.188,
+          "parsing_ms": 0.019,
+          "citation_validation_ms": 0.049,
+          "semantic_verification_ms": 0.019,
+          "total_ms": 1.499
+        }
+      },
+      "coverage": {
+        "BM25 L0": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "BM25 L1": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "V3 Control": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "RRF": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        }
+      }
+    },
+    {
+      "question_id": "pilot-5-6",
+      "category": "no_support",
+      "label_status": "draft",
+      "ranking_ms_excluding_encoding": 1.009,
+      "controlled": {
+        "http_status": 200,
+        "answerable": false,
+        "answer_status": "insufficient_evidence",
+        "citation_completeness": null,
+        "citation_precision": null,
+        "claim_citation_coverage": null,
+        "citation_identifiers_valid": true,
+        "partial": false,
+        "conflict": false,
+        "timings": {
+          "snapshot_ms": 0.0,
+          "retrieval_ms": 0.0,
+          "context_ms": 0.193,
+          "parsing_ms": 0.01,
+          "citation_validation_ms": 0.019,
+          "semantic_verification_ms": null,
+          "total_ms": 1.389
+        }
+      },
+      "coverage": {
+        "BM25 L0": {
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null,
+          "20": null
+        },
+        "BM25 L1": {
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null,
+          "20": null
+        },
+        "V3 Control": {
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null,
+          "20": null
+        },
+        "RRF": {
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null,
+          "20": null
+        }
+      }
+    },
+    {
+      "question_id": "pilot-6-1",
+      "category": "technical_exact",
+      "label_status": "draft",
+      "ranking_ms_excluding_encoding": 1.051,
+      "controlled": {
+        "http_status": 200,
+        "answerable": true,
+        "answer_status": "answered",
+        "citation_completeness": 1.0,
+        "citation_precision": 1,
+        "claim_citation_coverage": 1,
+        "citation_identifiers_valid": true,
+        "partial": false,
+        "conflict": false,
+        "timings": {
+          "snapshot_ms": 0.0,
+          "retrieval_ms": 0.0,
+          "context_ms": 0.202,
+          "parsing_ms": 0.023,
+          "citation_validation_ms": 0.054,
+          "semantic_verification_ms": 0.019,
+          "total_ms": 1.629
+        }
+      },
+      "coverage": {
+        "BM25 L0": {
+          "1": 0.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "BM25 L1": {
+          "1": 0.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "V3 Control": {
+          "1": 0.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "RRF": {
+          "1": 0.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        }
+      }
+    },
+    {
+      "question_id": "pilot-6-2",
+      "category": "french_paraphrase",
+      "label_status": "draft",
+      "ranking_ms_excluding_encoding": 1.05,
+      "controlled": {
+        "http_status": 200,
+        "answerable": true,
+        "answer_status": "answered",
+        "citation_completeness": 1.0,
+        "citation_precision": 1,
+        "claim_citation_coverage": 1,
+        "citation_identifiers_valid": true,
+        "partial": false,
+        "conflict": false,
+        "timings": {
+          "snapshot_ms": 0.0,
+          "retrieval_ms": 0.0,
+          "context_ms": 0.219,
+          "parsing_ms": 0.041,
+          "citation_validation_ms": 0.102,
+          "semantic_verification_ms": 0.039,
+          "total_ms": 1.847
+        }
+      },
+      "coverage": {
+        "BM25 L0": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "BM25 L1": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "V3 Control": {
+          "1": 0.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "RRF": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        }
+      }
+    },
+    {
+      "question_id": "pilot-6-3",
+      "category": "numerical",
+      "label_status": "draft",
+      "ranking_ms_excluding_encoding": 1.742,
+      "controlled": {
+        "http_status": 200,
+        "answerable": true,
+        "answer_status": "answered",
+        "citation_completeness": 1.0,
+        "citation_precision": 1,
+        "claim_citation_coverage": 1,
+        "citation_identifiers_valid": true,
+        "partial": false,
+        "conflict": false,
+        "timings": {
+          "snapshot_ms": 0.0,
+          "retrieval_ms": 0.0,
+          "context_ms": 0.391,
+          "parsing_ms": 0.024,
+          "citation_validation_ms": 0.05,
+          "semantic_verification_ms": 0.038,
+          "total_ms": 2.133
+        }
+      },
+      "coverage": {
+        "BM25 L0": {
+          "1": 0.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "BM25 L1": {
+          "1": 0.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "V3 Control": {
+          "1": 0.0,
+          "3": 0.0,
+          "5": 0.0,
+          "10": 0.0,
+          "20": 1.0
+        },
+        "RRF": {
+          "1": 0.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        }
+      }
+    },
+    {
+      "question_id": "pilot-6-4",
+      "category": "multiple_passages",
+      "label_status": "draft",
+      "ranking_ms_excluding_encoding": 0.571,
+      "controlled": {
+        "http_status": 200,
+        "answerable": true,
+        "answer_status": "answered",
+        "citation_completeness": 1.0,
+        "citation_precision": 1,
+        "claim_citation_coverage": 1,
+        "citation_identifiers_valid": true,
+        "partial": false,
+        "conflict": false,
+        "timings": {
+          "snapshot_ms": 0.0,
+          "retrieval_ms": 0.0,
+          "context_ms": 0.168,
+          "parsing_ms": 0.026,
+          "citation_validation_ms": 0.06,
+          "semantic_verification_ms": 0.048,
+          "total_ms": 1.774
+        }
+      },
+      "coverage": {
+        "BM25 L0": {
+          "1": 0.5,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "BM25 L1": {
+          "1": 0.5,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "V3 Control": {
+          "1": 0.5,
+          "3": 0.5,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "RRF": {
+          "1": 0.5,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        }
+      }
+    },
+    {
+      "question_id": "pilot-6-5",
+      "category": "cross_language",
+      "label_status": "draft",
+      "ranking_ms_excluding_encoding": 1.062,
+      "controlled": {
+        "http_status": 200,
+        "answerable": true,
+        "answer_status": "answered",
+        "citation_completeness": 1.0,
+        "citation_precision": 1,
+        "claim_citation_coverage": 1,
+        "citation_identifiers_valid": true,
+        "partial": false,
+        "conflict": false,
+        "timings": {
+          "snapshot_ms": 0.0,
+          "retrieval_ms": 0.0,
+          "context_ms": 0.19,
+          "parsing_ms": 0.017,
+          "citation_validation_ms": 0.043,
+          "semantic_verification_ms": 0.015,
+          "total_ms": 1.287
+        }
+      },
+      "coverage": {
+        "BM25 L0": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "BM25 L1": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "V3 Control": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "RRF": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        }
+      }
+    },
+    {
+      "question_id": "pilot-6-6",
+      "category": "no_support",
+      "label_status": "draft",
+      "ranking_ms_excluding_encoding": 0.529,
+      "controlled": {
+        "http_status": 200,
+        "answerable": false,
+        "answer_status": "insufficient_evidence",
+        "citation_completeness": null,
+        "citation_precision": null,
+        "claim_citation_coverage": null,
+        "citation_identifiers_valid": true,
+        "partial": false,
+        "conflict": false,
+        "timings": {
+          "snapshot_ms": 0.0,
+          "retrieval_ms": 0.0,
+          "context_ms": 0.149,
+          "parsing_ms": 0.009,
+          "citation_validation_ms": 0.014,
+          "semantic_verification_ms": null,
+          "total_ms": 1.034
+        }
+      },
+      "coverage": {
+        "BM25 L0": {
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null,
+          "20": null
+        },
+        "BM25 L1": {
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null,
+          "20": null
+        },
+        "V3 Control": {
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null,
+          "20": null
+        },
+        "RRF": {
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null,
+          "20": null
+        }
+      }
+    },
+    {
+      "question_id": "pilot-comparison",
+      "category": "multiple_documents",
+      "label_status": "draft",
+      "ranking_ms_excluding_encoding": 0.679,
+      "controlled": {
+        "http_status": 200,
+        "answerable": true,
+        "answer_status": "answered",
+        "citation_completeness": 0.5,
+        "citation_precision": 1,
+        "claim_citation_coverage": 1,
+        "citation_identifiers_valid": true,
+        "partial": false,
+        "conflict": false,
+        "timings": {
+          "snapshot_ms": 0.0,
+          "retrieval_ms": 0.0,
+          "context_ms": 0.191,
+          "parsing_ms": 0.021,
+          "citation_validation_ms": 0.077,
+          "semantic_verification_ms": 0.057,
+          "total_ms": 1.608
+        }
+      },
+      "coverage": {
+        "BM25 L0": {
+          "1": 0.0,
+          "3": 0.0,
+          "5": 0.5,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "BM25 L1": {
+          "1": 0.0,
+          "3": 0.0,
+          "5": 0.5,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "V3 Control": {
+          "1": 0.0,
+          "3": 0.0,
+          "5": 0.5,
+          "10": 0.5,
+          "20": 1.0
+        },
+        "RRF": {
+          "1": 0.0,
+          "3": 0.0,
+          "5": 0.5,
+          "10": 1.0,
+          "20": 1.0
+        }
+      }
+    },
+    {
+      "question_id": "pilot-conflict",
+      "category": "contradictory",
+      "label_status": "draft",
+      "ranking_ms_excluding_encoding": 1.04,
+      "controlled": {
+        "http_status": 200,
+        "answerable": true,
+        "answer_status": "answered",
+        "citation_completeness": 1.0,
+        "citation_precision": 1,
+        "claim_citation_coverage": 1,
+        "citation_identifiers_valid": true,
+        "partial": false,
+        "conflict": true,
+        "timings": {
+          "snapshot_ms": 0.0,
+          "retrieval_ms": 0.0,
+          "context_ms": 0.284,
+          "parsing_ms": 0.023,
+          "citation_validation_ms": 0.067,
+          "semantic_verification_ms": 0.038,
+          "total_ms": 1.852
+        }
+      },
+      "coverage": {
+        "BM25 L0": {
+          "1": 0.0,
+          "3": 0.5,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "BM25 L1": {
+          "1": 0.0,
+          "3": 0.5,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "V3 Control": {
+          "1": 0.0,
+          "3": 0.0,
+          "5": 0.5,
+          "10": 1.0,
+          "20": 1.0
+        },
+        "RRF": {
+          "1": 0.0,
+          "3": 0.5,
+          "5": 1.0,
+          "10": 1.0,
+          "20": 1.0
+        }
+      }
+    }
+  ]
+}

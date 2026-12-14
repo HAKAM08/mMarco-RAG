@@ -1,0 +1,429 @@
+{
+  "checks": {
+    "native_can_skip_ocr": true,
+    "scan_recognized": true,
+    "mixed_ocr_and_native": true,
+    "blank_page_recorded": true,
+    "original_bytes": true,
+    "other_original_denied": true,
+    "other_quality_denied": true,
+    "quality_persisted": true,
+    "bad_csrf": true,
+    "concise_grounded": true,
+    "concise_exact_page": true,
+    "detailed_grounded": true,
+    "detailed_exact_page": true,
+    "comprehensive_grounded": true,
+    "comprehensive_exact_page": true,
+    "other_conversation_denied": true
+  },
+  "answers": {
+    "concise": {
+      "wall_ms": 12121.906999999737,
+      "message": {
+        "id": "765404bdb9344662a75874db250a832c",
+        "role": "assistant",
+        "status": "completed",
+        "stage": "final",
+        "created_at": "2026-12-12T21:53:28.213227+00:00",
+        "request": {
+          "question": "Quelle est la pression étalon du capteur A17 ?",
+          "document_id": "f1d1185c6a669d8e2ba3c2011e4c73a1aded0cd4c64630b7370e863fabd946cc",
+          "mode": "bm25",
+          "top_k": 3,
+          "verify_support": false,
+          "model": "v7-bigru",
+          "detail": "concise",
+          "contextual": true,
+          "recover_evidence": false,
+          "reformulate": false,
+          "submission_id": "0c24c7c5677d4aa1a2f57bd064d2d8b1"
+        },
+        "previous_question": null,
+        "parent_id": null,
+        "action": "answer",
+        "result": {
+          "answer_id": "1d9be8b5-44a3-4abd-8d93-c805c0e06c07",
+          "question": "Quelle est la pression étalon du capteur A17 ?",
+          "status": "answered",
+          "answer": "La pression étalon du capteur A17 est de 42 kPa. [S1]",
+          "reason": null,
+          "citations": [
+            {
+              "citation_id": "S1",
+              "document_id": "f1d1185c6a669d8e2ba3c2011e4c73a1aded0cd4c64630b7370e863fabd946cc",
+              "generation_id": "bd8c50530bf44a3898f7db1d73b34b9b",
+              "chunk_id": "f1d1185c6a669d8e2ba3c2011e4c73a1aded0cd4c64630b7370e863fabd946cc:p4:c0",
+              "filename": "phase9-audit.pdf",
+              "page": 4,
+              "extraction_method": "indra_ocr",
+              "supporting_excerpt": "Étalonnage du capteur A17. La pression étalon est 42 kPa. Vérifier le débit à 08:30.",
+              "truncated": false
+            }
+          ],
+          "claims": [
+            {
+              "text": "La pression étalon du capteur A17 est de 42 kPa.",
+              "evidence_ids": [
+                "S1"
+              ],
+              "claim_id": "C1",
+              "verification": "source_validated",
+              "findings": []
+            }
+          ],
+          "partial": false,
+          "conflict": false,
+          "retrieval": {
+            "requested_mode": "bm25",
+            "effective_mode": "bm25",
+            "top_k": 3,
+            "candidate_count": 3,
+            "context_passage_count": 2,
+            "fallback_reason": null,
+            "omitted_ranks": {
+              "3": "passage_limit"
+            },
+            "truncated_ranks": [],
+            "estimated_input_tokens": 1305,
+            "routing": null
+          },
+          "generation": {
+            "provider": "ollama",
+            "model": "qwen2.5:3b",
+            "prompt_version": "fr-claims-v1-concise-v2",
+            "duration_ms": 10867.001,
+            "input_tokens": 310,
+            "output_tokens": 45,
+            "model_load_ms": 4.162,
+            "tokens_per_second": 8.548
+          },
+          "timings": {
+            "snapshot_ms": 2.305,
+            "retrieval_ms": 1.714,
+            "context_ms": 0.202,
+            "parsing_ms": 0.106,
+            "citation_validation_ms": 0.523,
+            "semantic_verification_ms": null,
+            "total_ms": 11954.593
+          }
+        },
+        "retrieval_rounds": 1,
+        "generations": [
+          [
+            "f1d1185c6a669d8e2ba3c2011e4c73a1aded0cd4c64630b7370e863fabd946cc",
+            "bd8c50530bf44a3898f7db1d73b34b9b"
+          ]
+        ]
+      }
+    },
+    "detailed": {
+      "wall_ms": 13998.277299999245,
+      "message": {
+        "id": "c8e2cc33e09c45859fda8ae711ddf574",
+        "role": "assistant",
+        "status": "completed",
+        "stage": "final",
+        "created_at": "2026-12-12T21:53:40.333234+00:00",
+        "request": {
+          "question": "Quelle puissance nominale en kW est associée au moteur Boréal ?",
+          "document_id": "f1d1185c6a669d8e2ba3c2011e4c73a1aded0cd4c64630b7370e863fabd946cc",
+          "mode": "bm25",
+          "top_k": 3,
+          "verify_support": false,
+          "model": "v7-bigru",
+          "detail": "detailed",
+          "contextual": true,
+          "recover_evidence": false,
+          "reformulate": false,
+          "submission_id": "4f17b8dee4ef419988e0a948472990df"
+        },
+        "previous_question": "Quelle est la pression étalon du capteur A17 ?",
+        "parent_id": null,
+        "action": "answer",
+        "result": {
+          "answer_id": "c93ad9c5-0d7b-4d18-82d6-fbfc5ca4f4a5",
+          "question": "Quelle puissance nominale en kW est associée au moteur Boréal ?",
+          "status": "answered",
+          "answer": "Le moteur Boréal a une puissance nominale de 24 kW. [S1]\nLe moteur Atlas a une puissance nominale de 18 kW. [S2]",
+          "reason": null,
+          "citations": [
+            {
+              "citation_id": "S1",
+              "document_id": "f1d1185c6a669d8e2ba3c2011e4c73a1aded0cd4c64630b7370e863fabd946cc",
+              "generation_id": "bd8c50530bf44a3898f7db1d73b34b9b",
+              "chunk_id": "f1d1185c6a669d8e2ba3c2011e4c73a1aded0cd4c64630b7370e863fabd946cc:p2:c11",
+              "filename": "phase9-audit.pdf",
+              "page": 2,
+              "extraction_method": "pdf_text",
+              "supporting_excerpt": "Moteur: Boréal | Puissance (kW): 24 | Régime (tr/min): 900",
+              "truncated": false
+            },
+            {
+              "citation_id": "S2",
+              "document_id": "f1d1185c6a669d8e2ba3c2011e4c73a1aded0cd4c64630b7370e863fabd946cc",
+              "generation_id": "bd8c50530bf44a3898f7db1d73b34b9b",
+              "chunk_id": "f1d1185c6a669d8e2ba3c2011e4c73a1aded0cd4c64630b7370e863fabd946cc:p2:c10",
+              "filename": "phase9-audit.pdf",
+              "page": 2,
+              "extraction_method": "pdf_text",
+              "supporting_excerpt": "Moteur: Atlas | Puissance (kW): 18 | Régime (tr/min): 1250",
+              "truncated": false
+            }
+          ],
+          "claims": [
+            {
+              "text": "Le moteur Boréal a une puissance nominale de 24 kW.",
+              "evidence_ids": [
+                "S1"
+              ],
+              "claim_id": "C1",
+              "verification": "source_validated",
+              "findings": []
+            },
+            {
+              "text": "Le moteur Atlas a une puissance nominale de 18 kW.",
+              "evidence_ids": [
+                "S2"
+              ],
+              "claim_id": "C2",
+              "verification": "source_validated",
+              "findings": []
+            }
+          ],
+          "partial": true,
+          "conflict": false,
+          "retrieval": {
+            "requested_mode": "bm25",
+            "effective_mode": "bm25",
+            "top_k": 3,
+            "candidate_count": 3,
+            "context_passage_count": 3,
+            "fallback_reason": null,
+            "omitted_ranks": {},
+            "truncated_ranks": [],
+            "estimated_input_tokens": 1343,
+            "routing": null
+          },
+          "generation": {
+            "provider": "ollama",
+            "model": "qwen2.5:3b",
+            "prompt_version": "fr-claims-v1-detailed-v2",
+            "duration_ms": 13554.86,
+            "input_tokens": 334,
+            "output_tokens": 68,
+            "model_load_ms": 3.703,
+            "tokens_per_second": 8.264
+          },
+          "timings": {
+            "snapshot_ms": 2.474,
+            "retrieval_ms": 0.274,
+            "context_ms": 0.195,
+            "parsing_ms": 0.066,
+            "citation_validation_ms": 0.235,
+            "semantic_verification_ms": null,
+            "total_ms": 13632.712
+          }
+        },
+        "retrieval_rounds": 1,
+        "generations": [
+          [
+            "f1d1185c6a669d8e2ba3c2011e4c73a1aded0cd4c64630b7370e863fabd946cc",
+            "bd8c50530bf44a3898f7db1d73b34b9b"
+          ]
+        ]
+      }
+    },
+    "comprehensive": {
+      "wall_ms": 14756.733799999893,
+      "message": {
+        "id": "a371fae81d74472eb8193522f06b7d04",
+        "role": "assistant",
+        "status": "completed",
+        "stage": "final",
+        "created_at": "2026-12-12T21:53:54.327091+00:00",
+        "request": {
+          "question": "Compare en kW les puissances nominales des moteurs Atlas et Boréal.",
+          "document_id": "f1d1185c6a669d8e2ba3c2011e4c73a1aded0cd4c64630b7370e863fabd946cc",
+          "mode": "bm25",
+          "top_k": 3,
+          "verify_support": false,
+          "model": "v7-bigru",
+          "detail": "comprehensive",
+          "contextual": true,
+          "recover_evidence": false,
+          "reformulate": false,
+          "submission_id": "8f7af65ded274d93b9d3a886d6b89fa3"
+        },
+        "previous_question": "Quelle puissance nominale en kW est associée au moteur Boréal ?",
+        "parent_id": null,
+        "action": "answer",
+        "result": {
+          "answer_id": "1d403527-b021-44b2-85b2-8cb1e6f60177",
+          "question": "Compare en kW les puissances nominales des moteurs Atlas et Boréal.",
+          "status": "answered",
+          "answer": "Le moteur Atlas a une puissance nomale de 18 kW. [S2]\nLe moteur Boréal a une puissance nomale de 24 kW. [S3]",
+          "reason": null,
+          "citations": [
+            {
+              "citation_id": "S2",
+              "document_id": "f1d1185c6a669d8e2ba3c2011e4c73a1aded0cd4c64630b7370e863fabd946cc",
+              "generation_id": "bd8c50530bf44a3898f7db1d73b34b9b",
+              "chunk_id": "f1d1185c6a669d8e2ba3c2011e4c73a1aded0cd4c64630b7370e863fabd946cc:p2:c10",
+              "filename": "phase9-audit.pdf",
+              "page": 2,
+              "extraction_method": "pdf_text",
+              "supporting_excerpt": "Moteur: Atlas | Puissance (kW): 18 | Régime (tr/min): 1250",
+              "truncated": false
+            },
+            {
+              "citation_id": "S3",
+              "document_id": "f1d1185c6a669d8e2ba3c2011e4c73a1aded0cd4c64630b7370e863fabd946cc",
+              "generation_id": "bd8c50530bf44a3898f7db1d73b34b9b",
+              "chunk_id": "f1d1185c6a669d8e2ba3c2011e4c73a1aded0cd4c64630b7370e863fabd946cc:p2:c11",
+              "filename": "phase9-audit.pdf",
+              "page": 2,
+              "extraction_method": "pdf_text",
+              "supporting_excerpt": "Moteur: Boréal | Puissance (kW): 24 | Régime (tr/min): 900",
+              "truncated": false
+            }
+          ],
+          "claims": [
+            {
+              "text": "Le moteur Atlas a une puissance nomale de 18 kW.",
+              "evidence_ids": [
+                "S2"
+              ],
+              "claim_id": "C1",
+              "verification": "source_validated",
+              "findings": []
+            },
+            {
+              "text": "Le moteur Boréal a une puissance nomale de 24 kW.",
+              "evidence_ids": [
+                "S3"
+              ],
+              "claim_id": "C2",
+              "verification": "source_validated",
+              "findings": []
+            }
+          ],
+          "partial": false,
+          "conflict": false,
+          "retrieval": {
+            "requested_mode": "bm25",
+            "effective_mode": "bm25",
+            "top_k": 3,
+            "candidate_count": 3,
+            "context_passage_count": 3,
+            "fallback_reason": null,
+            "omitted_ranks": {},
+            "truncated_ranks": [],
+            "estimated_input_tokens": 1447,
+            "routing": null
+          },
+          "generation": {
+            "provider": "ollama",
+            "model": "qwen2.5:3b",
+            "prompt_version": "fr-claims-v1-comprehensive-v2",
+            "duration_ms": 14485.278,
+            "input_tokens": 357,
+            "output_tokens": 68,
+            "model_load_ms": 6.509,
+            "tokens_per_second": 8.529
+          },
+          "timings": {
+            "snapshot_ms": 2.535,
+            "retrieval_ms": 0.318,
+            "context_ms": 0.188,
+            "parsing_ms": 0.048,
+            "citation_validation_ms": 0.118,
+            "semantic_verification_ms": null,
+            "total_ms": 14568.395
+          }
+        },
+        "retrieval_rounds": 1,
+        "generations": [
+          [
+            "f1d1185c6a669d8e2ba3c2011e4c73a1aded0cd4c64630b7370e863fabd946cc",
+            "bd8c50530bf44a3898f7db1d73b34b9b"
+          ]
+        ]
+      }
+    }
+  },
+  "llm": {
+    "status": "available",
+    "available": true,
+    "provider": "ollama",
+    "model": "qwen2.5:3b"
+  },
+  "upload_ms": 6036.495299999842,
+  "processing": {
+    "extraction_policy": "pdf-layout-1",
+    "chunk_policy": "page-structure-bpe-1",
+    "ocr_preprocessing": "none",
+    "pages": [
+      {
+        "page": 1,
+        "classification": "reliable_native",
+        "methods": [
+          "pdf_text"
+        ],
+        "warnings": []
+      },
+      {
+        "page": 2,
+        "classification": "reliable_native",
+        "methods": [
+          "pdf_text"
+        ],
+        "warnings": []
+      },
+      {
+        "page": 3,
+        "classification": "reliable_native",
+        "methods": [
+          "pdf_text"
+        ],
+        "warnings": []
+      },
+      {
+        "page": 4,
+        "classification": "image_only",
+        "methods": [
+          "indra_ocr"
+        ],
+        "warnings": [
+          "scan_layout_unverified"
+        ]
+      },
+      {
+        "page": 5,
+        "classification": "mixed",
+        "methods": [
+          "indra_ocr",
+          "pdf_text"
+        ],
+        "warnings": [
+          "scan_layout_unverified"
+        ]
+      },
+      {
+        "page": 6,
+        "classification": "reliable_native",
+        "methods": [
+          "pdf_text"
+        ],
+        "warnings": []
+      },
+      {
+        "page": 7,
+        "classification": "empty",
+        "methods": [],
+        "warnings": []
+      }
+    ]
+  },
+  "status": "passed"
+}

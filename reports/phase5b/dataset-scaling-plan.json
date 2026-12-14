@@ -1,0 +1,13 @@
+{
+  "phase": "5c",
+  "status": "proposed_only",
+  "source_evidence": "Local collection metadata records unicamp-dl/mmarco, French train Parquet selection, seed 42 and buffered sampling. The recorded refs/convert/parquet is a mutable ref. Remote availability, exact revision, shard contents and terms still require verification.",
+  "acquisition_gates": ["Explicit authorization", "Resolve a provider commit and record SHA-256 per shard", "Freeze language, source role, schema, licensing and sampling procedure", "Establish independently verified exclusion of all held-out connected components under the planned normalizer before using the old split for claims"],
+  "targets": [16000, 50000, 100000, 200000],
+  "nesting": "Include the authorized 16000 baseline, then add whole eligible training groups in a fixed seeded order. Record achieved counts when group integrity prevents exact quotas.",
+  "split_protection": "Keep the current validation split frozen. Block candidate groups intersecting any protected query or passage component. Use an exclusion index from previously recorded authorized metadata or have an independent evaluation custodian perform exclusion under separate authorization. If unavailable, do not claim old held-out separation or use it for conclusions. Predeclare a newly isolated evaluation split with explicit collection provenance.",
+  "deduplication": ["Normalize NFC, whitespace and casefold consistently", "Exact triplet and text hash dedup", "Connected components across query and both passage roles", "Shingled near-duplicate candidate search plus manual threshold checks before using group-level exclusions"],
+  "sampling_diagnostics": ["Unique questions and negative passages", "Per-negative reuse", "Per-query known positive collisions", "Length and subject mix", "Labeled versus unjudged provenance", "Near-duplicate exclusions by source and split"],
+  "controls": ["Keep tokenizer, V3 loss, width, pooling and 192-token cap as the reference", "Fixed-step scale comparison first", "Matched-example or matched-epoch comparison separately", "Evaluate on frozen historical and supplementary development fixtures and adjudicated document evidence when available"],
+  "storage": "Stream pinned source shards and write chunked, typed records. Build component/signature index offline, atomically export manifests and use compact token IDs or memory-mapped arrays. Bound shuffle buffers and avoid materializing a 200k Python token dictionary."
+}

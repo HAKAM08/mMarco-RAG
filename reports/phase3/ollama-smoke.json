@@ -1,0 +1,116 @@
+{
+  "dataset": "spark-synthetic-pdf-v1",
+  "execution_status": "failed",
+  "health": {
+    "status": "available",
+    "available": true,
+    "provider": "ollama",
+    "model": "qwen2.5:3b"
+  },
+  "settings": {
+    "provider": "ollama",
+    "model": "qwen2.5:3b",
+    "timeout_seconds": 180,
+    "connect_seconds": 2,
+    "context_window": 4096,
+    "max_output_tokens": 384,
+    "temperature": 0.1,
+    "evidence_budget": 2400,
+    "max_passages": 5
+  },
+  "upload": {
+    "document_id": "a41e19d684062cb750870ec667496513f882c435bf9eb84b232d624c17b6d72b",
+    "filename": "spark-synthetique.pdf",
+    "pages_with_text": 2,
+    "chunks": 2,
+    "embedding_dimensions": 128,
+    "generation_id": "21d64f886ea745438fadc54889130643",
+    "embedding_space_id": "dcaba3359a50e93e9b55b3ef7106cc57575ccd0e13a3ca2ce607918c13f5b880"
+  },
+  "retrieval": {
+    "mode": "bm25",
+    "top_k": 10
+  },
+  "cases": [
+    {
+      "http_status": 502,
+      "response": {
+        "answer_id": "ded806a0-8c3b-4b46-aa58-a7443bcc9498",
+        "question": "Quel composant de Spark permet de traiter les données en temps réel ?",
+        "status": "invalid_generated_response",
+        "answer": null,
+        "reason": "invalid_citations_or_content",
+        "citations": [],
+        "retrieval": {
+          "requested_mode": "bm25",
+          "effective_mode": "bm25",
+          "top_k": 10,
+          "candidate_count": 2,
+          "context_passage_count": 2,
+          "fallback_reason": null,
+          "omitted_ranks": {},
+          "truncated_ranks": [],
+          "estimated_input_tokens": 1443
+        },
+        "generation": {
+          "provider": "ollama",
+          "model": "qwen2.5:3b",
+          "prompt_version": "fr-grounded-v1",
+          "duration_ms": 22956.299,
+          "input_tokens": 295,
+          "output_tokens": 32,
+          "model_load_ms": 8215.128,
+          "tokens_per_second": 7.618
+        },
+        "timings": {
+          "snapshot_ms": 0.736,
+          "retrieval_ms": 0.742,
+          "context_ms": 0.139,
+          "parsing_ms": 2.35,
+          "citation_validation_ms": 0.343,
+          "total_ms": 22977.288
+        }
+      }
+    },
+    {
+      "http_status": 502,
+      "response": {
+        "answer_id": "913cf42e-5f98-4990-b4a5-36f1066abd85",
+        "question": "Quel est le budget annuel en euros du projet Spark ?",
+        "status": "invalid_generated_response",
+        "answer": null,
+        "reason": "invalid_citations_or_content",
+        "citations": [],
+        "retrieval": {
+          "requested_mode": "bm25",
+          "effective_mode": "bm25",
+          "top_k": 10,
+          "candidate_count": 2,
+          "context_passage_count": 2,
+          "fallback_reason": null,
+          "omitted_ranks": {},
+          "truncated_ranks": [],
+          "estimated_input_tokens": 1424
+        },
+        "generation": {
+          "provider": "ollama",
+          "model": "qwen2.5:3b",
+          "prompt_version": "fr-grounded-v1",
+          "duration_ms": 8816.061,
+          "input_tokens": 291,
+          "output_tokens": 32,
+          "model_load_ms": 6.548,
+          "tokens_per_second": 6.847
+        },
+        "timings": {
+          "snapshot_ms": 0.715,
+          "retrieval_ms": 0.191,
+          "context_ms": 0.203,
+          "parsing_ms": 0.054,
+          "citation_validation_ms": 0.022,
+          "total_ms": 8818.674
+        }
+      }
+    }
+  ]
+}

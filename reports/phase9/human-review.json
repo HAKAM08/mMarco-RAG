@@ -1,0 +1,58 @@
+{
+  "status": "pending_authorized_documents_and_reviewers",
+  "language": "fr",
+  "workflow_base": "../phase8/review-workflow.json",
+  "development": {
+    "status": "design_only",
+    "suggested_case_count": 24,
+    "case_plan": [
+      {"document_type": "native_course_pdf", "tasks": ["exact terminology", "definition", "paraphrase", "multi-passage"]},
+      {"document_type": "technical_manual", "tasks": ["identifier lookup", "numerical conditions", "code explanation", "unsupported answer"]},
+      {"document_type": "scanned_course_notes", "tasks": ["French accent retention", "rotated scan", "page citation", "OCR numeral fidelity"]},
+      {"document_type": "mixed_pdf", "tasks": ["scan-only evidence", "native-plus-scan reasoning", "contextual follow-up"]},
+      {"document_type": "native_ruled_table", "tasks": ["row-column association", "unit preservation", "compare rows"]},
+      {"document_type": "multi_column_pdf", "tasks": ["reading order", "multiple documents", "conflicting evidence"]}
+    ],
+    "cases": []
+  },
+  "final": {
+    "status": "unfrozen_not_scored",
+    "cases": [],
+    "manifest_sha256": null,
+    "required_disjointness": ["document fingerprints", "authored questions"],
+    "promotion": {
+      "minimum_recall_gain_over_l0_pp": 1.0,
+      "maximum_p95_multiple_of_l0": 2.0,
+      "maximum_recall_loss_to_fixed_hybrid_pp": 0.5,
+      "minimum_latency_reduction_to_fixed_hybrid_percent": 25,
+      "require_paired_intervals": true,
+      "require_no_observed_isolation_or_citation_regression": true
+    }
+  },
+  "case_schema": {
+    "id": null,
+    "split": null,
+    "category": null,
+    "question": null,
+    "prior_turns": [],
+    "documents": [{"sha256": null, "generation_id": null, "ingestion_policy": null, "permission_reference": null}],
+    "expected_answer_or_rubric": null,
+    "answerable": null,
+    "evidence_groups": [
+      {"group_id": null, "alternatives": [{"document_sha256": null, "generation_id": null, "physical_page": null,
+        "chunk_id": null, "exact_span": null, "relevance_0_to_2": null}]}
+    ],
+    "ocr_transcription": {"physical_page": null, "reference_text": null, "reviewer_1": null, "reviewer_2": null},
+    "reviewer_1": {"id": null, "judgment": null, "confidence_1_to_5": null},
+    "reviewer_2": {"id": null, "judgment": null, "confidence_1_to_5": null},
+    "adjudicator": {"id": null, "status": "pending", "notes": null}
+  },
+  "instructions": [
+    "Obtain permission and retain the exact document bytes, physical page numbers and manifest for each extraction generation.",
+    "Assign two reviewers to transcribe scan pages independently. Resolve disagreement before computing CER or WER on real documents.",
+    "Keep the final collection disjoint from development. Reviewers label claims and evidence independently with systems and decisions blinded.",
+    "Resolve disagreements with a third reviewer and freeze authorized bytes, generations, questions, evidence labels and ranking protocol in a hashed manifest.",
+    "Do not open final results before freezing selected systems and thresholds. Use per-question paired intervals for the frozen evaluation.",
+    "Keep synthetic reference text and all observed human judgments in separate datasets. Do not promote a system automatically."
+  ]
+}

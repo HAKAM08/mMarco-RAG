@@ -1,0 +1,14 @@
+{
+  "trainable_parameters": {
+    "mean": 578432,
+    "attention": 578561,
+    "hidden128": 693888,
+    "token128": 1115008,
+    "output256": 594944
+  },
+  "uniform_initialization_max_abs_vector_difference": 8.940696716308594e-08,
+  "max_pad_attention": 0.0,
+  "max_entropy_difference_from_log_length": 9.5367431640625e-07,
+  "sample": "first 64 pinned validation positives",
+  "attention_training": "deferred"
+}

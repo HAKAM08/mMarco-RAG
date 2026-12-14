@@ -1,0 +1,1328 @@
+{
+  "schema_version": 1,
+  "started_at_utc": "2026-12-02T23:55:29.667521+00:00",
+  "status": "completed",
+  "configuration": {
+    "seed": 42,
+    "max_queries": 300,
+    "threads": 4,
+    "batch_size": 32,
+    "historical_batch_size": 48,
+    "reranker_batch_size": 32,
+    "warmup": 10,
+    "examples_per_group": 2,
+    "active_only": true
+  },
+  "timing_method": "Single-query serial perf_counter on a preloaded active-generation snapshot; dense numerical and compatibility checks included; HTTP, storage reads, response serialization and cold starts excluded",
+  "historical": {
+    "BM25": {
+      "Recall@1": 0.64,
+      "Recall@3": 0.825,
+      "Recall@5": 0.8667,
+      "Recall@10": 0.8867,
+      "MRR@10": 0.7372,
+      "nDCG@10": 0.7734,
+      "Hit@5": 0.87
+    },
+    "V3 Control": {
+      "Recall@1": 0.15,
+      "Recall@3": 0.2533,
+      "Recall@5": 0.29,
+      "Recall@10": 0.3667,
+      "MRR@10": 0.2121,
+      "nDCG@10": 0.2488,
+      "Hit@5": 0.29
+    }
+  },
+  "application": {
+    "BM25": {
+      "metrics": {
+        "Recall@1": 0.64,
+        "Recall@3": 0.825,
+        "Recall@5": 0.8667,
+        "Recall@10": 0.8867,
+        "MRR@10": 0.7372,
+        "nDCG@10": 0.7734,
+        "Hit@5": 0.87
+      },
+      "latency": {
+        "query_encoding": null,
+        "retrieval": {
+          "samples": 300,
+          "median_ms": 203.8163,
+          "p95_ms": 265.1304
+        },
+        "end_to_end": {
+          "samples": 300,
+          "median_ms": 203.8168,
+          "p95_ms": 265.1309
+        }
+      },
+      "returned_fewer_than_10": 1,
+      "vs_historical": {
+        "ordered_top_1_changed": 0,
+        "ordered_top_5_changed": 1,
+        "ordered_top_10_changed": 1
+      }
+    },
+    "V3 Control": {
+      "metrics": {
+        "Recall@1": 0.15,
+        "Recall@3": 0.2533,
+        "Recall@5": 0.29,
+        "Recall@10": 0.3667,
+        "MRR@10": 0.2121,
+        "nDCG@10": 0.2488,
+        "Hit@5": 0.29
+      },
+      "latency": {
+        "query_encoding": {
+          "samples": 300,
+          "median_ms": 2.4044,
+          "p95_ms": 4.1458
+        },
+        "retrieval": {
+          "samples": 300,
+          "median_ms": 112.0436,
+          "p95_ms": 141.9583
+        },
+        "end_to_end": {
+          "samples": 300,
+          "median_ms": 114.6116,
+          "p95_ms": 145.6449
+        }
+      },
+      "returned_fewer_than_10": 0,
+      "vs_historical": {
+        "ordered_top_1_changed": 0,
+        "ordered_top_5_changed": 0,
+        "ordered_top_10_changed": 0
+      },
+      "indexing": {
+        "encoding_seconds": 3.1654856000095606,
+        "total_seconds": 3.170430700003635,
+        "passages_per_second": 770.1819904006629,
+        "generation_publication_seconds": 2.2379551000194624,
+        "encoding_through_publication_seconds": 5.4083858000230975,
+        "vector_cache_key": "a3ef0029074779788e7672b610ae3c8b8f879689766f108f29515566fd25f6c1",
+        "max_norm_error": 1.1920928955078125e-07
+      }
+    }
+  },
+  "models": {
+    "V3 Control": {
+      "checkpoint": "checkpoints/v3/control_best.pt",
+      "tokenizer": "models/v2/tokenizer.json",
+      "architecture": "src.model.encoder_v2.BiGRUEncoderV2",
+      "checkpoint_sha256": "4392d79c9f93997313bc5c3a7f17a6492f5be41dfc106f2981a18caf8372182a",
+      "tokenizer_sha256": "613bbaef4682ee7a6c25e90953ee6dddb260694bc3a932b333625f2388ecc2bd",
+      "max_sequence_length": 192,
+      "dimensions": 128,
+      "pooling": "length-masked mean",
+      "normalization": "L2",
+      "similarity": {
+        "local": "dot product",
+        "atlas": "cosine"
+      },
+      "preprocessing": {
+        "version": "serving-byte-bpe-prefix-v1",
+        "normalizer": "NFC",
+        "case_preserved": true,
+        "add_prefix_space": false,
+        "add_special_tokens": false,
+        "truncation": "keep prefix",
+        "empty_sequence": "[UNK]",
+        "padding": "dynamic right padding",
+        "pad_id": 0,
+        "unk_id": 1
+      },
+      "compatibility_id": "006e83ebec0895abfbdc9a24e0ac65b53c1bf16e72a04651f273254040491917",
+      "vocabulary_size": 8000,
+      "trainable_parameters": 578432,
+      "checkpoint_metadata": {
+        "model_args": {
+          "vocab_size": 8000,
+          "pad_id": 0,
+          "embedding_dim": 64,
+          "hidden_dim": 64,
+          "output_dim": 128,
+          "dropout": 0.2
+        },
+        "max_length": 192,
+        "seed": 42,
+        "tokenizer_sha256": "613bbaef4682ee7a6c25e90953ee6dddb260694bc3a932b333625f2388ecc2bd",
+        "best_epoch": 2,
+        "best_val_loss": 1.9039451932907105,
+        "best_val_pairwise_accuracy": 0.722,
+        "source_checkpoint": "checkpoints/v2_extension/encoder_v2_extended_final.pt",
+        "continuation_learning_rate": 0.0001,
+        "continuation_extra_epoch": 4,
+        "v3_variant": "control",
+        "v3_mined_weight": 0.0,
+        "v3_mined_candidates_used": 0,
+        "v3_seed": 44,
+        "v3_learning_rate": 0.0001,
+        "v3_train_sha256": "fbae0d563d1078b765818eb5f8c7387876f378a8d9065356eba7c111e2d3a0b4"
+      },
+      "serving_manifest": {
+        "embedding_space_id": "dcaba3359a50e93e9b55b3ef7106cc57575ccd0e13a3ca2ce607918c13f5b880",
+        "architecture": "BiGRUEncoderV2",
+        "model_version": "1",
+        "checkpoint_sha256": "4392d79c9f93997313bc5c3a7f17a6492f5be41dfc106f2981a18caf8372182a",
+        "tokenizer_sha256": "613bbaef4682ee7a6c25e90953ee6dddb260694bc3a932b333625f2388ecc2bd",
+        "vocabulary_size": 8000,
+        "max_sequence_length": 192,
+        "dimensions": 128,
+        "token_embedding_width": 64,
+        "hidden_width": 64,
+        "dropout": 0.2,
+        "pad_id": 0,
+        "unk_id": 1,
+        "schema_version": 1,
+        "pooling": "length-masked mean",
+        "normalization": "L2",
+        "similarity": "cosine",
+        "preprocessing_version": "byte-bpe-nfc-case-preserved-prefix-right-pad-v1",
+        "numeric_representation": "float32"
+      }
+    }
+  },
+  "environment": {
+    "git_commit": null,
+    "os": "Windows-10-10.0.19045-SP0",
+    "cpu": "Intel(R) Core(TM) i7-4770HQ CPU @ 2.20GHz",
+    "logical_cpus": 8,
+    "python": "3.11.9",
+    "torch": "2.15.0+cpu",
+    "numpy": "2.4.6",
+    "tokenizers": "0.23.3",
+    "torch_threads": 4,
+    "python_hash_seed": "42"
+  },
+  "dataset": {
+    "rows": 2000,
+    "unique_exact_queries": 1954,
+    "sampled_queries": 300,
+    "repeated_query_rows": 46,
+    "repeated_passage_occurrences": 1562,
+    "exact_duplicate_triplet_rows": 0,
+    "candidate_count": 2438,
+    "positive_texts": 1962,
+    "negative_texts": 477,
+    "texts_in_both_roles": 1,
+    "normalized_query_count": 1954,
+    "normalized_passage_count": 2438,
+    "queries_with_exact_label_conflicts": 0,
+    "multi_positive_queries": 10,
+    "sampled_multi_positive_queries": 3,
+    "ordered_corpus_sha256": "a5103baad1395bbc2a594b10f8faa009b24e5e5db60e76646fe0e7ed8a92ba53",
+    "ordered_queries_sha256": "bf137e91af75727f2670f90fabf4f8eb2c30fe507ff39b37bcea75fdbb5c1ac9",
+    "qrels_sha256": "8d974e0dd9fc5a574dba0a4ee57702b2381a33f4ceb9a738f3daa02f32ca7743",
+    "passage_ids": "p + eight-digit zero-based index of lexicographically sorted exact text",
+    "path": "data/processed/v2/validation.jsonl",
+    "split": "validation",
+    "file_sha256": "9e4548797ccba38eee2d6a80965b2f9edff98be0590fd8a72991a79fa99d1991",
+    "passages_above_active_token_cap": 113
+  },
+  "active_application_model": {
+    "model": "V3 Control",
+    "checkpoint": "checkpoints/v3/control_best.pt",
+    "checkpoint_sha256": "4392d79c9f93997313bc5c3a7f17a6492f5be41dfc106f2981a18caf8372182a",
+    "override": false
+  },
+  "complementarity": {
+    "hit_at_5_counts": {
+      "bm25_only": 176,
+      "neural_only": 2,
+      "both": 85,
+      "neither": 37
+    },
+    "oracle_union_hit_count": 263,
+    "oracle_union_hit_rate": 0.8767,
+    "oracle_union_recall_at_5_ceiling": 0.8733,
+    "examples": {
+      "bm25_only": [
+        {
+          "query": "Cortana peut-il transférer des messages sms au PC",
+          "query_bpe_tokens": [
+            "C",
+            "ort",
+            "ana",
+            "Ġpeut",
+            "-",
+            "il",
+            "ĠtransfÃ©rer",
+            "Ġdes",
+            "Ġmessages",
+            "Ġs",
+            "m",
+            "s",
+            "Ġau",
+            "ĠPC"
+          ],
+          "query_token_document_frequency": {
+            "au": 696,
+            "cortana": 2,
+            "des": 1308,
+            "il": 543,
+            "messages": 7,
+            "pc": 6,
+            "peut": 314,
+            "sms": 6,
+            "transférer": 5
+          },
+          "gold": [
+            {
+              "passage_id": "p00000453",
+              "text": "Cortana informera les utilisateurs mobiles de Windows 10 de tout appel manqué et pourra ensuite répondre directement depuis leur PC. Microsoft affirme que les utilisateurs de PC exécutant Windows 10 build 10565 peuvent même envoyer des SMS directement à partir de leur PC en tapant ou en disant simplement Texte suivi du nom d'un contact à Cortana. Cortana sur votre PC prendra le message et l'enverra depuis votre téléphone. Cette fonctionnalité fonctionne en utilisant le même compte Microsoft sur le téléphone et le PC. Microsoft autorise également les utilisateurs à désactiver cette fonctionnalité à partir du bloc-notes de Cortana.",
+              "bpe_tokens": 145,
+              "truncated_for_dense": false
+            }
+          ],
+          "bm25": [
+            {
+              "rank": 1,
+              "score": 34.51347283690389,
+              "annotated_relevant": false,
+              "passage_id": "p00000074",
+              "text": "1 Vous pouvez sauvegarder les messages SMS AVANT que votre boîte de réception ne soit pleine. 2 Vous pouvez imprimer vos SMS ; 3 Vous pouvez afficher, gérer, modifier et supprimer les anciens SMS iPhone sur votre PC. 4 Vous pouvez transférer des SMS de l'iPhone vers un PC ou un Mac au format texte, ANTS ou MHT.",
+              "bpe_tokens": 87,
+              "truncated_for_dense": false
+            },
+            {
+              "rank": 2,
+              "score": 27.037514017982666,
+              "annotated_relevant": true,
+              "passage_id": "p00000453",
+              "text": "Cortana informera les utilisateurs mobiles de Windows 10 de tout appel manqué et pourra ensuite répondre directement depuis leur PC. Microsoft affirme que les utilisateurs de PC exécutant Windows 10 build 10565 peuvent même envoyer des SMS directement à partir de leur PC en tapant ou en disant simplement Texte suivi du nom d'un contact à Cortana. Cortana sur votre PC prendra le message et l'enverra depuis votre téléphone. Cette fonctionnalité fonctionne en utilisant le même compte Microsoft sur le téléphone et le PC. Microsoft autorise également les utilisateurs à désactiver cette fonctionnalité à partir du bloc-notes de Cortana.",
+              "bpe_tokens": 145,
+              "truncated_for_dense": false
+            },
+            {
+              "rank": 3,
+              "score": 18.4106982143473,
+              "annotated_relevant": false,
+              "passage_id": "p00002045",
+              "text": "Sur l'interface principale, choisissez la dernière option \"Récupérer à partir de la sauvegarde iCloud\". Vous devez vous connecter à votre compte iCloud à partir du logiciel. Étape 2. Téléchargez la sauvegarde iCloud. Vous devez d'abord télécharger le fichier de sauvegarde iCloud, puis analyser le fichier de sauvegarde pour trouver vos messages texte perdus/supprimés. Étape 3. Récupérez les SMS. Le logiciel de récupération de SMS de l'iPhone listera tous les messages texte dans la section « messages ». Vous pouvez sélectionner les messages et les récupérer facilement. Nous vous présentons les 3 méthodes ci-dessus pour récupérer vos messages texte perdus ou supprimés de l'iPhone. Vous pouvez facilement récupérer vos SMS iPhone. Cependant, nous pensons que personne ne veut perdre des messages texte importants de l'iPhone. Donc, dans votre utilisation quotidienne, assurez-vous d'abord de ne pas toujours supprimer vos messages texte importants.",
+              "bpe_tokens": 244,
+              "truncated_for_dense": true
+            },
+            {
+              "rank": 4,
+              "score": 17.01578123737641,
+              "annotated_relevant": false,
+              "passage_id": "p00001181",
+              "text": "Langage SMS. Langage SMS, abrégé we are to we r. La langue SMS, textee ou langue textuelle est la langue abrégée et l'argot couramment utilisés avec la messagerie texte sur téléphone mobile ou d'autres communications Internet telles que le courrier électronique et la messagerie instantanée. Trois caractéristiques des premiers messages sur téléphone mobile incitaient les utilisateurs à utiliser des abréviations :",
+              "bpe_tokens": 92,
+              "truncated_for_dense": false
+            },
+            {
+              "rank": 5,
+              "score": 12.960400566452648,
+              "annotated_relevant": false,
+              "passage_id": "p00002316",
+              "text": "We Happy Few date de sortie sur PC (Early Access), Xbox One (Game Preview) 26 juillet 2016 Il y a 8 mois (US) ! We Happy Few est sorti sur PC (Early Access) et Xbox One (Game Preview) il y a 261 jours aux États-Unis et au Royaume-Uni.",
+              "bpe_tokens": 83,
+              "truncated_for_dense": false
+            }
+          ],
+          "dense": [
+            {
+              "rank": 1,
+              "score": 0.5973083225110449,
+              "annotated_relevant": false,
+              "passage_id": "p00001950",
+              "text": "Scannez la surface épithéliale pour trouver des régions où l'épithélium est coupé dans une section perpendiculaire à la lame basale. Deux types distincts de cellules cylindriques sont présents dans cet épithélium, les cellules ciliées et les cellules sécrétoires non ciliées. Mesurez la hauteur des cils et comparez-la à la hauteur de la bordure striée composée de microvillosités dans la diapositive précédente 32. La surface épithéliale peut-elle trouver des régions où l'épithélium est coupé dans une section perpendiculaire à la lame basale. Deux types distincts de cellules cylindriques sont présents dans cet épithélium, les cellules ciliées et les cellules sécrétoires non ciliées.",
+              "bpe_tokens": 183,
+              "truncated_for_dense": false
+            },
+            {
+              "rank": 2,
+              "score": 0.5390521379232646,
+              "annotated_relevant": false,
+              "passage_id": "p00002062",
+              "text": "Tant que d'autres facteurs déterminants sont exclus, il est sans danger et peut fonctionner aussi bien pour les cheveux noirs que pour les autres couleurs de cheveux. Pourtant, ce n'est pas une garantie que cela vous donnera des résultats positifs. « Je prends 1 pilule de biotine 5000mcg par jour, plus 1 méga-multivitamines et 1 MSM 1000MG par jour. Je prends de la biotine depuis 10 semaines maintenant et j'ai remarqué une différence considérable dans ma nouvelle croissance. Je suis une femme afro-américaine avec une texture de cheveux 4A/4B (assez crépus).ÃƒÂ¢Ã‚â‚¬Ã‚ [amazon.com].",
+              "bpe_tokens": 160,
+              "truncated_for_dense": false
+            },
+            {
+              "rank": 3,
+              "score": 0.5112883339015747,
+              "annotated_relevant": false,
+              "passage_id": "p00001405",
+              "text": "Les cellules musculaires cardiaques ou cardiomyocytes (également appelés myocardiocytes ou myocytes cardiaques) sont les cellules musculaires (myocytes) qui composent le muscle cardiaque. Chaque cellule myocardique contient des myofibrilles, qui sont des organites spécialisés constitués de longues chaînes de sarcomères, les unités contractiles fondamentales de cellules musculaires. Les cardiomyocytes présentent des stries similaires à celles des cellules musculaires squelettiques, mais contrairement aux cellules squelettiques multinucléées, ils ne contiennent qu'un seul noyau. Les ardiomyocytes constituent les oreillettes (les chambres dans lesquelles le sang pénètre dans le cœur) et les ventricules (les chambres où le sang est collecté et pompé hors du cœur). Ces cellules doivent pouvoir raccourcir et allonger leurs fibres et les fibres doivent être suffisamment souples pour s'étirer.",
+              "bpe_tokens": 199,
+              "truncated_for_dense": true
+            },
+            {
+              "rank": 4,
+              "score": 0.508601537153527,
+              "annotated_relevant": false,
+              "passage_id": "p00002060",
+              "text": "Taille des casquettes : OO, Guide des tailles de pilules. La formule à triple action aide votre corps à combattre le stress. Trois herbes adaptogènes séculaires dans une capsule pratique. Aide à dynamiser votre corps et votre esprit. Ne laissez pas le stress compromettre votre santé, préparez-vous avec notre complexe de curcuma, ashwagandha et ginseng. Cette formule unique combine trois des herbes adaptogènes les plus efficaces et éprouvées de la nature pour vous aider à dynamiser votre esprit afin que vous puissiez relever les défis d'un stress mental et physique accru. Taille aps: OO, Pill Size Guide. La formule à triple action aide votre corps à combattre le stress. Trois herbes adaptogènes séculaires dans une capsule pratique. Aide à dynamiser votre corps et votre esprit. Ne laissez pas le stress compromettre votre santé, préparez-vous avec notre complexe de curcuma, d'ashwagandha et de ginseng.",
+              "bpe_tokens": 252,
+              "truncated_for_dense": true
+            },
+            {
+              "rank": 5,
+              "score": 0.49045590041335363,
+              "annotated_relevant": false,
+              "passage_id": "p00001873",
+              "text": "Rappelez-vous : il y a une différence entre la terre et la saleté. La saleté est ce que vous obtenez sur vos vêtements et vos mains lorsque vous travaillez dans le sol. Le sol est composé d'éléments qui se décomposent depuis la création de la terre. Le sol est composé de substrat rocheux et de pierres de montagne décomposées au fil des éons par le vent et la pluie.",
+              "bpe_tokens": 95,
+              "truncated_for_dense": false
+            }
+          ]
+        },
+        {
+          "query": "Est-ce que les symptômes de Lyme vont et viennent",
+          "query_bpe_tokens": [
+            "Est",
+            "-",
+            "ce",
+            "Ġque",
+            "Ġles",
+            "ĠsymptÃ´mes",
+            "Ġde",
+            "ĠL",
+            "yme",
+            "Ġvont",
+            "Ġet",
+            "Ġv",
+            "iennent"
+          ],
+          "query_token_document_frequency": {
+            "ce": 352,
+            "de": 2308,
+            "est": 1506,
+            "et": 1786,
+            "les": 1458,
+            "lyme": 11,
+            "que": 815,
+            "symptômes": 71,
+            "viennent": 5,
+            "vont": 9
+          },
+          "gold": [
+            {
+              "passage_id": "p00001511",
+              "text": "Les symptômes vont et viennent. HealingWell.com Forum > Maladies et affections > Maladie de Lyme > Les symptômes vont et viennent. Je n'ai pas encore reçu de diagnostic de maladie de Lyme, mais grâce à mes propres recherches, je pense qu'il y a de fortes chances que j'aie la maladie de Lyme. J'ai un rendez-vous LLMD le 28 juin avec le Dr S en PA. Je crois que j'ai été mordu il y a environ 6 à 7 semaines pendant mes vacances. La chose la plus difficile pour moi est que les symptômes vont et viennent toujours.",
+              "bpe_tokens": 143,
+              "truncated_for_dense": false
+            }
+          ],
+          "bm25": [
+            {
+              "rank": 1,
+              "score": 34.06632969574612,
+              "annotated_relevant": true,
+              "passage_id": "p00001511",
+              "text": "Les symptômes vont et viennent. HealingWell.com Forum > Maladies et affections > Maladie de Lyme > Les symptômes vont et viennent. Je n'ai pas encore reçu de diagnostic de maladie de Lyme, mais grâce à mes propres recherches, je pense qu'il y a de fortes chances que j'aie la maladie de Lyme. J'ai un rendez-vous LLMD le 28 juin avec le Dr S en PA. Je crois que j'ai été mordu il y a environ 6 à 7 semaines pendant mes vacances. La chose la plus difficile pour moi est que les symptômes vont et viennent toujours.",
+              "bpe_tokens": 143,
+              "truncated_for_dense": false
+            },
+            {
+              "rank": 2,
+              "score": 15.723979068909369,
+              "annotated_relevant": false,
+              "passage_id": "p00002049",
+              "text": "Symptômes de la cardite de Lyme. En plus des symptômes de maladie cardiaque mentionnés ci-dessus, les symptômes de la cardite de Lyme peuvent inclure un évanouissement, des palpitations dans le cou, des étourdissements, une dyspnée, une syncope et des difficultés respiratoires en position allongée ou en dormant.",
+              "bpe_tokens": 82,
+              "truncated_for_dense": false
+            },
+            {
+              "rank": 3,
+              "score": 15.12883769990277,
+              "annotated_relevant": false,
+              "passage_id": "p00002050",
+              "text": "Symptômes de la maladie des piqûres de tiques. Les patients présentant des symptômes précoces de la maladie de Lyme présentent une éruption cutanée caractéristique (érythème migrant) accompagnée de symptômes non spécifiques (par exemple, fièvre, malaise, fatigue, maux de tête, myalgie et arthralgie). La maladie de Lyme peut généralement être traitée avec succès avec des antibiotiques standard.",
+              "bpe_tokens": 94,
+              "truncated_for_dense": false
+            },
+            {
+              "rank": 4,
+              "score": 14.311089265921856,
+              "annotated_relevant": false,
+              "passage_id": "p00001721",
+              "text": "Parce que les symptômes de la SLA incluent la fatigue, la faiblesse musculaire et les contractions musculaires au début, cela peut ressembler à d'autres maladies très traitables. Une maladie qui survient généralement est la maladie de Lyme. et généralement dans un bilan diagnostique, un neurologue peut facilement séparer la sclérose en plaques des infections de Lyme, soit cliniquement, soit avec des tests",
+              "bpe_tokens": 86,
+              "truncated_for_dense": false
+            },
+            {
+              "rank": 5,
+              "score": 13.890077613150586,
+              "annotated_relevant": false,
+              "passage_id": "p00001576",
+              "text": "Maladies avec des symptômes similaires. De nombreuses autres maladies peuvent imiter diverses caractéristiques de la maladie de Lyme. Selon les symptômes, un médecin peut être en mesure d'effectuer les évaluations nécessaires pour écarter d'autres conditions. D'autres infections peuvent produire de la fièvre, des maux de tête, des douleurs musculaires, de la fatigue et certaines des caractéristiques neurologiques ou cardiaques de la maladie de Lyme précoce.",
+              "bpe_tokens": 94,
+              "truncated_for_dense": false
+            }
+          ],
+          "dense": [
+            {
+              "rank": 1,
+              "score": 0.5465451285167239,
+              "annotated_relevant": false,
+              "passage_id": "p00002005",
+              "text": "Si vous êtes actuellement aux prises avec une grippe, quelques questions vous viennent à l'esprit : combien de temps cela dure-t-il habituellement et que pouvez-vous faire pour récupérer rapidement ? Cet article répondra à ces questions et fournira d'autres faits et conseils utiles pour vous aider à traverser la saison de la grippe. Quels sont les symptômes de la grippe ?",
+              "bpe_tokens": 82,
+              "truncated_for_dense": false
+            },
+            {
+              "rank": 2,
+              "score": 0.539238988357082,
+              "annotated_relevant": false,
+              "passage_id": "p00000495",
+              "text": "Dans les zones endémiques, les patients présentant un érythème migrant probable et une source récente d'exposition aux tiques doivent être mis sous traitement sans tests sanguins. À ce stade précoce (les premières semaines de la maladie), la probabilité clinique de la maladie de Lyme est élevée et la sensibilité des tests sérologiques est faible.",
+              "bpe_tokens": 80,
+              "truncated_for_dense": false
+            },
+            {
+              "rank": 3,
+              "score": 0.53452488892131,
+              "annotated_relevant": false,
+              "passage_id": "p00000739",
+              "text": "Géographie physique. La géographie physique est l'étude des systèmes naturels et des cycles qui interagissent au sein de la couche de vie de la Terre où la terre et les océans rencontrent l'atmosphère.",
+              "bpe_tokens": 47,
+              "truncated_for_dense": false
+            },
+            {
+              "rank": 4,
+              "score": 0.5201403784882185,
+              "annotated_relevant": false,
+              "passage_id": "p00001052",
+              "text": "La géoscience environnementale est un domaine interdisciplinaire qui applique les géosciences telles que la géologie, l'hydrologie et la science du sol, les connaissances et les techniques à l'évaluation, la surveillance et la résolution des problèmes environnementaux résultant de l'intersection de la Terre. les processus naturels et les efforts humains.",
+              "bpe_tokens": 83,
+              "truncated_for_dense": false
+            },
+            {
+              "rank": 5,
+              "score": 0.4718968544333495,
+              "annotated_relevant": false,
+              "passage_id": "p00000797",
+              "text": "Il ne doit pas être utilisé pour la collecte de sang pour les niveaux de lithium. L'héparine est le seul anticoagulant qui doit être utilisé dans un dispositif de prélèvement sanguin pour la détermination du pH, des gaz du sang, des électrolytes et du calcium ionisé. L'héparine ne doit pas être utilisée pour les tests de coagulation ou d'hématologie. L'héparine utilisée dans les BD Vacutainer® Blood Collection Tubes et les BD Microtainer® Tubes est sans conservateur. La plage d'héparine recommandée dans les tubes sous vide est de 10 à 30 unités USP d'héparine/mL de sang.",
+              "bpe_tokens": 164,
+              "truncated_for_dense": false
+            }
+          ]
+        }
+      ],
+      "neural_only": [
+        {
+          "query": "combien de temps faut-il s'échauffer",
+          "query_bpe_tokens": [
+            "combien",
+            "Ġde",
+            "Ġtemps",
+            "Ġfaut",
+            "-",
+            "il",
+            "Ġs",
+            "'",
+            "Ã©ch",
+            "au",
+            "ff",
+            "er"
+          ],
+          "query_token_document_frequency": {
+            "combien": 44,
+            "de": 2308,
+            "faut": 21,
+            "il": 543,
+            "s'échauffer": 0,
+            "temps": 122
+          },
+          "gold": [
+            {
+              "passage_id": "p00000403",
+              "text": "Combien de temps. Au minimum, votre période d'échauffement devrait durer cinq minutes. Si vous pratiquez un sport complexe comme la gymnastique ou le ballet, vous avez besoin de beaucoup plus de cinq minutes pour vous échauffer correctement. De plus, lorsque vos muscles sont extrêmement douloureux à cause d'un entraînement précédent, vous devrez prendre plus de temps pour vous échauffer. En général, visez une période d'échauffement de cinq à 10 minutes avant tout entraînement. Ajustez ce délai au besoin, mais ne le sautez jamais. Aussi, n'abrégez pas votre échauffement à moins de cinq minutes.",
+              "bpe_tokens": 150,
+              "truncated_for_dense": false
+            }
+          ],
+          "bm25": [
+            {
+              "rank": 1,
+              "score": 22.10598216936929,
+              "annotated_relevant": false,
+              "passage_id": "p00001848",
+              "text": "Quel est le temps d'attente pour un visa d'immigrant pour ma femme/mon mari si je n'ai qu'une carte verte ? Combien de temps faut-il pour obtenir une carte verte ? Combien de temps faut-il pour renouveler une carte de résident permanent?",
+              "bpe_tokens": 63,
+              "truncated_for_dense": false
+            },
+            {
+              "rank": 2,
+              "score": 16.1529016400933,
+              "annotated_relevant": false,
+              "passage_id": "p00000398",
+              "text": "Combien de temps faut-il pour qu'une contravention pour excès de vitesse se détache de votre dossier de conduite en ce qui concerne les points dans l'État de New York ? Réponse La réponse pour la Californie est de 3 ans.",
+              "bpe_tokens": 51,
+              "truncated_for_dense": false
+            },
+            {
+              "rank": 3,
+              "score": 14.529263165183801,
+              "annotated_relevant": false,
+              "passage_id": "p00000393",
+              "text": "Combien de temps dois-je attendre pour postuler à nouveau aux postes? J'ai travaillé au Christian Hospital, sa partie du réseau juif chrétien Barnes. J'ai été licencié il y a environ 4 ans et j'aimerais postuler à des postes BJC. Je pense qu'il faut attendre 2 ans mais je ne me souviens plus",
+              "bpe_tokens": 87,
+              "truncated_for_dense": false
+            },
+            {
+              "rank": 4,
+              "score": 13.931415275970306,
+              "annotated_relevant": false,
+              "passage_id": "p00001727",
+              "text": "Patch de lidocaïne ? Combien de temps un patch de lidocaïne fonctionne-t-il ? Il indique 12 heures et 12 heures d'arrêt, donc je suppose que cela engourdira la zone pendant les 12 heures, mais combien de temps après l'avoir retiré, cela fonctionnera-t-il toujours?",
+              "bpe_tokens": 76,
+              "truncated_for_dense": false
+            },
+            {
+              "rank": 5,
+              "score": 13.902272175944756,
+              "annotated_relevant": false,
+              "passage_id": "p00000399",
+              "text": "Combien de temps faut-il pour que vous tombiez malade d'une intoxication alimentaire. Cela peut prendre jusqu'à 12 heures pour ressentir les effets d'une intoxication alimentaire. Les vomissements et la diarrhée sont la façon dont le corps élimine la toxine. [Source : http://www.chacha.com/question/how-long-does-it-take-for-you-to-get-sick-from-food-poisoning]",
+              "bpe_tokens": 114,
+              "truncated_for_dense": false
+            }
+          ],
+          "dense": [
+            {
+              "rank": 1,
+              "score": 0.5187879276773131,
+              "annotated_relevant": false,
+              "passage_id": "p00002353",
+              "text": "comment un président peut-il utiliser un veto sur une ligne budgétaire A. uniquement par le biais d'un amendement à la Constitution B. lorsque le Congrès ne peut s'entendre sur un projet de loi C. en ne signant pas ou en n'opposant pas son veto à un projet de loi dans les dix jours D. lorsque le Congrès annule un veto. Cette question est fermée. Carl_Pham. Il y a 12 ans.",
+              "bpe_tokens": 103,
+              "truncated_for_dense": false
+            },
+            {
+              "rank": 2,
+              "score": 0.4587085033803888,
+              "annotated_relevant": false,
+              "passage_id": "p00001996",
+              "text": "Si vous ne buvez que 1 à 2 verres, vous devriez pouvoir allaiter. Si vous allez vous gaver d'alcool, vous devez attendre deux heures par verre avant d'allaiter. Une fois que l'alcool est sorti de votre sang, il est sorti de votre lait. Et le pompage et le vidage ne font rien pour accélérer ce processus.",
+              "bpe_tokens": 84,
+              "truncated_for_dense": false
+            },
+            {
+              "rank": 3,
+              "score": 0.4541599481718387,
+              "annotated_relevant": true,
+              "passage_id": "p00000403",
+              "text": "Combien de temps. Au minimum, votre période d'échauffement devrait durer cinq minutes. Si vous pratiquez un sport complexe comme la gymnastique ou le ballet, vous avez besoin de beaucoup plus de cinq minutes pour vous échauffer correctement. De plus, lorsque vos muscles sont extrêmement douloureux à cause d'un entraînement précédent, vous devrez prendre plus de temps pour vous échauffer. En général, visez une période d'échauffement de cinq à 10 minutes avant tout entraînement. Ajustez ce délai au besoin, mais ne le sautez jamais. Aussi, n'abrégez pas votre échauffement à moins de cinq minutes.",
+              "bpe_tokens": 150,
+              "truncated_for_dense": false
+            },
+            {
+              "rank": 4,
+              "score": 0.4507151416235366,
+              "annotated_relevant": false,
+              "passage_id": "p00002009",
+              "text": "Signaler un abus. La taille standard du sac à dos est d'environ 15 x 13 x 5, plus ou moins un pouce ou deux. À moins qu'il ne s'agisse d'un sac à dos de taille géante ou de voyage, la plupart des sacs à dos sont de taille standard. Voici les meilleurs sacs à dos de taille standard : http://bestbrands.im/best-backpacks/.",
+              "bpe_tokens": 96,
+              "truncated_for_dense": false
+            },
+            {
+              "rank": 5,
+              "score": 0.4386136091271118,
+              "annotated_relevant": false,
+              "passage_id": "p00001784",
+              "text": "Pour qu'un projet de loi ordinaire soit adopté par chaque chambre ou chambre du Congrès américain, il a besoin d'une majorité simple des voix qui serait de 50% + 1 voix. À la Chambre des représentants des États-Unis, il y a ordinairement un total de 435 représentants assis. 50% de 435 est 217,5. Comme il n'y a pas de demi-votes, le plus petit nombre de voix requis pour qu'un projet de loi ordinaire soit adopté à la Chambre serait normalement de 218.",
+              "bpe_tokens": 114,
+              "truncated_for_dense": false
+            }
+          ]
+        },
+        {
+          "query": "qu'est-ce que l'étaiement en termes d'excavation",
+          "query_bpe_tokens": [
+            "qu",
+            "'",
+            "est",
+            "-",
+            "ce",
+            "Ġque",
+            "Ġl",
+            "'",
+            "Ã©t",
+            "aie",
+            "ment",
+            "Ġen",
+            "Ġtermes",
+            "Ġd",
+            "'",
+            "ex",
+            "c",
+            "av",
+            "ation"
+          ],
+          "query_token_document_frequency": {
+            "ce": 352,
+            "d'excavation": 1,
+            "en": 1096,
+            "l'étaiement": 0,
+            "qu'est": 22,
+            "que": 815,
+            "termes": 26
+          },
+          "gold": [
+            {
+              "passage_id": "p00002425",
+              "text": "Étaiement (Système d'étaiement) : une structure qui est construite ou mise en place pour soutenir les côtés d'une excavation et conçue pour empêcher les effondrements. Côtés : Voir Visages. Sloping (Sloping System) : incliner les côtés de l'excavation loin de l'excavation pour protéger les employés des effondrements.",
+              "bpe_tokens": 98,
+              "truncated_for_dense": false
+            }
+          ],
+          "bm25": [
+            {
+              "rank": 1,
+              "score": 13.460843243469615,
+              "annotated_relevant": false,
+              "passage_id": "p00000690",
+              "text": "Foire aux questions sur l'ingénierie informatique. 1 Qu'est-ce que l'ingénierie informatique ? Puisque l'ingénierie est l'application des principes de la science fondamentale à la résolution de problèmes sous contraintes (c'est-à-dire la construction d'objets !), l'ingénierie informatique est l'ingénierie appliquée aux ordinateurs et aux systèmes informatiques. En d'autres termes, les ingénieurs informaticiens construisent des ordinateurs tels que des PC, des postes de travail et des superordinateurs.",
+              "bpe_tokens": 129,
+              "truncated_for_dense": false
+            },
+            {
+              "rank": 2,
+              "score": 11.4495033191116,
+              "annotated_relevant": false,
+              "passage_id": "p00001827",
+              "text": "Qu'est-ce que cela signifie exactement dans la terminologie non médicale? La solution ophtalmique de sulfate de gentamicine est utilisée dans le traitement topique des yeux... Quelle est la terminologie médicale pour cela ? La terminologie médicale est un langage utilisé pour décrire avec précision le corps humain... Qu'est-ce qu'un mot médical qui se termine par desis ? Le suffixe médical desis signifie contraignant, donc un bon exemple de terme médical... Qu'est-ce que Bibasilar Rales en terminologie médicale ? Définition des râles basilaires Bruits respiratoires anormaux (craquements) dans les bases du... Que signifie « non pertinent » dans la terminologie médicale ? Le terme non pertinent lorsqu'il se rapporte à la terminologie médicale, signifie la même chose qu'il...",
+              "bpe_tokens": 186,
+              "truncated_for_dense": false
+            },
+            {
+              "rank": 3,
+              "score": 10.679513251587675,
+              "annotated_relevant": false,
+              "passage_id": "p00000949",
+              "text": "L'une des méthodes de construction de métro les plus couramment utilisées était la méthode de coupe et de couverture. Cette méthode exigeait des ouvriers qu'ils fassent exactement ce que son nom suggère : couper une tranchée profonde et la recouvrir. Afin de réaliser une couverture stable sur le chantier d'excavation, les ouvriers ont enfoncé des pieux de part et d'autre de la tranchée.",
+              "bpe_tokens": 99,
+              "truncated_for_dense": false
+            },
+            {
+              "rank": 4,
+              "score": 10.553354325921898,
+              "annotated_relevant": false,
+              "passage_id": "p00001832",
+              "text": "Qu'est-ce que la facilité de découvert ? Le découvert est une facilité de crédit qui permet au titulaire d'un compte courant de retirer plus que ce qui se trouve dans le compte jusqu'à la limite de crédit autorisée par l'institution financière.",
+              "bpe_tokens": 57,
+              "truncated_for_dense": false
+            },
+            {
+              "rank": 5,
+              "score": 10.297431613607875,
+              "annotated_relevant": false,
+              "passage_id": "p00001828",
+              "text": "Qu'est-ce que cela signifie lorsque vos pupilles palpitent? Réponse complète MedlinePlus déclare qu'une surdose d'opiacés est la cause la plus fréquente de myosis anormal affectant les deux yeux.",
+              "bpe_tokens": 57,
+              "truncated_for_dense": false
+            }
+          ],
+          "dense": [
+            {
+              "rank": 1,
+              "score": 0.5686921385662717,
+              "annotated_relevant": false,
+              "passage_id": "p00002230",
+              "text": "Une option de vente est un contrat qui donne au détenteur de l'option le droit, mais non l'obligation, de vendre un nombre déterminé d'actions (100 actions par contrat) à un prix déterminé. Si l'option est exercée, le vendeur de l'option doit acheter les actions du détenteur de l'option. L'opposé d'une option de vente est une option d'achat, qui donne à son détenteur le droit d'acheter un nombre déterminé d'actions à un prix déterminé. Qu'il s'agisse d'une option de vente ou d'achat, le titulaire de l'option peut toutefois exercer ou agir sur le contrat à tout moment (option américaine) jusqu'à sa date d'expiration.",
+              "bpe_tokens": 175,
+              "truncated_for_dense": false
+            },
+            {
+              "rank": 2,
+              "score": 0.5467591634582742,
+              "annotated_relevant": false,
+              "passage_id": "p00002107",
+              "text": "Traitements pour l'hypertension rénale. Les médicaments sont d'abord utilisés pour essayer de contrôler l'hypertension artérielle dans l'hypertension rénale. Les médicaments antihypertenseurs les plus importants pour traiter l'hypertension rénale comprennent : 1 les inhibiteurs de l'ECA (inhibiteurs de l'enzyme de conversion de l'angiotensine). 2 ARA (inhibiteurs des récepteurs de l'angiotensine II).",
+              "bpe_tokens": 102,
+              "truncated_for_dense": false
+            },
+            {
+              "rank": 3,
+              "score": 0.5390611709884601,
+              "annotated_relevant": true,
+              "passage_id": "p00002425",
+              "text": "Étaiement (Système d'étaiement) : une structure qui est construite ou mise en place pour soutenir les côtés d'une excavation et conçue pour empêcher les effondrements. Côtés : Voir Visages. Sloping (Sloping System) : incliner les côtés de l'excavation loin de l'excavation pour protéger les employés des effondrements.",
+              "bpe_tokens": 98,
+              "truncated_for_dense": false
+            },
+            {
+              "rank": 4,
+              "score": 0.5275374152306161,
+              "annotated_relevant": false,
+              "passage_id": "p00001829",
+              "text": "Qu'est-ce que l'IPT ? L'équipe de produit intégrée (IPT) est un projet multidisciplinaire, multi-universitaire et multi-niveaux dont l'objectif est de donner l'opportunité aux scientifiques et ingénieurs du secondaire et du premier cycle de traduire les besoins et les exigences des parties prenantes en conceptions d'ingénierie viables dans un environnement d'équipe.",
+              "bpe_tokens": 96,
+              "truncated_for_dense": false
+            },
+            {
+              "rank": 5,
+              "score": 0.5001474942969676,
+              "annotated_relevant": false,
+              "passage_id": "p00001689",
+              "text": "On vous a peut-être dit que l'eau bout à 100 degrés Celsius (212 Fahrenheit), mais le point d'ébullition de l'eau dépend en fait de la teneur en oxygène et de la pression atmosphérique. Plus l'altitude est élevée, plus la température à laquelle l'eau bout. Plus l'altitude est élevée, plus la température à laquelle l'eau bout est basse.",
+              "bpe_tokens": 90,
+              "truncated_for_dense": false
+            }
+          ]
+        }
+      ],
+      "both": [
+        {
+          "query": "Auschwitz était-il le plus grand camp de concentration",
+          "query_bpe_tokens": [
+            "A",
+            "us",
+            "ch",
+            "w",
+            "it",
+            "z",
+            "ĠÃ©tait",
+            "-",
+            "il",
+            "Ġle",
+            "Ġplus",
+            "Ġgrand",
+            "Ġcamp",
+            "Ġde",
+            "Ġconcentration"
+          ],
+          "query_token_document_frequency": {
+            "auschwitz": 2,
+            "camp": 5,
+            "concentration": 6,
+            "de": 2308,
+            "grand": 66,
+            "il": 543,
+            "le": 1729,
+            "plus": 636,
+            "était": 200
+          },
+          "gold": [
+            {
+              "passage_id": "p00000216",
+              "text": "Auschwitz-Birkenau était le plus grand des complexes de camps de concentration créés par le régime allemand nazi et était celui qui combinait extermination et travail forcé.",
+              "bpe_tokens": 45,
+              "truncated_for_dense": false
+            }
+          ],
+          "bm25": [
+            {
+              "rank": 1,
+              "score": 29.243236101839123,
+              "annotated_relevant": true,
+              "passage_id": "p00000216",
+              "text": "Auschwitz-Birkenau était le plus grand des complexes de camps de concentration créés par le régime allemand nazi et était celui qui combinait extermination et travail forcé.",
+              "bpe_tokens": 45,
+              "truncated_for_dense": false
+            },
+            {
+              "rank": 2,
+              "score": 20.86901431039316,
+              "annotated_relevant": false,
+              "passage_id": "p00000688",
+              "text": "Fin octobre 1944, Anne et Margot doivent quitter Auschwitz. Les nazis veulent emmener en Allemagne autant de prisonniers que possible qui sont encore capables de travailler. La mère d'Anne reste sur place. Elle meurt en janvier 1945 de maladie et d'épuisement. Au moment de la mort de leur mère, Anne et Margot sont au camp de concentration de Bergen-Belsen en Allemagne. Les conditions dans le camp sont épouvantables. C'est surpeuplé et il y a très peu de nourriture. De nombreux prisonniers tombent malades et meurent.",
+              "bpe_tokens": 148,
+              "truncated_for_dense": false
+            },
+            {
+              "rank": 3,
+              "score": 15.948830736416365,
+              "annotated_relevant": false,
+              "passage_id": "p00000474",
+              "text": "Dachau a été le premier camp de concentration régulier établi par le gouvernement de coalition allemand du Parti national-socialiste des travailleurs (Parti nazi) et du Parti nationaliste du peuple (dissous le 6 juillet 1933).",
+              "bpe_tokens": 57,
+              "truncated_for_dense": false
+            },
+            {
+              "rank": 4,
+              "score": 12.861287868462735,
+              "annotated_relevant": false,
+              "passage_id": "p00002160",
+              "text": "Un camp de concentration est un lieu où des personnes sont détenues en tant que prisonniers pour des raisons politiques. Contrairement aux vraies prisons, les gens ne sont pas là parce qu'ils ont fait quelque chose de mal. Au lieu de cela, ils sont membres d'un groupe qu'un gouvernement souhaite contrôler ou punir pour une raison quelconque.",
+              "bpe_tokens": 78,
+              "truncated_for_dense": false
+            },
+            {
+              "rank": 5,
+              "score": 12.351190573555046,
+              "annotated_relevant": false,
+              "passage_id": "p00002010",
+              "text": "Signaler un abus. Michael Jackson était très important dans l'histoire des Noirs, ainsi que dans l'histoire du divertissement. Il a été le premier Afro-Américain à figurer sur MTV, ce qui est très important car MTV était considéré comme un réseau entièrement blanc, jusqu'à ce que Billie Jean sorte. pour la chorégraphie dans les vidéos, il détient le record du plus grand don d'argent à des œuvres caritatives, a établi le record du plus grand nombre de Grammys remportés en une nuit. Ãƒâ€šÃ‚Â· Il y a 6 ans.",
+              "bpe_tokens": 143,
+              "truncated_for_dense": false
+            }
+          ],
+          "dense": [
+            {
+              "rank": 1,
+              "score": 0.6474629146758799,
+              "annotated_relevant": false,
+              "passage_id": "p00001600",
+              "text": "Mew Two est plus fort qu'Arceus ainsi que Mew et est le Pokémon le plus fort du monde. Si vous vous en souvenez au début, Mewtwo a été conçu pour être le pokémon le plus puissant. Les gens disent qu'Arceus a détruit simultanément les trois autres dieux, mais cela n'a aucun sens car leurs statistiques combinées dépassent de loin Arceus.",
+              "bpe_tokens": 100,
+              "truncated_for_dense": false
+            },
+            {
+              "rank": 2,
+              "score": 0.5928274277255423,
+              "annotated_relevant": true,
+              "passage_id": "p00000216",
+              "text": "Auschwitz-Birkenau était le plus grand des complexes de camps de concentration créés par le régime allemand nazi et était celui qui combinait extermination et travail forcé.",
+              "bpe_tokens": 45,
+              "truncated_for_dense": false
+            },
+            {
+              "rank": 3,
+              "score": 0.5198002445693163,
+              "annotated_relevant": false,
+              "passage_id": "p00000688",
+              "text": "Fin octobre 1944, Anne et Margot doivent quitter Auschwitz. Les nazis veulent emmener en Allemagne autant de prisonniers que possible qui sont encore capables de travailler. La mère d'Anne reste sur place. Elle meurt en janvier 1945 de maladie et d'épuisement. Au moment de la mort de leur mère, Anne et Margot sont au camp de concentration de Bergen-Belsen en Allemagne. Les conditions dans le camp sont épouvantables. C'est surpeuplé et il y a très peu de nourriture. De nombreux prisonniers tombent malades et meurent.",
+              "bpe_tokens": 148,
+              "truncated_for_dense": false
+            },
+            {
+              "rank": 4,
+              "score": 0.5024544521720289,
+              "annotated_relevant": false,
+              "passage_id": "p00000840",
+              "text": "James Cameron est né le 16 août 1954 à Kapuskasing, Ontario, Canada. Enfant fan de science-fiction, il a grandi pour devenir l'un des cinéastes les plus visionnaires d'Hollywood.",
+              "bpe_tokens": 62,
+              "truncated_for_dense": false
+            },
+            {
+              "rank": 5,
+              "score": 0.49696016389467157,
+              "annotated_relevant": false,
+              "passage_id": "p00001569",
+              "text": "Mais aujourd'hui, les Prairies de Kilpoola sont surtout connues pour la pêche dans le lac Kilpoola et les Prairies de Chopaka East sont surtout connues pour Black Mountain et Richter Lake. Le mont Kobau est l'attraction la plus grande et la plus populaire de la région des prairies du sud de l'Okanagan. La région des prairies de l'Okanagan est une destination populaire pour les randonneurs, les vététistes, les touristes, les photographes, les amateurs d'histoire et les amateurs de pêche. Spotted Lake a un passé historique et une profonde signification pour les peuples autochtones locaux.",
+              "bpe_tokens": 168,
+              "truncated_for_dense": false
+            }
+          ]
+        },
+        {
+          "query": "Où est né John Quincy Adams",
+          "query_bpe_tokens": [
+            "OÃ¹",
+            "Ġest",
+            "ĠnÃ©",
+            "ĠJohn",
+            "ĠQu",
+            "inc",
+            "y",
+            "ĠAd",
+            "ams"
+          ],
+          "query_token_document_frequency": {
+            "adams": 5,
+            "est": 1506,
+            "john": 18,
+            "né": 41,
+            "où": 99,
+            "quincy": 4
+          },
+          "gold": [
+            {
+              "passage_id": "p00000863",
+              "text": "John Quincy Adams est né à Braintree, Massachusetts le 11 juillet 1767. La généalogie de John Quincy Adams se déroule principalement à Braintree chez ses parents, car Adams y a également vécu à l'âge adulte.",
+              "bpe_tokens": 68,
+              "truncated_for_dense": false
+            }
+          ],
+          "bm25": [
+            {
+              "rank": 1,
+              "score": 36.034753734922575,
+              "annotated_relevant": true,
+              "passage_id": "p00000863",
+              "text": "John Quincy Adams est né à Braintree, Massachusetts le 11 juillet 1767. La généalogie de John Quincy Adams se déroule principalement à Braintree chez ses parents, car Adams y a également vécu à l'âge adulte.",
+              "bpe_tokens": 68,
+              "truncated_for_dense": false
+            },
+            {
+              "rank": 2,
+              "score": 20.69763783087206,
+              "annotated_relevant": false,
+              "passage_id": "p00000861",
+              "text": "John Adams - 03/04/1797 : John Adams est inauguré en tant que deuxième président ÃƒÂ¢Ã‚â‚¬Ã‚Â¦. John Adams est investi en tant que deuxième président des États-Unis à Philadelphie. Thomas Jefferson occupera le poste de vice-président. 04 mars 1797.",
+              "bpe_tokens": 87,
+              "truncated_for_dense": false
+            },
+            {
+              "rank": 3,
+              "score": 19.547870422096846,
+              "annotated_relevant": false,
+              "passage_id": "p00000247",
+              "text": "Bien que Calvin Coolidge soit le seul président américain né le 4 juillet, trois de nos pères fondateurs, Thomas Jefferson, John Adams et James Monroe sont tous décédés le jour de l'indépendance.",
+              "bpe_tokens": 51,
+              "truncated_for_dense": false
+            },
+            {
+              "rank": 4,
+              "score": 18.317865788562802,
+              "annotated_relevant": false,
+              "passage_id": "p00000030",
+              "text": "1 En 1824, Andrew Jackson remporta le vote populaire mais obtint moins de 50 % des voix électorales. John Quincy Adams est devenu le prochain président lorsqu'il a été choisi par la Chambre des représentants. En 1876, Samuel Tilden a remporté le vote populaire mais a perdu les élections lorsque Rutherford B. Hayes a obtenu 185 voix électorales contre 184 pour Tilden.",
+              "bpe_tokens": 101,
+              "truncated_for_dense": false
+            },
+            {
+              "rank": 5,
+              "score": 15.218599157168658,
+              "annotated_relevant": false,
+              "passage_id": "p00001269",
+              "text": "Le fils aîné de Bush, George W. Bush, a été plus tard le 46e gouverneur du Texas (1995ÃƒÂ¢Ã‚â‚¬Ã‚â€œ2000) et le 43e président des États-Unis (2001ÃƒÂ¢Ã‚â‚¬Ã‚ « 2009), devenant l'un des deux seuls présidents, l'autre étant John Quincy Adams, le fils d'un ancien président. le dernier ancien président vivant qui est un vétéran de la Seconde Guerre mondiale. Bush est souvent appelé George H. W. Bush, Bush 41, Bush l'Ancien ou George Bush Sr. pour le distinguer de son fils, l'ancien président George W. Bush.",
+              "bpe_tokens": 165,
+              "truncated_for_dense": false
+            }
+          ],
+          "dense": [
+            {
+              "rank": 1,
+              "score": 0.6394667625964263,
+              "annotated_relevant": false,
+              "passage_id": "p00002316",
+              "text": "We Happy Few date de sortie sur PC (Early Access), Xbox One (Game Preview) 26 juillet 2016 Il y a 8 mois (US) ! We Happy Few est sorti sur PC (Early Access) et Xbox One (Game Preview) il y a 261 jours aux États-Unis et au Royaume-Uni.",
+              "bpe_tokens": 83,
+              "truncated_for_dense": false
+            },
+            {
+              "rank": 2,
+              "score": 0.6260116331432979,
+              "annotated_relevant": true,
+              "passage_id": "p00000863",
+              "text": "John Quincy Adams est né à Braintree, Massachusetts le 11 juillet 1767. La généalogie de John Quincy Adams se déroule principalement à Braintree chez ses parents, car Adams y a également vécu à l'âge adulte.",
+              "bpe_tokens": 68,
+              "truncated_for_dense": false
+            },
+            {
+              "rank": 3,
+              "score": 0.562330497186124,
+              "annotated_relevant": false,
+              "passage_id": "p00000683",
+              "text": "Festival Mondial de Peinture Corporelle. Festival Mondial de Peinture Corporelle. Le World Bodypainting Festival (en abrégé WBF) est un festival et une compétition annuels de bodypainting qui se tenait à PÃƒÆ'Ã‚Â¶rtschach, en Autriche, sur le lac WÃƒÆ’Ã‚Â¶rthersee. Maintenant, le WBF a changé de lieu et depuis 2017, le festival se déroule à Klagenfurt, en Autriche.",
+              "bpe_tokens": 132,
+              "truncated_for_dense": false
+            },
+            {
+              "rank": 4,
+              "score": 0.5457513184616577,
+              "annotated_relevant": false,
+              "passage_id": "p00000119",
+              "text": "?q=carl+gallagher&client=ms-android-h3g-gb&biw=360&bih=560&prmd=ivn&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiXwdCD9ZXSAhVCDMAKHZK_DxcQ_AUIBygB&nbsp;tbm=isch&sa=X&ved=0ahUKEwiXwdCD9ZXSAhVCDMAKHZK_DxcQ_AUIBygB connu sous l'acteur Carljimgrcc Il est né le 19 août 1999 à St. Charles, Illinois. Quand il ne tourne pas à Los Angeles, il le vit dans la banlieue de Chicago.",
+              "bpe_tokens": 211,
+              "truncated_for_dense": true
+            },
+            {
+              "rank": 5,
+              "score": 0.5407867593929968,
+              "annotated_relevant": false,
+              "passage_id": "p00001468",
+              "text": "Les parcs de Hauppauge comprennent : le parc Blydenburgh (1), le parc commémoratif Bill Richards (2), le quartier historique du parc Blydenburgh (3), le parc Weld (4). Afficher/masquer leurs emplacements sur la carte. Cour : Bureaux et institutions du comté de Suffolk - Tribunaux - Tribunal de district - Informa sur les affaires civiles (Complexe du comté de 158 Nord) (1).",
+              "bpe_tokens": 117,
+              "truncated_for_dense": false
+            }
+          ]
+        }
+      ],
+      "neither": [
+        {
+          "query": "ce qui rend. mes pieds gonflent",
+          "query_bpe_tokens": [
+            "ce",
+            "Ġqui",
+            "Ġrend",
+            ".",
+            "Ġmes",
+            "Ġpieds",
+            "Ġgonf",
+            "lent"
+          ],
+          "query_token_document_frequency": {
+            "ce": 352,
+            "gonflent": 0,
+            "mes": 11,
+            "pieds": 46,
+            "qui": 683,
+            "rend": 16
+          },
+          "gold": [
+            {
+              "passage_id": "p00000923",
+              "text": "L'enflure est causée par l'accumulation de liquide dans les tissus. La gravité attire les fluides vers vos pieds et vos chevilles, les faisant gonfler. L'enflure peut être causée par une maladie grave des reins, du cœur, du foie ou des vaisseaux sanguins. Certaines autres causes de gonflement sont:",
+              "bpe_tokens": 69,
+              "truncated_for_dense": false
+            }
+          ],
+          "bm25": [
+            {
+              "rank": 1,
+              "score": 12.000798532809124,
+              "annotated_relevant": false,
+              "passage_id": "p00000270",
+              "text": "Bonjour Rhoda, Mes migraines sont liées à des pics de tension artérielle. Nous avons trouvé la même chose - que ma tension artérielle augmenterait lorsque ma migraine commencerait. Je prends maintenant un bêta-bloquant appelé nadolol et il ne laisse pas ma tension artérielle monter en flèche et mes migraines sont moins sévères qu'elles ne l'étaient à l'origine. Cela n'a pas arrêté les migraines comme c'est le cas pour certains, mais cela les rend beaucoup mieux.",
+              "bpe_tokens": 128,
+              "truncated_for_dense": false
+            },
+            {
+              "rank": 2,
+              "score": 11.449875007780445,
+              "annotated_relevant": false,
+              "passage_id": "p00000792",
+              "text": "Il faut le prendre et voir à quel point ils ont besoin pour aider à lutter contre la constipation. Si votre mouvement est trop lâche, reculez le magnisium. Je le prends pour plusieurs raisons, la constipation due aux médicaments, ainsi que des crampes aux pieds et aux jambes. Ils me réveilleront d'un sommeil profond, les crampes dans mes pieds.",
+              "bpe_tokens": 88,
+              "truncated_for_dense": false
+            },
+            {
+              "rank": 3,
+              "score": 10.816111331386015,
+              "annotated_relevant": false,
+              "passage_id": "p00001409",
+              "text": "Les chromosomes commencent à se dérouler, ce qui les rend diffus et moins compacts. Avec la télophase, la cellule subit un processus appelé cytokinèse qui divise le cytoplasme de la cellule parentale en deux cellules filles.",
+              "bpe_tokens": 54,
+              "truncated_for_dense": false
+            },
+            {
+              "rank": 4,
+              "score": 9.017656346980372,
+              "annotated_relevant": false,
+              "passage_id": "p00001017",
+              "text": "La dyslexie et le syndrome d'Irlen sont des affections différentes. La dyslexie est un problème de traitement du langage qui rend difficile l'accès au texte. Le syndrome d'Irlen est un problème de traitement de la perception qui rend difficile l'accès à l'imprimé. Les deux problèmes peuvent exister séparément ou coexister. Parfois, il peut sembler qu'une personne souffre de dyslexie alors qu'en fait elle souffre du syndrome d'Irlen. Le syndrome d'Irlen est un problème de traitement perceptif qui rend difficile l'accès à l'imprimé. Les deux problèmes peuvent exister séparément ou coexister. Parfois, il peut sembler qu'une personne souffre de dyslexie alors qu'en fait, elle souffre du syndrome d'Irlen.",
+              "bpe_tokens": 187,
+              "truncated_for_dense": false
+            },
+            {
+              "rank": 5,
+              "score": 8.712256723621156,
+              "annotated_relevant": false,
+              "passage_id": "p00001770",
+              "text": "Pour en savoir plus sur ce ravageur, rendez-vous sur http://ucanr.edu/sites/gsobinfo/. Les magnifiques forêts et prairies de montagne du parc d'État de Palomar Mountain se trouvent dans le nord du comté de San Diego, au sommet du côté ouest de la montagne Palomar. De grands pins, sapins et cèdres font du parc l'une des rares régions du sud de la Californie à avoir une atmosphère semblable à celle de la Sierra Nevada. Le parc propose du camping, des pique-niques, de la randonnée et de la pêche (truite) à Doane Pond. Les forêts de conifères couvrent une grande partie des 1 862 acres, contrairement aux basses terres sèches entourant la montagne. L'altitude dans le parc est en moyenne de 5 000 pieds au-dessus du niveau de la mer, ce qui rend les soirées fraîches même pendant l'été.",
+              "bpe_tokens": 232,
+              "truncated_for_dense": true
+            }
+          ],
+          "dense": [
+            {
+              "rank": 1,
+              "score": 0.46991388380056615,
+              "annotated_relevant": false,
+              "passage_id": "p00000292",
+              "text": "C'est normalement le cas si l'on est exposé à la poudre de curcuma et développe une allergie à celle-ci. Les éternuements, le nez qui coule et les yeux gonflés et larmoyants peuvent également être des indicateurs d'une allergie à la poudre de curcuma. Arythmies : la consommation de curcuma en excès de plus de 1500 mg peut entraîner des rythmes cardiaques anormaux. Bien que les études n'aient pas été concluantes, il faut éviter de fortes doses de curcuma.",
+              "bpe_tokens": 135,
+              "truncated_for_dense": false
+            },
+            {
+              "rank": 2,
+              "score": 0.41969193369441116,
+              "annotated_relevant": false,
+              "passage_id": "p00001465",
+              "text": "Les opiacés sont un groupe de drogues qui proviennent de la plante de graines de pavot à opium et sont très addictifs. Ils peuvent être naturels, synthétiques ou semi-synthétiques. Les opiacés sont un groupe de drogues qui proviennent de la plante de graines de pavot à opium et sont très addictifs.",
+              "bpe_tokens": 86,
+              "truncated_for_dense": false
+            },
+            {
+              "rank": 3,
+              "score": 0.41882212647309225,
+              "annotated_relevant": false,
+              "passage_id": "p00001062",
+              "text": "La liste des signes et symptômes mentionnés dans diverses sources pour Maladie de décompression comprend les 22 symptômes énumérés ci-dessous : 1 Douleurs articulaires. 2 Maux de tête. 3 Vertiges. 4 Douleur thoracique. 5 Douleur abdominale.6 Difficulté respiratoire. 7 Inconscience. 8 Sensations anormales. Consultez les vérificateurs de symptômes disponibles pour ces symptômes de la maladie de décompression : 1 Maux de tête -- Vérificateur de symptômes. 2 Douleur abdominale -- Vérificateur de symptômes. 3 Difficulté respiratoire -- Vérificateur de symptômes.",
+              "bpe_tokens": 134,
+              "truncated_for_dense": false
+            },
+            {
+              "rank": 4,
+              "score": 0.40857118803561576,
+              "annotated_relevant": false,
+              "passage_id": "p00001576",
+              "text": "Maladies avec des symptômes similaires. De nombreuses autres maladies peuvent imiter diverses caractéristiques de la maladie de Lyme. Selon les symptômes, un médecin peut être en mesure d'effectuer les évaluations nécessaires pour écarter d'autres conditions. D'autres infections peuvent produire de la fièvre, des maux de tête, des douleurs musculaires, de la fatigue et certaines des caractéristiques neurologiques ou cardiaques de la maladie de Lyme précoce.",
+              "bpe_tokens": 94,
+              "truncated_for_dense": false
+            },
+            {
+              "rank": 5,
+              "score": 0.4029975402288394,
+              "annotated_relevant": false,
+              "passage_id": "p00001350",
+              "text": "Le symptôme le plus courant du placenta praevia est un saignement vaginal rouge vif et non associé à une sensibilité ou à une douleur abdominale, en particulier au troisième trimestre de la grossesse. Cependant, chaque femme peut présenter des symptômes différents de la maladie ou des symptômes peuvent ressembler à d'autres conditions ou problèmes médicaux.",
+              "bpe_tokens": 70,
+              "truncated_for_dense": false
+            }
+          ]
+        },
+        {
+          "query": "combien de temps attendre après un bronchodilatateur avec spirométrie",
+          "query_bpe_tokens": [
+            "combien",
+            "Ġde",
+            "Ġtemps",
+            "Ġattendre",
+            "ĠaprÃ¨s",
+            "Ġun",
+            "Ġbron",
+            "ch",
+            "od",
+            "il",
+            "ata",
+            "teur",
+            "Ġavec",
+            "Ġsp",
+            "ir",
+            "omÃ©trie"
+          ],
+          "query_token_document_frequency": {
+            "après": 112,
+            "attendre": 11,
+            "avec": 393,
+            "bronchodilatateur": 0,
+            "combien": 44,
+            "de": 2308,
+            "spirométrie": 1,
+            "temps": 122,
+            "un": 1170
+          },
+          "gold": [
+            {
+              "passage_id": "p00002075",
+              "text": "Tests de réversibilité. Réversibilité. 1 Effectuez d'abord une spirométrie de base. 2 Test de réversibilité aux bronchodilatateurs : avant d'entreprendre un test aux bronchodilatateurs, le patient doit arrêter les bêta 2 agonistes à courte durée d'action pendant 6 heures, les bronchodilatateurs à longue durée d'action pendant 12 heures et les théophyllines pendant 24 heures.",
+              "bpe_tokens": 108,
+              "truncated_for_dense": false
+            }
+          ],
+          "bm25": [
+            {
+              "rank": 1,
+              "score": 15.864198356265279,
+              "annotated_relevant": false,
+              "passage_id": "p00000393",
+              "text": "Combien de temps dois-je attendre pour postuler à nouveau aux postes? J'ai travaillé au Christian Hospital, sa partie du réseau juif chrétien Barnes. J'ai été licencié il y a environ 4 ans et j'aimerais postuler à des postes BJC. Je pense qu'il faut attendre 2 ans mais je ne me souviens plus",
+              "bpe_tokens": 87,
+              "truncated_for_dense": false
+            },
+            {
+              "rank": 2,
+              "score": 15.651785070414832,
+              "annotated_relevant": false,
+              "passage_id": "p00001727",
+              "text": "Patch de lidocaïne ? Combien de temps un patch de lidocaïne fonctionne-t-il ? Il indique 12 heures et 12 heures d'arrêt, donc je suppose que cela engourdira la zone pendant les 12 heures, mais combien de temps après l'avoir retiré, cela fonctionnera-t-il toujours?",
+              "bpe_tokens": 76,
+              "truncated_for_dense": false
+            },
+            {
+              "rank": 3,
+              "score": 14.163307988073939,
+              "annotated_relevant": false,
+              "passage_id": "p00000402",
+              "text": "Combien de temps un test de grossesse reste-t-il positif après un avortement ? Les niveaux d'hCG peuvent rester dans le système 1 à 2 mois après un avortement, entraînant ainsi un test positif. Il est recommandé par les cliniciens de NE PAS tester après un avortement pour cette raison très importante, car cela peut causer un stress inutile.",
+              "bpe_tokens": 80,
+              "truncated_for_dense": false
+            },
+            {
+              "rank": 4,
+              "score": 13.724072343205696,
+              "annotated_relevant": false,
+              "passage_id": "p00001920",
+              "text": "Réponses (3) Vous devez attendre 20 à 30 minutes après avoir mangé, bu ou fumé pour obtenir une température orale précise. Vous devez attendre une heure après avoir pris un bain chaud ou fait un exercice vigoureux avant de vérifier la température. J'ai toujours entendu au moins 5 minutes, mais DzooBaby est difficile à battre aux réponses !",
+              "bpe_tokens": 82,
+              "truncated_for_dense": false
+            },
+            {
+              "rank": 5,
+              "score": 12.917579126237523,
+              "annotated_relevant": false,
+              "passage_id": "p00001848",
+              "text": "Quel est le temps d'attente pour un visa d'immigrant pour ma femme/mon mari si je n'ai qu'une carte verte ? Combien de temps faut-il pour obtenir une carte verte ? Combien de temps faut-il pour renouveler une carte de résident permanent?",
+              "bpe_tokens": 63,
+              "truncated_for_dense": false
+            }
+          ],
+          "dense": [
+            {
+              "rank": 1,
+              "score": 0.5549361601533153,
+              "annotated_relevant": false,
+              "passage_id": "p00002207",
+              "text": "Une autre option consiste à blanchir rapidement les haricots verts. Blanchissez vos haricots verts en les faisant bouillir pendant 3 ou 4 minutes. Cela enlève la peau de vos haricots verts. Vous voulez que vos haricots soient un peu tendres, tout en ayant un peu de croustillant. Déterminez le croustillant, par combien de temps vous les faites bouillir.",
+              "bpe_tokens": 88,
+              "truncated_for_dense": false
+            },
+            {
+              "rank": 2,
+              "score": 0.5301450309890352,
+              "annotated_relevant": false,
+              "passage_id": "p00000848",
+              "text": "Je recommande de les laisser mariner au moins 1 heure. Au restaurant, nous époussetons les côtes levées jusqu'à un jour à l'avance. Placer les côtes sur le gril et cuire pendant 1 1/2 à 2 heures. Environ 10 minutes avant de retirer les côtes du gril, essuyez-les avec de la sauce. Lorsque vous les retirez du gril, essuyez à nouveau avec de la sauce et saupoudrez un peu plus de Magic Dust dessus. recommandez de les laisser mariner pendant au moins 1 heure. Au restaurant, nous époussetons les côtes levées jusqu'à un jour à l'avance. Placer les côtes sur le gril et cuire pendant 1 1/2 à 2 heures. Environ 10 minutes avant de retirer les côtes du gril, épongez-les avec la sauce.",
+              "bpe_tokens": 183,
+              "truncated_for_dense": false
+            },
+            {
+              "rank": 3,
+              "score": 0.5207489545661015,
+              "annotated_relevant": false,
+              "passage_id": "p00001801",
+              "text": "Problèmes fœtaux. Cela peut se produire si les niveaux de folate sont faibles pendant la grossesse. Une carence à ce moment peut provoquer des fausses couches ou un faible poids à la naissance. Il est important de commencer à prendre des suppléments d'acide folique avant d'essayer de devenir enceinte, car cela peut prévenir certains cas d'anomalies du tube neural telles que le spina bifida.",
+              "bpe_tokens": 94,
+              "truncated_for_dense": false
+            },
+            {
+              "rank": 4,
+              "score": 0.5128135683947204,
+              "annotated_relevant": false,
+              "passage_id": "p00002353",
+              "text": "comment un président peut-il utiliser un veto sur une ligne budgétaire A. uniquement par le biais d'un amendement à la Constitution B. lorsque le Congrès ne peut s'entendre sur un projet de loi C. en ne signant pas ou en n'opposant pas son veto à un projet de loi dans les dix jours D. lorsque le Congrès annule un veto. Cette question est fermée. Carl_Pham. Il y a 12 ans.",
+              "bpe_tokens": 103,
+              "truncated_for_dense": false
+            },
+            {
+              "rank": 5,
+              "score": 0.4921352941757162,
+              "annotated_relevant": false,
+              "passage_id": "p00000073",
+              "text": "1 Vous aurez besoin d'allumer quelques charbons supplémentaires (environ 8, environ), plusieurs fois pendant le cycle de cuisson, pour maintenir la température. 2 Surveillez de près la température. 3 et anticipez cela avec environ 15 minutes d'avance. 4 Pour faire griller des côtes levées sur un gril à charbon, vous contrôlez la température à l'aide des évents inférieurs/latérals de votre gril.",
+              "bpe_tokens": 93,
+              "truncated_for_dense": false
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "historical_references": {
+    "BM25": {
+      "Recall@1": 0.64,
+      "Recall@5": 0.8667,
+      "MRR@10": 0.7372,
+      "nDCG@10": 0.7734
+    },
+    "V3 Control": {
+      "Recall@1": 0.15,
+      "Recall@5": 0.29,
+      "MRR@10": 0.2121,
+      "nDCG@10": 0.2488
+    }
+  },
+  "historical_reference_comparison_applies": true,
+  "historical_deltas": {
+    "BM25": {
+      "Recall@1": 0.0,
+      "Recall@5": 0.0,
+      "MRR@10": 0.0,
+      "nDCG@10": 0.0
+    },
+    "V3 Control": {
+      "Recall@1": 0.0,
+      "Recall@5": 0.0,
+      "MRR@10": 0.0,
+      "nDCG@10": 0.0
+    }
+  },
+  "completed_at_utc": "2026-12-02T23:57:24.674868+00:00",
+  "peak_process_memory": {
+    "bytes": 407748608,
+    "method": "Windows peak working set for entire benchmark process"
+  }
+}

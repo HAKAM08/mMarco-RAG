@@ -1,0 +1,404 @@
+{
+  "checks": {
+    "native_can_skip_ocr": true,
+    "scan_recognized": true,
+    "mixed_ocr_and_native": true,
+    "blank_page_recorded": true,
+    "original_bytes": true,
+    "other_original_denied": true,
+    "other_quality_denied": true,
+    "quality_persisted": true,
+    "bad_csrf": true,
+    "concise_grounded": true,
+    "concise_exact_page": true,
+    "detailed_grounded": true,
+    "detailed_exact_page": true,
+    "comprehensive_grounded": false,
+    "other_conversation_denied": true
+  },
+  "answers": {
+    "concise": {
+      "wall_ms": 22516.94999999927,
+      "message": {
+        "id": "3245f5f6ba1146a5a38582a11bd072fe",
+        "role": "assistant",
+        "status": "completed",
+        "stage": "final",
+        "created_at": "2026-12-12T21:50:15.627706+00:00",
+        "request": {
+          "question": "Quelle est la pression étalon du capteur A17 ?",
+          "document_id": "ee3e8681dc9035abe10766978e867b8355aeafa86b1377083ce134df6dd7e899",
+          "mode": "bm25",
+          "top_k": 3,
+          "verify_support": false,
+          "model": "v7-bigru",
+          "detail": "concise",
+          "contextual": true,
+          "recover_evidence": false,
+          "reformulate": false,
+          "submission_id": "47cee3f1efae4f60a33729ea75cf48c0"
+        },
+        "previous_question": null,
+        "parent_id": null,
+        "action": "answer",
+        "result": {
+          "answer_id": "3cf7d260-8e69-47ad-b101-6c25eb8ecebe",
+          "question": "Quelle est la pression étalon du capteur A17 ?",
+          "status": "answered",
+          "answer": "La pression étalon du capteur A17 est de 42 kPa. [S1]\nLa pression est vérifiée à 08:30. [S1]",
+          "reason": null,
+          "citations": [
+            {
+              "citation_id": "S1",
+              "document_id": "ee3e8681dc9035abe10766978e867b8355aeafa86b1377083ce134df6dd7e899",
+              "generation_id": "7d2d17c727894ef1b84bd5ff6c8cd685",
+              "chunk_id": "ee3e8681dc9035abe10766978e867b8355aeafa86b1377083ce134df6dd7e899:p4:c0",
+              "filename": "phase9-audit.pdf",
+              "page": 4,
+              "extraction_method": "indra_ocr",
+              "supporting_excerpt": "Étalonnage du capteur A17. La pression étalon est 42 kPa. Vérifier le débit à 08:30.",
+              "truncated": false
+            }
+          ],
+          "claims": [
+            {
+              "text": "La pression étalon du capteur A17 est de 42 kPa.",
+              "evidence_ids": [
+                "S1"
+              ],
+              "claim_id": "C1",
+              "verification": "source_validated",
+              "findings": []
+            },
+            {
+              "text": "La pression est vérifiée à 08:30.",
+              "evidence_ids": [
+                "S1"
+              ],
+              "claim_id": "C2",
+              "verification": "source_validated",
+              "findings": []
+            }
+          ],
+          "partial": true,
+          "conflict": false,
+          "retrieval": {
+            "requested_mode": "bm25",
+            "effective_mode": "bm25",
+            "top_k": 3,
+            "candidate_count": 3,
+            "context_passage_count": 2,
+            "fallback_reason": null,
+            "omitted_ranks": {
+              "3": "passage_limit"
+            },
+            "truncated_ranks": [],
+            "estimated_input_tokens": 1260,
+            "routing": null
+          },
+          "generation": {
+            "provider": "ollama",
+            "model": "qwen2.5:3b",
+            "prompt_version": "fr-claims-v1-concise",
+            "duration_ms": 20941.391,
+            "input_tokens": 294,
+            "output_tokens": 70,
+            "model_load_ms": 4093.69,
+            "tokens_per_second": 8.435
+          },
+          "timings": {
+            "snapshot_ms": 2.174,
+            "retrieval_ms": 1.624,
+            "context_ms": 0.214,
+            "parsing_ms": 0.103,
+            "citation_validation_ms": 0.41,
+            "semantic_verification_ms": null,
+            "total_ms": 22028.938
+          }
+        },
+        "retrieval_rounds": 1,
+        "generations": [
+          [
+            "ee3e8681dc9035abe10766978e867b8355aeafa86b1377083ce134df6dd7e899",
+            "7d2d17c727894ef1b84bd5ff6c8cd685"
+          ]
+        ]
+      }
+    },
+    "detailed": {
+      "wall_ms": 18246.19040000016,
+      "message": {
+        "id": "c703a4b6f7b54c0fa5f0bacc16fbb790",
+        "role": "assistant",
+        "status": "completed",
+        "stage": "final",
+        "created_at": "2026-12-12T21:50:38.134515+00:00",
+        "request": {
+          "question": "Quelle puissance nominale en kW est associée au moteur Boréal ?",
+          "document_id": "ee3e8681dc9035abe10766978e867b8355aeafa86b1377083ce134df6dd7e899",
+          "mode": "bm25",
+          "top_k": 3,
+          "verify_support": false,
+          "model": "v7-bigru",
+          "detail": "detailed",
+          "contextual": true,
+          "recover_evidence": false,
+          "reformulate": false,
+          "submission_id": "791e838cbdff491bb626842eedcf425f"
+        },
+        "previous_question": "Quelle est la pression étalon du capteur A17 ?",
+        "parent_id": null,
+        "action": "answer",
+        "result": {
+          "answer_id": "bc475ad4-9132-4018-b963-5b9e4d990b06",
+          "question": "Quelle puissance nominale en kW est associée au moteur Boréal ?",
+          "status": "answered",
+          "answer": "La puissance nominale du moteur Boréal est de 24 kW. [S1]\nLe moteur Atlas a une puissance nominale de 18 kW. [S2]\nLe moteur Boréal a une puissance nominale de 24 kW. [S1]",
+          "reason": null,
+          "citations": [
+            {
+              "citation_id": "S1",
+              "document_id": "ee3e8681dc9035abe10766978e867b8355aeafa86b1377083ce134df6dd7e899",
+              "generation_id": "7d2d17c727894ef1b84bd5ff6c8cd685",
+              "chunk_id": "ee3e8681dc9035abe10766978e867b8355aeafa86b1377083ce134df6dd7e899:p2:c11",
+              "filename": "phase9-audit.pdf",
+              "page": 2,
+              "extraction_method": "pdf_text",
+              "supporting_excerpt": "Moteur: Boréal | Puissance (kW): 24 | Régime (tr/min): 900",
+              "truncated": false
+            },
+            {
+              "citation_id": "S2",
+              "document_id": "ee3e8681dc9035abe10766978e867b8355aeafa86b1377083ce134df6dd7e899",
+              "generation_id": "7d2d17c727894ef1b84bd5ff6c8cd685",
+              "chunk_id": "ee3e8681dc9035abe10766978e867b8355aeafa86b1377083ce134df6dd7e899:p2:c10",
+              "filename": "phase9-audit.pdf",
+              "page": 2,
+              "extraction_method": "pdf_text",
+              "supporting_excerpt": "Moteur: Atlas | Puissance (kW): 18 | Régime (tr/min): 1250",
+              "truncated": false
+            }
+          ],
+          "claims": [
+            {
+              "text": "La puissance nominale du moteur Boréal est de 24 kW.",
+              "evidence_ids": [
+                "S1"
+              ],
+              "claim_id": "C1",
+              "verification": "source_validated",
+              "findings": []
+            },
+            {
+              "text": "Le moteur Atlas a une puissance nominale de 18 kW.",
+              "evidence_ids": [
+                "S2"
+              ],
+              "claim_id": "C2",
+              "verification": "source_validated",
+              "findings": []
+            },
+            {
+              "text": "Le moteur Boréal a une puissance nominale de 24 kW.",
+              "evidence_ids": [
+                "S1"
+              ],
+              "claim_id": "C3",
+              "verification": "source_validated",
+              "findings": []
+            }
+          ],
+          "partial": true,
+          "conflict": false,
+          "retrieval": {
+            "requested_mode": "bm25",
+            "effective_mode": "bm25",
+            "top_k": 3,
+            "candidate_count": 3,
+            "context_passage_count": 3,
+            "fallback_reason": null,
+            "omitted_ranks": {},
+            "truncated_ranks": [],
+            "estimated_input_tokens": 1324,
+            "routing": null
+          },
+          "generation": {
+            "provider": "ollama",
+            "model": "qwen2.5:3b",
+            "prompt_version": "fr-claims-v1-detailed",
+            "duration_ms": 16917.567,
+            "input_tokens": 324,
+            "output_tokens": 94,
+            "model_load_ms": 4.249,
+            "tokens_per_second": 8.08
+          },
+          "timings": {
+            "snapshot_ms": 3.65,
+            "retrieval_ms": 0.43,
+            "context_ms": 0.217,
+            "parsing_ms": 0.061,
+            "citation_validation_ms": 0.142,
+            "semantic_verification_ms": null,
+            "total_ms": 18034.714
+          }
+        },
+        "retrieval_rounds": 1,
+        "generations": [
+          [
+            "ee3e8681dc9035abe10766978e867b8355aeafa86b1377083ce134df6dd7e899",
+            "7d2d17c727894ef1b84bd5ff6c8cd685"
+          ]
+        ]
+      }
+    },
+    "comprehensive": {
+      "wall_ms": 15389.056500000152,
+      "message": {
+        "id": "35f04eb4db074159a2c1553b1a35c894",
+        "role": "assistant",
+        "status": "completed",
+        "stage": "final",
+        "created_at": "2026-12-12T21:50:56.396064+00:00",
+        "request": {
+          "question": "Quel équipement filtre les impuretés du circuit secondaire ?",
+          "document_id": "ee3e8681dc9035abe10766978e867b8355aeafa86b1377083ce134df6dd7e899",
+          "mode": "bm25",
+          "top_k": 3,
+          "verify_support": false,
+          "model": "v7-bigru",
+          "detail": "comprehensive",
+          "contextual": true,
+          "recover_evidence": false,
+          "reformulate": false,
+          "submission_id": "6a7d744596034f1c817aeb8b4f2efdbe"
+        },
+        "previous_question": "Quelle puissance nominale en kW est associée au moteur Boréal ?",
+        "parent_id": null,
+        "action": "answer",
+        "result": {
+          "answer_id": "731894a0-3b8c-40c2-86ce-49884364e54d",
+          "question": "Quel équipement filtre les impuretés du circuit secondaire ?",
+          "status": "insufficient_evidence",
+          "answer": "Les passages consultés ne suffisent pas pour répondre de manière fiable à cette question.",
+          "reason": "model_abstained",
+          "citations": [],
+          "claims": [],
+          "partial": false,
+          "conflict": false,
+          "retrieval": {
+            "requested_mode": "bm25",
+            "effective_mode": "bm25",
+            "top_k": 3,
+            "candidate_count": 3,
+            "context_passage_count": 3,
+            "fallback_reason": null,
+            "omitted_ranks": {},
+            "truncated_ranks": [],
+            "estimated_input_tokens": 2468,
+            "routing": null
+          },
+          "generation": {
+            "provider": "ollama",
+            "model": "qwen2.5:3b",
+            "prompt_version": "fr-claims-v1-comprehensive",
+            "duration_ms": 14251.264,
+            "input_tokens": 554,
+            "output_tokens": 14,
+            "model_load_ms": 3.721,
+            "tokens_per_second": 8.605
+          },
+          "timings": {
+            "snapshot_ms": 2.194,
+            "retrieval_ms": 0.269,
+            "context_ms": 0.292,
+            "parsing_ms": 0.031,
+            "citation_validation_ms": 0.038,
+            "semantic_verification_ms": null,
+            "total_ms": 14345.698
+          }
+        },
+        "retrieval_rounds": 1,
+        "generations": [
+          [
+            "ee3e8681dc9035abe10766978e867b8355aeafa86b1377083ce134df6dd7e899",
+            "7d2d17c727894ef1b84bd5ff6c8cd685"
+          ]
+        ]
+      }
+    }
+  },
+  "llm": {
+    "status": "available",
+    "available": true,
+    "provider": "ollama",
+    "model": "qwen2.5:3b"
+  },
+  "upload_ms": 5613.532000000305,
+  "processing": {
+    "extraction_policy": "pdf-layout-1",
+    "chunk_policy": "page-structure-bpe-1",
+    "ocr_preprocessing": "none",
+    "pages": [
+      {
+        "page": 1,
+        "classification": "reliable_native",
+        "methods": [
+          "pdf_text"
+        ],
+        "warnings": []
+      },
+      {
+        "page": 2,
+        "classification": "reliable_native",
+        "methods": [
+          "pdf_text"
+        ],
+        "warnings": []
+      },
+      {
+        "page": 3,
+        "classification": "reliable_native",
+        "methods": [
+          "pdf_text"
+        ],
+        "warnings": []
+      },
+      {
+        "page": 4,
+        "classification": "image_only",
+        "methods": [
+          "indra_ocr"
+        ],
+        "warnings": [
+          "scan_layout_unverified"
+        ]
+      },
+      {
+        "page": 5,
+        "classification": "mixed",
+        "methods": [
+          "indra_ocr",
+          "pdf_text"
+        ],
+        "warnings": [
+          "scan_layout_unverified"
+        ]
+      },
+      {
+        "page": 6,
+        "classification": "reliable_native",
+        "methods": [
+          "pdf_text"
+        ],
+        "warnings": []
+      },
+      {
+        "page": 7,
+        "classification": "empty",
+        "methods": [],
+        "warnings": []
+      }
+    ]
+  },
+  "status": "failed"
+}

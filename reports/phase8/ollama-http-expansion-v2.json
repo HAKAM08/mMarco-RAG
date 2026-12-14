@@ -1,0 +1,398 @@
+{
+  "llm": {
+    "status": "available",
+    "available": true,
+    "provider": "ollama",
+    "model": "qwen2.5:3b"
+  },
+  "checks": {
+    "original_bytes": true,
+    "missing_embedding_fallback": true,
+    "published_v7-bigru": true,
+    "published_v7-compact": true,
+    "compatible_hybrid": true,
+    "idempotent_submission": true,
+    "cancel_during_generation_stage": true,
+    "cancelled_without_result": true,
+    "conversation_persisted": true,
+    "direct_claims": true,
+    "direct_source": true,
+    "follow_up_claims": true,
+    "follow_up_source": true,
+    "expansion_claims": false,
+    "contextual_retrieval": true,
+    "unsupported_abstention": false,
+    "other_list_empty": true,
+    "other_open_denied": true,
+    "other_embeddings_denied": true,
+    "other_document_reindex_denied": true,
+    "other_original_denied": true,
+    "other_regenerate_denied": true,
+    "other_expand_denied": true,
+    "csrf_required": true
+  },
+  "v7-bigru_reindex_ms": 1311.46,
+  "v7-compact_reindex_ms": 1402.52,
+  "cases": {
+    "direct": {
+      "id": "67fb18ca2c284027ad1a7a38ce03db13",
+      "role": "assistant",
+      "status": "completed",
+      "stage": "final",
+      "created_at": "2026-12-12T21:30:11.072598+00:00",
+      "request": {
+        "question": "Comment Apache Spark gere-t-il les pannes avec des points de controle ?",
+        "document_id": "78f7ba3193a04c4521bc3221be82332473183c7176586bfd8e259959cd530d7e",
+        "mode": "bm25",
+        "top_k": 1,
+        "verify_support": false,
+        "model": "v7-bigru",
+        "detail": "concise",
+        "contextual": true,
+        "recover_evidence": false,
+        "reformulate": false,
+        "submission_id": "b1d30815c03f4b30b5e486d870504850"
+      },
+      "previous_question": null,
+      "parent_id": null,
+      "action": "answer",
+      "result": {
+        "answer_id": "8e1b4ebd-8057-44e2-ae0b-f3f71fceaa6a",
+        "question": "Comment Apache Spark gere-t-il les pannes avec des points de controle ?",
+        "status": "answered",
+        "answer": "Apache Spark utilise le checkpointing pour gérer les pannes. [S1]",
+        "reason": null,
+        "citations": [
+          {
+            "citation_id": "S1",
+            "document_id": "78f7ba3193a04c4521bc3221be82332473183c7176586bfd8e259959cd530d7e",
+            "generation_id": "5b61f2734671494abeae8d2ce44cb83a",
+            "chunk_id": "78f7ba3193a04c4521bc3221be82332473183c7176586bfd8e259959cd530d7e:p2:c0",
+            "filename": "spark.pdf",
+            "page": 2,
+            "extraction_method": "pdf_text",
+            "supporting_excerpt": "Apache Spark gere les pannes avec des points de controle (checkpointing).",
+            "truncated": false
+          }
+        ],
+        "claims": [
+          {
+            "text": "Apache Spark utilise le checkpointing pour gérer les pannes.",
+            "evidence_ids": [
+              "S1"
+            ],
+            "claim_id": "C1",
+            "verification": "source_validated",
+            "findings": []
+          }
+        ],
+        "partial": false,
+        "conflict": false,
+        "retrieval": {
+          "requested_mode": "bm25",
+          "effective_mode": "bm25",
+          "top_k": 1,
+          "candidate_count": 1,
+          "context_passage_count": 1,
+          "fallback_reason": null,
+          "omitted_ranks": {},
+          "truncated_ranks": [],
+          "estimated_input_tokens": 1160,
+          "routing": null
+        },
+        "generation": {
+          "provider": "ollama",
+          "model": "qwen2.5:3b",
+          "prompt_version": "fr-claims-v1-concise",
+          "duration_ms": 5339.151,
+          "input_tokens": 239,
+          "output_tokens": 38,
+          "model_load_ms": 4.773,
+          "tokens_per_second": 8.456
+        },
+        "timings": {
+          "snapshot_ms": 0.649,
+          "retrieval_ms": 0.171,
+          "context_ms": 0.187,
+          "parsing_ms": 0.137,
+          "citation_validation_ms": 0.597,
+          "semantic_verification_ms": null,
+          "total_ms": 5418.292
+        }
+      },
+      "retrieval_rounds": 1,
+      "generations": [
+        [
+          "78f7ba3193a04c4521bc3221be82332473183c7176586bfd8e259959cd530d7e",
+          "5b61f2734671494abeae8d2ce44cb83a"
+        ]
+      ],
+      "observed_stages": [
+        "analyzing",
+        "generating",
+        "final"
+      ],
+      "wall_ms": 5612.73
+    },
+    "follow_up": {
+      "id": "c8199bcfb45046f7b3b8369fc08635d0",
+      "role": "assistant",
+      "status": "completed",
+      "stage": "final",
+      "created_at": "2026-12-12T21:30:16.719793+00:00",
+      "request": {
+        "question": "Et que conserve son journal ?",
+        "document_id": "78f7ba3193a04c4521bc3221be82332473183c7176586bfd8e259959cd530d7e",
+        "mode": "bm25",
+        "top_k": 10,
+        "verify_support": false,
+        "model": "v7-bigru",
+        "detail": "detailed",
+        "contextual": true,
+        "recover_evidence": false,
+        "reformulate": true,
+        "submission_id": "6da365ead2304e6fb19f213ed4d12ac9"
+      },
+      "previous_question": "Comment Apache Spark gere-t-il les pannes avec des points de controle ?",
+      "parent_id": null,
+      "action": "answer",
+      "retrieval_query": "Que conserve son journal Apache Spark",
+      "result": {
+        "answer_id": "831cc327-1481-4060-8aa8-599a7ba234ff",
+        "question": "Et que conserve son journal ?",
+        "status": "answered",
+        "answer": "Apache Spark sauvegarde les changements en temps réel avec Structured Streaming. [S3]",
+        "reason": null,
+        "citations": [
+          {
+            "citation_id": "S3",
+            "document_id": "78f7ba3193a04c4521bc3221be82332473183c7176586bfd8e259959cd530d7e",
+            "generation_id": "5b61f2734671494abeae8d2ce44cb83a",
+            "chunk_id": "78f7ba3193a04c4521bc3221be82332473183c7176586bfd8e259959cd530d7e:p1:c0",
+            "filename": "spark.pdf",
+            "page": 1,
+            "extraction_method": "pdf_text",
+            "supporting_excerpt": "Apache Spark utilise Structured Streaming pour traiter les donnees en temps reel.",
+            "truncated": false
+          }
+        ],
+        "claims": [
+          {
+            "text": "Apache Spark sauvegarde les changements en temps réel avec Structured Streaming.",
+            "evidence_ids": [
+              "S3"
+            ],
+            "claim_id": "C1",
+            "verification": "source_validated",
+            "findings": []
+          }
+        ],
+        "partial": false,
+        "conflict": false,
+        "retrieval": {
+          "requested_mode": "bm25",
+          "effective_mode": "bm25",
+          "top_k": 10,
+          "candidate_count": 3,
+          "context_passage_count": 3,
+          "fallback_reason": null,
+          "omitted_ranks": {},
+          "truncated_ranks": [],
+          "estimated_input_tokens": 1400,
+          "routing": null
+        },
+        "generation": {
+          "provider": "ollama",
+          "model": "qwen2.5:3b",
+          "prompt_version": "fr-claims-v1-detailed",
+          "duration_ms": 9107.153,
+          "input_tokens": 301,
+          "output_tokens": 44,
+          "model_load_ms": 6.788,
+          "tokens_per_second": 8.348
+        },
+        "timings": {
+          "snapshot_ms": 0.649,
+          "retrieval_ms": 0.15,
+          "context_ms": 0.226,
+          "parsing_ms": 0.067,
+          "citation_validation_ms": 0.155,
+          "semantic_verification_ms": null,
+          "total_ms": 11318.1
+        }
+      },
+      "retrieval_rounds": 1,
+      "generations": [
+        [
+          "78f7ba3193a04c4521bc3221be82332473183c7176586bfd8e259959cd530d7e",
+          "5b61f2734671494abeae8d2ce44cb83a"
+        ]
+      ],
+      "observed_stages": [
+        "analyzing",
+        "reformulating",
+        "generating",
+        "final"
+      ],
+      "wall_ms": 11623.81
+    },
+    "expansion": {
+      "id": "54acd07c744140e3930bf66fdff86496",
+      "role": "assistant",
+      "status": "completed",
+      "stage": "final",
+      "created_at": "2026-12-12T21:30:28.370727+00:00",
+      "request": {
+        "question": "Comment Apache Spark gere-t-il les pannes avec des points de controle ?",
+        "document_id": "78f7ba3193a04c4521bc3221be82332473183c7176586bfd8e259959cd530d7e",
+        "mode": "bm25",
+        "top_k": 1,
+        "verify_support": false,
+        "model": "v7-bigru",
+        "detail": "comprehensive",
+        "contextual": true,
+        "recover_evidence": false,
+        "reformulate": false,
+        "submission_id": "31224e437ca64936950f391acfdb9942"
+      },
+      "previous_question": null,
+      "parent_id": "67fb18ca2c284027ad1a7a38ce03db13",
+      "action": "expand",
+      "result": {
+        "answer_id": "3225becd-1fb0-4315-a734-dceeb018ebcc",
+        "question": "Comment Apache Spark gere-t-il les pannes avec des points de controle ?",
+        "status": "insufficient_evidence",
+        "answer": "Les passages consultés ne suffisent pas pour répondre de manière fiable à cette question.",
+        "reason": "model_abstained",
+        "citations": [],
+        "claims": [],
+        "partial": false,
+        "conflict": false,
+        "retrieval": {
+          "requested_mode": "bm25",
+          "effective_mode": "bm25",
+          "top_k": 1,
+          "candidate_count": 3,
+          "context_passage_count": 3,
+          "fallback_reason": null,
+          "omitted_ranks": {},
+          "truncated_ranks": [],
+          "estimated_input_tokens": 1877,
+          "routing": null
+        },
+        "generation": {
+          "provider": "ollama",
+          "model": "qwen2.5:3b",
+          "prompt_version": "fr-claims-v1-comprehensive-expansion-v2",
+          "duration_ms": 12349.276,
+          "input_tokens": 407,
+          "output_tokens": 37,
+          "model_load_ms": 3.679,
+          "tokens_per_second": 8.269
+        },
+        "timings": {
+          "snapshot_ms": 0.421,
+          "retrieval_ms": 0.411,
+          "context_ms": 0.164,
+          "parsing_ms": 0.043,
+          "citation_validation_ms": 0.076,
+          "semantic_verification_ms": null,
+          "total_ms": 12436.036
+        }
+      },
+      "retrieval_rounds": 2,
+      "generations": [
+        [
+          "78f7ba3193a04c4521bc3221be82332473183c7176586bfd8e259959cd530d7e",
+          "5b61f2734671494abeae8d2ce44cb83a"
+        ]
+      ],
+      "observed_stages": [
+        "analyzing",
+        "generating",
+        "final"
+      ],
+      "wall_ms": 12452.13
+    },
+    "unsupported": {
+      "id": "09a7ba12861049c6920d09c0c9721db9",
+      "role": "assistant",
+      "status": "failed",
+      "stage": "error",
+      "created_at": "2026-12-12T21:30:40.852529+00:00",
+      "request": {
+        "question": "Superficie géographique du Groenland ?",
+        "document_id": "78f7ba3193a04c4521bc3221be82332473183c7176586bfd8e259959cd530d7e",
+        "mode": "bm25",
+        "top_k": 10,
+        "verify_support": false,
+        "model": "v7-bigru",
+        "detail": null,
+        "contextual": true,
+        "recover_evidence": false,
+        "reformulate": false,
+        "submission_id": "961538e614b047cdbb30817619351cd0"
+      },
+      "previous_question": "Et que conserve son journal ?",
+      "parent_id": null,
+      "action": "answer",
+      "result": {
+        "answer_id": "6b67f13d-94cb-4b38-b625-f1f442592a5a",
+        "question": "Superficie géographique du Groenland ?",
+        "status": "invalid_generated_response",
+        "answer": null,
+        "reason": "invalid_citations_or_content",
+        "citations": [],
+        "claims": [],
+        "partial": false,
+        "conflict": false,
+        "retrieval": {
+          "requested_mode": "bm25",
+          "effective_mode": "bm25",
+          "top_k": 10,
+          "candidate_count": 1,
+          "context_passage_count": 1,
+          "fallback_reason": null,
+          "omitted_ranks": {},
+          "truncated_ranks": [],
+          "estimated_input_tokens": 1079,
+          "routing": null
+        },
+        "generation": {
+          "provider": "ollama",
+          "model": "qwen2.5:3b",
+          "prompt_version": "fr-claims-v1",
+          "duration_ms": 4450.129,
+          "input_tokens": 226,
+          "output_tokens": 14,
+          "model_load_ms": 4.505,
+          "tokens_per_second": 9.222
+        },
+        "timings": {
+          "snapshot_ms": 0.423,
+          "retrieval_ms": 0.1,
+          "context_ms": 0.099,
+          "parsing_ms": 0.027,
+          "citation_validation_ms": 0.008,
+          "semantic_verification_ms": null,
+          "total_ms": 4529.252
+        }
+      },
+      "retrieval_rounds": 1,
+      "generations": [
+        [
+          "78f7ba3193a04c4521bc3221be82332473183c7176586bfd8e259959cd530d7e",
+          "5b61f2734671494abeae8d2ce44cb83a"
+        ]
+      ],
+      "observed_stages": [
+        "analyzing",
+        "generating",
+        "validating",
+        "error"
+      ],
+      "wall_ms": 4921.82
+    }
+  },
+  "status": "failed"
+}

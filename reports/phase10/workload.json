@@ -1,0 +1,140 @@
+{
+  "scope": "single process, synthetic workload, concurrency capped at two",
+  "uploads": {
+    "small_native": {
+      "bytes": 1093,
+      "pages": 1,
+      "chunks": 1,
+      "indexed_pages": 1,
+      "milliseconds": 3210.3270000000066,
+      "chunks_per_second": 0.3114947480428
+    },
+    "larger_native": {
+      "bytes": 26739,
+      "pages": 12,
+      "chunks": 12,
+      "indexed_pages": 12,
+      "milliseconds": 193.63399999997455,
+      "chunks_per_second": 61.9725874588222
+    },
+    "scan": {
+      "bytes": 334707,
+      "pages": 1,
+      "chunks": 1,
+      "indexed_pages": 1,
+      "milliseconds": 3445.0299000000086,
+      "chunks_per_second": 0.29027324262120263
+    },
+    "mixed": {
+      "bytes": 532609,
+      "pages": 7,
+      "chunks": 24,
+      "indexed_pages": 6,
+      "milliseconds": 647.3670000000311,
+      "chunks_per_second": 37.07325211201505
+    }
+  },
+  "retrieval": {
+    "bm25": {
+      "samples": 8,
+      "p50_ms": 20.13040000008459,
+      "p95_ms": 21.60720000006222,
+      "effective_mode": "bm25"
+    },
+    "research_hybrid": {
+      "samples": 8,
+      "p50_ms": 40.318500000012136,
+      "p95_ms": 45.77870000002804,
+      "effective_mode": "research_hybrid"
+    },
+    "adaptive": {
+      "samples": 8,
+      "p50_ms": 29.419149999966976,
+      "p95_ms": 34.10940000003393,
+      "effective_mode": "bm25"
+    }
+  },
+  "errors": [],
+  "resource_samples": [
+    {
+      "stage": "before",
+      "working_set_bytes": 86196224,
+      "app_cpu_seconds": 1.53125
+    },
+    {
+      "stage": "small_native",
+      "working_set_bytes": 280223744,
+      "app_cpu_seconds": 4.171875
+    },
+    {
+      "stage": "larger_native",
+      "working_set_bytes": 286261248,
+      "app_cpu_seconds": 4.9375
+    },
+    {
+      "stage": "scan",
+      "working_set_bytes": 649519104,
+      "app_cpu_seconds": 9.03125
+    },
+    {
+      "stage": "mixed",
+      "working_set_bytes": 661848064,
+      "app_cpu_seconds": 11.25
+    },
+    {
+      "stage": "reindex",
+      "working_set_bytes": 713371648,
+      "app_cpu_seconds": 13.5625
+    },
+    {
+      "stage": "after",
+      "working_set_bytes": 715165696,
+      "app_cpu_seconds": 17.1875
+    }
+  ],
+  "reindex": {
+    "job_id": "93c0f1a06c70466b9dacc1ab71b79fb5",
+    "document_id": "16368d4e43aa0f155e791a56f647807bce7e39101595e240f19f336bdc59725f",
+    "generation_id": "a2e551239ef14d0cac0930a1d071861f",
+    "manifest": {
+      "embedding_space_id": "dfa36e103c777ab7130d044b2b80185e6255b759656529dc9c47d0ebc40edda4",
+      "architecture": "TransformerEncoderV6",
+      "model_version": "v6-research-weights-v1",
+      "checkpoint_sha256": "cfdac9512e3bd2370fc19efe85fef77a7e2d7e9369f1b714911fd4519bb3bccc",
+      "tokenizer_sha256": "613bbaef4682ee7a6c25e90953ee6dddb260694bc3a932b333625f2388ecc2bd",
+      "vocabulary_size": 8000,
+      "max_sequence_length": 192,
+      "dimensions": 128,
+      "token_embedding_width": 64,
+      "hidden_width": 64,
+      "dropout": 0.2,
+      "pad_id": 0,
+      "unk_id": 1,
+      "schema_version": 1,
+      "pooling": "length-masked mean",
+      "normalization": "L2",
+      "similarity": "cosine",
+      "preprocessing_version": "byte-bpe-nfc-case-preserved-prefix-right-pad-v1",
+      "numeric_representation": "float32"
+    },
+    "status": "published",
+    "created_at": "2026-12-12T22:28:32.128652+00:00",
+    "updated_at": "2026-12-12T22:28:33.129856+00:00",
+    "completed_chunks": 24,
+    "expected_chunks": 24,
+    "wall_ms": 1364.0493000000333
+  },
+  "concurrent_ingest_and_answer": {
+    "answer": {
+      "http": 200,
+      "milliseconds": 22372.552900000075,
+      "answer_status": "answered"
+    },
+    "upload": {
+      "http": 200,
+      "milliseconds": 163.37109999994937,
+      "answer_status": null
+    }
+  },
+  "status": "passed"
+}

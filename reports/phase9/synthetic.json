@@ -1,0 +1,1889 @@
+{
+  "synthetic_only": true,
+  "fixture_sha256": "5387767eff149a7318820870c4da3aa630f178dff568d8e15fef2515228895be",
+  "physical_pages": 7,
+  "legacy_pages_with_text": [
+    1,
+    2,
+    3,
+    5,
+    6
+  ],
+  "legacy_extraction_ms": 54.5802000006006,
+  "improved_extraction_ms": 642.5484000001234,
+  "ocr": {
+    "status": "measured",
+    "pairs": [
+      {
+        "page": 4,
+        "preset": "none",
+        "expected": "Étalonnage du capteur A17. La pression étalon est 42 kPa. Vérifier le débit à 08:30.",
+        "actual": "Étalonnage du capteur A17. La pression étalon est 42 kPa. Vérifier le débit à 08:30.",
+        "milliseconds": 459.5675000000483,
+        "cer": 0.0,
+        "wer": 0.0,
+        "numerical_token_recall": 1.0,
+        "accent_character_recall": 1.0
+      },
+      {
+        "page": 4,
+        "preset": "contrast",
+        "expected": "Étalonnage du capteur A17. La pression étalon est 42 kPa. Vérifier le débit à 08:30.",
+        "actual": "Étalonnage du capteur A17. La pression étalon est 42 kPa. Vérifier le débit à 08:30.",
+        "milliseconds": 325.87340000009135,
+        "cer": 0.0,
+        "wer": 0.0,
+        "numerical_token_recall": 1.0,
+        "accent_character_recall": 1.0
+      },
+      {
+        "page": 5,
+        "preset": "none",
+        "expected": "Annexe native : instructions de maintenance et diagnostics. Procédure B29. La vanne ferme à 75 degrés. Mesurer 18 secondes.",
+        "actual": "Annexe native : instructions de maintenance et diagnostics. Procédure B29. La vanne ferme à 75 degrés. Mesurer 18 secondes.",
+        "milliseconds": 292.49999999956344,
+        "cer": 0.0,
+        "wer": 0.0,
+        "numerical_token_recall": 1.0,
+        "accent_character_recall": 1.0
+      },
+      {
+        "page": 5,
+        "preset": "contrast",
+        "expected": "Annexe native : instructions de maintenance et diagnostics. Procédure B29. La vanne ferme à 75 degrés. Mesurer 18 secondes.",
+        "actual": "Annexe native : instructions de maintenance et diagnostics. Procédure B29. La vanne ferme à 75 degrés. Mesurer 18 secondes.",
+        "milliseconds": 319.5936000001893,
+        "cer": 0.0,
+        "wer": 0.0,
+        "numerical_token_recall": 1.0,
+        "accent_character_recall": 1.0
+      }
+    ]
+  },
+  "page_audit": [
+    {
+      "page": 1,
+      "classification": "reliable_native",
+      "warnings": [],
+      "blocks": [
+        "heading",
+        "paragraph",
+        "paragraph",
+        "paragraph",
+        "paragraph"
+      ]
+    },
+    {
+      "page": 2,
+      "classification": "reliable_native",
+      "warnings": [],
+      "blocks": [
+        "paragraph",
+        "paragraph",
+        "paragraph",
+        "paragraph",
+        "paragraph",
+        "paragraph",
+        "paragraph",
+        "paragraph",
+        "paragraph",
+        "paragraph",
+        "table_row",
+        "table_row"
+      ]
+    },
+    {
+      "page": 3,
+      "classification": "reliable_native",
+      "warnings": [],
+      "blocks": [
+        "paragraph"
+      ]
+    },
+    {
+      "page": 4,
+      "classification": "image_only",
+      "warnings": [
+        "scan_layout_unverified"
+      ],
+      "blocks": [
+        "ocr_page"
+      ]
+    },
+    {
+      "page": 5,
+      "classification": "mixed",
+      "warnings": [
+        "scan_layout_unverified"
+      ],
+      "blocks": [
+        "paragraph",
+        "ocr_page"
+      ]
+    },
+    {
+      "page": 6,
+      "classification": "reliable_native",
+      "warnings": [],
+      "blocks": [
+        "paragraph"
+      ]
+    },
+    {
+      "page": 7,
+      "classification": "empty",
+      "warnings": [],
+      "blocks": []
+    }
+  ],
+  "designs": {
+    "A_legacy": {
+      "chunks": 6,
+      "token_truncated_chunks": 1,
+      "max_tokens": 414,
+      "embedding_and_query_encoding_ms": 3378.792600000452,
+      "duplicate_text_chunks": 0,
+      "span_retention": 0.6666666666666666,
+      "retrieval": {
+        "L0": {
+          "evidence_at_5": 0.6666666666666666,
+          "evidence_at_10": 0.6666666666666666,
+          "page_recall_at_5": 0.8888888888888888,
+          "median_ranking_ms_excluding_encoding": 0.023600000531587284,
+          "cases": [
+            {
+              "query": "Quelle pompe alimente le réservoir ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.025299999833805487
+            },
+            {
+              "query": "Comment réagit FLOW_LOW ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.017700000171316788
+            },
+            {
+              "query": "Quel est le débit nominal du circuit secondaire ?",
+              "evidence_at_5": 0,
+              "evidence_at_10": 0,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.024900000425986946
+            },
+            {
+              "query": "Quel filtre équipe le circuit secondaire et quelle pompe équipe le primaire ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.027399999453336932
+            },
+            {
+              "query": "Quelle est la puissance du moteur Boréal ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.023600000531587284
+            },
+            {
+              "query": "Quel est le code de restauration ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.020899999981338624
+            },
+            {
+              "query": "Quelle est la pression étalon du capteur A17 ?",
+              "evidence_at_5": 0,
+              "evidence_at_10": 0,
+              "page_recall_at_5": 0.0,
+              "ranking_ms": 0.023599999622092582
+            },
+            {
+              "query": "Combien de temps attendre avec la procédure B29 ?",
+              "evidence_at_5": 0,
+              "evidence_at_10": 0,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.023499999770137947
+            },
+            {
+              "query": "Combien de roulements possède la pièce ROT-19 ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.024900000425986946
+            }
+          ]
+        },
+        "L1": {
+          "evidence_at_5": 0.6666666666666666,
+          "evidence_at_10": 0.6666666666666666,
+          "page_recall_at_5": 0.8888888888888888,
+          "median_ranking_ms_excluding_encoding": 0.022400000489142258,
+          "cases": [
+            {
+              "query": "Quelle pompe alimente le réservoir ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.014600000213249587
+            },
+            {
+              "query": "Comment réagit FLOW_LOW ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.013099999705445953
+            },
+            {
+              "query": "Quel est le débit nominal du circuit secondaire ?",
+              "evidence_at_5": 0,
+              "evidence_at_10": 0,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.0227999998969608
+            },
+            {
+              "query": "Quel filtre équipe le circuit secondaire et quelle pompe équipe le primaire ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.02700000004551839
+            },
+            {
+              "query": "Quelle est la puissance du moteur Boréal ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.022000000171829015
+            },
+            {
+              "query": "Quel est le code de restauration ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.01919999976962572
+            },
+            {
+              "query": "Quelle est la pression étalon du capteur A17 ?",
+              "evidence_at_5": 0,
+              "evidence_at_10": 0,
+              "page_recall_at_5": 0.0,
+              "ranking_ms": 0.022400000489142258
+            },
+            {
+              "query": "Combien de temps attendre avec la procédure B29 ?",
+              "evidence_at_5": 0,
+              "evidence_at_10": 0,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.022500000341096893
+            },
+            {
+              "query": "Combien de roulements possède la pièce ROT-19 ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.02300000051036477
+            }
+          ]
+        },
+        "v7-bigru": {
+          "evidence_at_5": 0.6666666666666666,
+          "evidence_at_10": 0.6666666666666666,
+          "page_recall_at_5": 0.8888888888888888,
+          "median_ranking_ms_excluding_encoding": 0.2179000002797693,
+          "cases": [
+            {
+              "query": "Quelle pompe alimente le réservoir ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.12879999940196285
+            },
+            {
+              "query": "Comment réagit FLOW_LOW ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.22110000008979114
+            },
+            {
+              "query": "Quel est le débit nominal du circuit secondaire ?",
+              "evidence_at_5": 0,
+              "evidence_at_10": 0,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.21939999987807823
+            },
+            {
+              "query": "Quel filtre équipe le circuit secondaire et quelle pompe équipe le primaire ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.21529999958147528
+            },
+            {
+              "query": "Quelle est la puissance du moteur Boréal ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.2179000002797693
+            },
+            {
+              "query": "Quel est le code de restauration ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.21920000017416896
+            },
+            {
+              "query": "Quelle est la pression étalon du capteur A17 ?",
+              "evidence_at_5": 0,
+              "evidence_at_10": 0,
+              "page_recall_at_5": 0.0,
+              "ranking_ms": 0.2137000001312117
+            },
+            {
+              "query": "Combien de temps attendre avec la procédure B29 ?",
+              "evidence_at_5": 0,
+              "evidence_at_10": 0,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.21850000030099181
+            },
+            {
+              "query": "Combien de roulements possède la pièce ROT-19 ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.2175999998144107
+            }
+          ]
+        },
+        "v7-compact": {
+          "evidence_at_5": 0.6666666666666666,
+          "evidence_at_10": 0.6666666666666666,
+          "page_recall_at_5": 0.8888888888888888,
+          "median_ranking_ms_excluding_encoding": 0.21569999989878852,
+          "cases": [
+            {
+              "query": "Quelle pompe alimente le réservoir ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.11199999971722718
+            },
+            {
+              "query": "Comment réagit FLOW_LOW ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.2179000002797693
+            },
+            {
+              "query": "Quel est le débit nominal du circuit secondaire ?",
+              "evidence_at_5": 0,
+              "evidence_at_10": 0,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.21560000004683388
+            },
+            {
+              "query": "Quel filtre équipe le circuit secondaire et quelle pompe équipe le primaire ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.22329999956127722
+            },
+            {
+              "query": "Quelle est la puissance du moteur Boréal ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.2158999996026978
+            },
+            {
+              "query": "Quel est le code de restauration ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.21569999989878852
+            },
+            {
+              "query": "Quelle est la pression étalon du capteur A17 ?",
+              "evidence_at_5": 0,
+              "evidence_at_10": 0,
+              "page_recall_at_5": 0.0,
+              "ranking_ms": 0.21039999955974054
+            },
+            {
+              "query": "Combien de temps attendre avec la procédure B29 ?",
+              "evidence_at_5": 0,
+              "evidence_at_10": 0,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.21689999994123355
+            },
+            {
+              "query": "Combien de roulements possède la pièce ROT-19 ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.21569999989878852
+            }
+          ]
+        },
+        "fixed_L1_compact": {
+          "evidence_at_5": 0.6666666666666666,
+          "evidence_at_10": 0.6666666666666666,
+          "page_recall_at_5": 0.8888888888888888,
+          "median_ranking_ms_excluding_encoding": 0.27149999914399814,
+          "cases": [
+            {
+              "query": "Quelle pompe alimente le réservoir ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.167199999850709
+            },
+            {
+              "query": "Comment réagit FLOW_LOW ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.26249999973515514
+            },
+            {
+              "query": "Quel est le débit nominal du circuit secondaire ?",
+              "evidence_at_5": 0,
+              "evidence_at_10": 0,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.27149999914399814
+            },
+            {
+              "query": "Quel filtre équipe le circuit secondaire et quelle pompe équipe le primaire ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.2849000002242974
+            },
+            {
+              "query": "Quelle est la puissance du moteur Boréal ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.2733999990596203
+            },
+            {
+              "query": "Quel est le code de restauration ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.2691999998205574
+            },
+            {
+              "query": "Quelle est la pression étalon du capteur A17 ?",
+              "evidence_at_5": 0,
+              "evidence_at_10": 0,
+              "page_recall_at_5": 0.0,
+              "ranking_ms": 0.26620000062393956
+            },
+            {
+              "query": "Combien de temps attendre avec la procédure B29 ?",
+              "evidence_at_5": 0,
+              "evidence_at_10": 0,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.2730999995037564
+            },
+            {
+              "query": "Combien de roulements possède la pièce ROT-19 ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.2722000008361647
+            }
+          ]
+        },
+        "adaptive_compact": {
+          "evidence_at_5": 0.6666666666666666,
+          "evidence_at_10": 0.6666666666666666,
+          "page_recall_at_5": 0.8888888888888888,
+          "median_ranking_ms_excluding_encoding": 0.024900000425986946,
+          "cases": [
+            {
+              "query": "Quelle pompe alimente le réservoir ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.16059999961726135
+            },
+            {
+              "query": "Comment réagit FLOW_LOW ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.26110000089829555
+            },
+            {
+              "query": "Quel est le débit nominal du circuit secondaire ?",
+              "evidence_at_5": 0,
+              "evidence_at_10": 0,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.024900000425986946
+            },
+            {
+              "query": "Quel filtre équipe le circuit secondaire et quelle pompe équipe le primaire ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.28019999899697723
+            },
+            {
+              "query": "Quelle est la puissance du moteur Boréal ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.023600000531587284
+            },
+            {
+              "query": "Quel est le code de restauration ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.020899999981338624
+            },
+            {
+              "query": "Quelle est la pression étalon du capteur A17 ?",
+              "evidence_at_5": 0,
+              "evidence_at_10": 0,
+              "page_recall_at_5": 0.0,
+              "ranking_ms": 0.023599999622092582
+            },
+            {
+              "query": "Combien de temps attendre avec la procédure B29 ?",
+              "evidence_at_5": 0,
+              "evidence_at_10": 0,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.023499999770137947
+            },
+            {
+              "query": "Combien de roulements possède la pièce ROT-19 ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.024900000425986946
+            }
+          ]
+        }
+      }
+    },
+    "B_extraction": {
+      "chunks": 7,
+      "token_truncated_chunks": 1,
+      "max_tokens": 414,
+      "embedding_and_query_encoding_ms": 3066.1528999999064,
+      "duplicate_text_chunks": 0,
+      "span_retention": 1,
+      "retrieval": {
+        "L0": {
+          "evidence_at_5": 1,
+          "evidence_at_10": 1,
+          "page_recall_at_5": 1.0,
+          "median_ranking_ms_excluding_encoding": 0.02629999926284654,
+          "cases": [
+            {
+              "query": "Quelle pompe alimente le réservoir ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.023399999918183312
+            },
+            {
+              "query": "Comment réagit FLOW_LOW ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.02629999926284654
+            },
+            {
+              "query": "Quel est le débit nominal du circuit secondaire ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.025999999706982635
+            },
+            {
+              "query": "Quel filtre équipe le circuit secondaire et quelle pompe équipe le primaire ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.028500000553322025
+            },
+            {
+              "query": "Quelle est la puissance du moteur Boréal ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.02629999926284654
+            },
+            {
+              "query": "Quel est le code de restauration ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.03240000023652101
+            },
+            {
+              "query": "Quelle est la pression étalon du capteur A17 ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.028000000384054147
+            },
+            {
+              "query": "Combien de temps attendre avec la procédure B29 ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.02609999955893727
+            },
+            {
+              "query": "Combien de roulements possède la pièce ROT-19 ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.028699999347736593
+            }
+          ]
+        },
+        "L1": {
+          "evidence_at_5": 1,
+          "evidence_at_10": 1,
+          "page_recall_at_5": 1.0,
+          "median_ranking_ms_excluding_encoding": 0.024599999960628338,
+          "cases": [
+            {
+              "query": "Quelle pompe alimente le réservoir ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.01700000029813964
+            },
+            {
+              "query": "Comment réagit FLOW_LOW ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.021500000002561137
+            },
+            {
+              "query": "Quel est le débit nominal du circuit secondaire ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.023999999939405825
+            },
+            {
+              "query": "Quel filtre équipe le circuit secondaire et quelle pompe équipe le primaire ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.028700000257231295
+            },
+            {
+              "query": "Quelle est la puissance du moteur Boréal ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.02500000027794158
+            },
+            {
+              "query": "Quel est le code de restauration ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.02429999949526973
+            },
+            {
+              "query": "Quelle est la pression étalon du capteur A17 ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.02629999926284654
+            },
+            {
+              "query": "Combien de temps attendre avec la procédure B29 ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.024599999960628338
+            },
+            {
+              "query": "Combien de roulements possède la pièce ROT-19 ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.025299999833805487
+            }
+          ]
+        },
+        "v7-bigru": {
+          "evidence_at_5": 1,
+          "evidence_at_10": 1,
+          "page_recall_at_5": 1.0,
+          "median_ranking_ms_excluding_encoding": 0.25800000003073364,
+          "cases": [
+            {
+              "query": "Quelle pompe alimente le réservoir ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.26820000039151637
+            },
+            {
+              "query": "Comment réagit FLOW_LOW ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.2688000004127389
+            },
+            {
+              "query": "Quel est le débit nominal du circuit secondaire ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.25550000009388896
+            },
+            {
+              "query": "Quel filtre équipe le circuit secondaire et quelle pompe équipe le primaire ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.2549999999246211
+            },
+            {
+              "query": "Quelle est la puissance du moteur Boréal ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.25800000003073364
+            },
+            {
+              "query": "Quel est le code de restauration ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.264400000560272
+            },
+            {
+              "query": "Quelle est la pression étalon du capteur A17 ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.25719999939610716
+            },
+            {
+              "query": "Combien de temps attendre avec la procédure B29 ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.25610000011511147
+            },
+            {
+              "query": "Combien de roulements possède la pièce ROT-19 ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.33319999965897296
+            }
+          ]
+        },
+        "v7-compact": {
+          "evidence_at_5": 1,
+          "evidence_at_10": 1,
+          "page_recall_at_5": 1.0,
+          "median_ranking_ms_excluding_encoding": 0.2550999997765757,
+          "cases": [
+            {
+              "query": "Quelle pompe alimente le réservoir ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.2555999999458436
+            },
+            {
+              "query": "Comment réagit FLOW_LOW ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.2550999997765757
+            },
+            {
+              "query": "Quel est le débit nominal du circuit secondaire ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.25469999945926247
+            },
+            {
+              "query": "Quel filtre équipe le circuit secondaire et quelle pompe équipe le primaire ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.252599999839731
+            },
+            {
+              "query": "Quelle est la puissance du moteur Boréal ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.25890000051731477
+            },
+            {
+              "query": "Quel est le code de restauration ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.29429999995045364
+            },
+            {
+              "query": "Quelle est la pression étalon du capteur A17 ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.25410000034753466
+            },
+            {
+              "query": "Combien de temps attendre avec la procédure B29 ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.25400000049558
+            },
+            {
+              "query": "Combien de roulements possède la pièce ROT-19 ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.3845000001092558
+            }
+          ]
+        },
+        "fixed_L1_compact": {
+          "evidence_at_5": 1,
+          "evidence_at_10": 1,
+          "page_recall_at_5": 1.0,
+          "median_ranking_ms_excluding_encoding": 0.32050000027084025,
+          "cases": [
+            {
+              "query": "Quelle pompe alimente le réservoir ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.31519999993179226
+            },
+            {
+              "query": "Comment réagit FLOW_LOW ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.31339999895863
+            },
+            {
+              "query": "Quel est le débit nominal du circuit secondaire ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.3158999998049694
+            },
+            {
+              "query": "Quel filtre équipe le circuit secondaire et quelle pompe équipe le primaire ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.32050000027084025
+            },
+            {
+              "query": "Quelle est la puissance du moteur Boréal ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.32590000046184286
+            },
+            {
+              "query": "Quel est le code de restauration ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.36419999923964497
+            },
+            {
+              "query": "Quelle est la pression étalon du capteur A17 ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.3195999988747644
+            },
+            {
+              "query": "Combien de temps attendre avec la procédure B29 ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.3274000009696465
+            },
+            {
+              "query": "Combien de roulements possède la pièce ROT-19 ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.4799999996976112
+            }
+          ]
+        },
+        "adaptive_compact": {
+          "evidence_at_5": 1,
+          "evidence_at_10": 1,
+          "page_recall_at_5": 1.0,
+          "median_ranking_ms_excluding_encoding": 0.028000000384054147,
+          "cases": [
+            {
+              "query": "Quelle pompe alimente le réservoir ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.023399999918183312
+            },
+            {
+              "query": "Comment réagit FLOW_LOW ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.31039999885251746
+            },
+            {
+              "query": "Quel est le débit nominal du circuit secondaire ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.025999999706982635
+            },
+            {
+              "query": "Quel filtre équipe le circuit secondaire et quelle pompe équipe le primaire ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.31430000035470584
+            },
+            {
+              "query": "Quelle est la puissance du moteur Boréal ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.02629999926284654
+            },
+            {
+              "query": "Quel est le code de restauration ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.03240000023652101
+            },
+            {
+              "query": "Quelle est la pression étalon du capteur A17 ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.028000000384054147
+            },
+            {
+              "query": "Combien de temps attendre avec la procédure B29 ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.02609999955893727
+            },
+            {
+              "query": "Combien de roulements possède la pièce ROT-19 ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.028699999347736593
+            }
+          ]
+        }
+      }
+    },
+    "C_chunking": {
+      "chunks": 8,
+      "token_truncated_chunks": 0,
+      "max_tokens": 191,
+      "embedding_and_query_encoding_ms": 3476.5037000006487,
+      "duplicate_text_chunks": 0,
+      "span_retention": 0.6666666666666666,
+      "retrieval": {
+        "L0": {
+          "evidence_at_5": 0.6666666666666666,
+          "evidence_at_10": 0.6666666666666666,
+          "page_recall_at_5": 0.8888888888888888,
+          "median_ranking_ms_excluding_encoding": 0.04549999994196696,
+          "cases": [
+            {
+              "query": "Quelle pompe alimente le réservoir ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.037200000406301115
+            },
+            {
+              "query": "Comment réagit FLOW_LOW ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.03020000076503493
+            },
+            {
+              "query": "Quel est le débit nominal du circuit secondaire ?",
+              "evidence_at_5": 0,
+              "evidence_at_10": 0,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.04530000023805769
+            },
+            {
+              "query": "Quel filtre équipe le circuit secondaire et quelle pompe équipe le primaire ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.05409999994299142
+            },
+            {
+              "query": "Quelle est la puissance du moteur Boréal ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.048099999730766285
+            },
+            {
+              "query": "Quel est le code de restauration ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.040500000068277586
+            },
+            {
+              "query": "Quelle est la pression étalon du capteur A17 ?",
+              "evidence_at_5": 0,
+              "evidence_at_10": 0,
+              "page_recall_at_5": 0.0,
+              "ranking_ms": 0.04549999994196696
+            },
+            {
+              "query": "Combien de temps attendre avec la procédure B29 ?",
+              "evidence_at_5": 0,
+              "evidence_at_10": 0,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.04579999949783087
+            },
+            {
+              "query": "Combien de roulements possède la pièce ROT-19 ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.04599999920174014
+            }
+          ]
+        },
+        "L1": {
+          "evidence_at_5": 0.6666666666666666,
+          "evidence_at_10": 0.6666666666666666,
+          "page_recall_at_5": 0.8888888888888888,
+          "median_ranking_ms_excluding_encoding": 0.0442000000475673,
+          "cases": [
+            {
+              "query": "Quelle pompe alimente le réservoir ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.02519999998185085
+            },
+            {
+              "query": "Comment réagit FLOW_LOW ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.024100000700855162
+            },
+            {
+              "query": "Quel est le débit nominal du circuit secondaire ?",
+              "evidence_at_5": 0,
+              "evidence_at_10": 0,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.04309999985707691
+            },
+            {
+              "query": "Quel filtre équipe le circuit secondaire et quelle pompe équipe le primaire ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.0518000006195507
+            },
+            {
+              "query": "Quelle est la puissance du moteur Boréal ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.04470000021683518
+            },
+            {
+              "query": "Quel est le code de restauration ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.03709999964485178
+            },
+            {
+              "query": "Quelle est la pression étalon du capteur A17 ?",
+              "evidence_at_5": 0,
+              "evidence_at_10": 0,
+              "page_recall_at_5": 0.0,
+              "ranking_ms": 0.0442000000475673
+            },
+            {
+              "query": "Combien de temps attendre avec la procédure B29 ?",
+              "evidence_at_5": 0,
+              "evidence_at_10": 0,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.0442000000475673
+            },
+            {
+              "query": "Combien de roulements possède la pièce ROT-19 ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.04549999994196696
+            }
+          ]
+        },
+        "v7-bigru": {
+          "evidence_at_5": 0.3333333333333333,
+          "evidence_at_10": 0.6666666666666666,
+          "page_recall_at_5": 0.5555555555555556,
+          "median_ranking_ms_excluding_encoding": 0.5421000005298993,
+          "cases": [
+            {
+              "query": "Quelle pompe alimente le réservoir ?",
+              "evidence_at_5": 0,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.3968999999415246
+            },
+            {
+              "query": "Comment réagit FLOW_LOW ?",
+              "evidence_at_5": 0,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 0.0,
+              "ranking_ms": 0.3868000003421912
+            },
+            {
+              "query": "Quel est le débit nominal du circuit secondaire ?",
+              "evidence_at_5": 0,
+              "evidence_at_10": 0,
+              "page_recall_at_5": 0.0,
+              "ranking_ms": 0.5399000001489185
+            },
+            {
+              "query": "Quel filtre équipe le circuit secondaire et quelle pompe équipe le primaire ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.4963999999745283
+            },
+            {
+              "query": "Quelle est la puissance du moteur Boréal ?",
+              "evidence_at_5": 0,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 0.0,
+              "ranking_ms": 0.5492000000231201
+            },
+            {
+              "query": "Quel est le code de restauration ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.5502000003616558
+            },
+            {
+              "query": "Quelle est la pression étalon du capteur A17 ?",
+              "evidence_at_5": 0,
+              "evidence_at_10": 0,
+              "page_recall_at_5": 0.0,
+              "ranking_ms": 0.5424000000857632
+            },
+            {
+              "query": "Combien de temps attendre avec la procédure B29 ?",
+              "evidence_at_5": 0,
+              "evidence_at_10": 0,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.545599999895785
+            },
+            {
+              "query": "Combien de roulements possède la pièce ROT-19 ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.5421000005298993
+            }
+          ]
+        },
+        "v7-compact": {
+          "evidence_at_5": 0.6666666666666666,
+          "evidence_at_10": 0.6666666666666666,
+          "page_recall_at_5": 0.8888888888888888,
+          "median_ranking_ms_excluding_encoding": 0.5407999997260049,
+          "cases": [
+            {
+              "query": "Quelle pompe alimente le réservoir ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.3804000007221475
+            },
+            {
+              "query": "Comment réagit FLOW_LOW ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.5191999998714891
+            },
+            {
+              "query": "Quel est le débit nominal du circuit secondaire ?",
+              "evidence_at_5": 0,
+              "evidence_at_10": 0,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.5408000006354996
+            },
+            {
+              "query": "Quel filtre équipe le circuit secondaire et quelle pompe équipe le primaire ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.5479999999806751
+            },
+            {
+              "query": "Quelle est la puissance du moteur Boréal ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.5406999998740503
+            },
+            {
+              "query": "Quel est le code de restauration ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.5420999996204046
+            },
+            {
+              "query": "Quelle est la pression étalon du capteur A17 ?",
+              "evidence_at_5": 0,
+              "evidence_at_10": 0,
+              "page_recall_at_5": 0.0,
+              "ranking_ms": 0.5455000000438304
+            },
+            {
+              "query": "Combien de temps attendre avec la procédure B29 ?",
+              "evidence_at_5": 0,
+              "evidence_at_10": 0,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.5407999997260049
+            },
+            {
+              "query": "Combien de roulements possède la pièce ROT-19 ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.5381000000852509
+            }
+          ]
+        },
+        "fixed_L1_compact": {
+          "evidence_at_5": 0.6666666666666666,
+          "evidence_at_10": 0.6666666666666666,
+          "page_recall_at_5": 0.8888888888888888,
+          "median_ranking_ms_excluding_encoding": 0.658399999338144,
+          "cases": [
+            {
+              "query": "Quelle pompe alimente le réservoir ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.4769000006490387
+            },
+            {
+              "query": "Comment réagit FLOW_LOW ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.6121000005805399
+            },
+            {
+              "query": "Quel est le débit nominal du circuit secondaire ?",
+              "evidence_at_5": 0,
+              "evidence_at_10": 0,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.6641000009039999
+            },
+            {
+              "query": "Quel filtre équipe le circuit secondaire et quelle pompe équipe le primaire ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.6819000000177766
+            },
+            {
+              "query": "Quelle est la puissance du moteur Boréal ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.6616999999096151
+            },
+            {
+              "query": "Quel est le code de restauration ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.6577999993169215
+            },
+            {
+              "query": "Quelle est la pression étalon du capteur A17 ?",
+              "evidence_at_5": 0,
+              "evidence_at_10": 0,
+              "page_recall_at_5": 0.0,
+              "ranking_ms": 0.6634999999732827
+            },
+            {
+              "query": "Combien de temps attendre avec la procédure B29 ?",
+              "evidence_at_5": 0,
+              "evidence_at_10": 0,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.658399999338144
+            },
+            {
+              "query": "Combien de roulements possède la pièce ROT-19 ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.6567000000359258
+            }
+          ]
+        },
+        "adaptive_compact": {
+          "evidence_at_5": 0.6666666666666666,
+          "evidence_at_10": 0.6666666666666666,
+          "page_recall_at_5": 0.8888888888888888,
+          "median_ranking_ms_excluding_encoding": 0.04599999920174014,
+          "cases": [
+            {
+              "query": "Quelle pompe alimente le réservoir ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.4698000011558179
+            },
+            {
+              "query": "Comment réagit FLOW_LOW ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.6059000006644055
+            },
+            {
+              "query": "Quel est le débit nominal du circuit secondaire ?",
+              "evidence_at_5": 0,
+              "evidence_at_10": 0,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.04530000023805769
+            },
+            {
+              "query": "Quel filtre équipe le circuit secondaire et quelle pompe équipe le primaire ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.6689000001642853
+            },
+            {
+              "query": "Quelle est la puissance du moteur Boréal ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.048099999730766285
+            },
+            {
+              "query": "Quel est le code de restauration ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.040500000068277586
+            },
+            {
+              "query": "Quelle est la pression étalon du capteur A17 ?",
+              "evidence_at_5": 0,
+              "evidence_at_10": 0,
+              "page_recall_at_5": 0.0,
+              "ranking_ms": 0.04549999994196696
+            },
+            {
+              "query": "Combien de temps attendre avec la procédure B29 ?",
+              "evidence_at_5": 0,
+              "evidence_at_10": 0,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.04579999949783087
+            },
+            {
+              "query": "Combien de roulements possède la pièce ROT-19 ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.04599999920174014
+            }
+          ]
+        }
+      }
+    },
+    "D_extraction_chunking": {
+      "chunks": 24,
+      "token_truncated_chunks": 0,
+      "max_tokens": 191,
+      "embedding_and_query_encoding_ms": 3274.4094999998197,
+      "duplicate_text_chunks": 0,
+      "span_retention": 1,
+      "retrieval": {
+        "L0": {
+          "evidence_at_5": 1,
+          "evidence_at_10": 1,
+          "page_recall_at_5": 1.0,
+          "median_ranking_ms_excluding_encoding": 0.04179999996267725,
+          "cases": [
+            {
+              "query": "Quelle pompe alimente le réservoir ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.04179999996267725
+            },
+            {
+              "query": "Comment réagit FLOW_LOW ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.02479999966453761
+            },
+            {
+              "query": "Quel est le débit nominal du circuit secondaire ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.03169999945384916
+            },
+            {
+              "query": "Quel filtre équipe le circuit secondaire et quelle pompe équipe le primaire ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.05650000002788147
+            },
+            {
+              "query": "Quelle est la puissance du moteur Boréal ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.03769999966607429
+            },
+            {
+              "query": "Quel est le code de restauration ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.04549999994196696
+            },
+            {
+              "query": "Quelle est la pression étalon du capteur A17 ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.05059999966761097
+            },
+            {
+              "query": "Combien de temps attendre avec la procédure B29 ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.05469999996421393
+            },
+            {
+              "query": "Combien de roulements possède la pièce ROT-19 ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.03500000002532033
+            }
+          ]
+        },
+        "L1": {
+          "evidence_at_5": 1,
+          "evidence_at_10": 1,
+          "page_recall_at_5": 1.0,
+          "median_ranking_ms_excluding_encoding": 0.03440000000409782,
+          "cases": [
+            {
+              "query": "Quelle pompe alimente le réservoir ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.03299999934824882
+            },
+            {
+              "query": "Comment réagit FLOW_LOW ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.02049999966402538
+            },
+            {
+              "query": "Quel est le débit nominal du circuit secondaire ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.029400000130408444
+            },
+            {
+              "query": "Quel filtre équipe le circuit secondaire et quelle pompe équipe le primaire ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.050999999984924216
+            },
+            {
+              "query": "Quelle est la puissance du moteur Boréal ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.03440000000409782
+            },
+            {
+              "query": "Quel est le code de restauration ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.04189999981463188
+            },
+            {
+              "query": "Quelle est la pression étalon du capteur A17 ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.04739999985758914
+            },
+            {
+              "query": "Combien de temps attendre avec la procédure B29 ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.048800000513438135
+            },
+            {
+              "query": "Combien de roulements possède la pièce ROT-19 ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.031599999601894524
+            }
+          ]
+        },
+        "v7-bigru": {
+          "evidence_at_5": 0.8888888888888888,
+          "evidence_at_10": 0.9444444444444444,
+          "page_recall_at_5": 1.0,
+          "median_ranking_ms_excluding_encoding": 1.1904000002687098,
+          "cases": [
+            {
+              "query": "Quelle pompe alimente le réservoir ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 1.4425999997911276
+            },
+            {
+              "query": "Comment réagit FLOW_LOW ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 1.2799999994967948
+            },
+            {
+              "query": "Quel est le débit nominal du circuit secondaire ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 1.040399999510555
+            },
+            {
+              "query": "Quel filtre équipe le circuit secondaire et quelle pompe équipe le primaire ?",
+              "evidence_at_5": 0,
+              "evidence_at_10": 0.5,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.8745000004637404
+            },
+            {
+              "query": "Quelle est la puissance du moteur Boréal ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 1.0986000006596441
+            },
+            {
+              "query": "Quel est le code de restauration ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 1.3179000006857677
+            },
+            {
+              "query": "Quelle est la pression étalon du capteur A17 ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 1.3247000006231247
+            },
+            {
+              "query": "Combien de temps attendre avec la procédure B29 ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 1.1904000002687098
+            },
+            {
+              "query": "Combien de roulements possède la pièce ROT-19 ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.8762999996179133
+            }
+          ]
+        },
+        "v7-compact": {
+          "evidence_at_5": 0.8888888888888888,
+          "evidence_at_10": 1,
+          "page_recall_at_5": 0.8888888888888888,
+          "median_ranking_ms_excluding_encoding": 1.1048000005757785,
+          "cases": [
+            {
+              "query": "Quelle pompe alimente le réservoir ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 1.3484000000971719
+            },
+            {
+              "query": "Comment réagit FLOW_LOW ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.8789000003162073
+            },
+            {
+              "query": "Quel est le débit nominal du circuit secondaire ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 1.3146999999662512
+            },
+            {
+              "query": "Quel filtre équipe le circuit secondaire et quelle pompe équipe le primaire ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.9069999996427214
+            },
+            {
+              "query": "Quelle est la puissance du moteur Boréal ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 1.0912000007010647
+            },
+            {
+              "query": "Quel est le code de restauration ?",
+              "evidence_at_5": 0,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 0.0,
+              "ranking_ms": 1.3539999999920838
+            },
+            {
+              "query": "Quelle est la pression étalon du capteur A17 ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 1.3247000006231247
+            },
+            {
+              "query": "Combien de temps attendre avec la procédure B29 ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 1.1048000005757785
+            },
+            {
+              "query": "Combien de roulements possède la pièce ROT-19 ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.9761000001162756
+            }
+          ]
+        },
+        "fixed_L1_compact": {
+          "evidence_at_5": 1,
+          "evidence_at_10": 1,
+          "page_recall_at_5": 1.0,
+          "median_ranking_ms_excluding_encoding": 1.2750000014420948,
+          "cases": [
+            {
+              "query": "Quelle pompe alimente le réservoir ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 1.5187999997579027
+            },
+            {
+              "query": "Comment réagit FLOW_LOW ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.9768999998414074
+            },
+            {
+              "query": "Quel est le débit nominal du circuit secondaire ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 1.46740000036516
+            },
+            {
+              "query": "Quel filtre équipe le circuit secondaire et quelle pompe équipe le primaire ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 1.0505999998713378
+            },
+            {
+              "query": "Quelle est la puissance du moteur Boréal ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 1.2750000014420948
+            },
+            {
+              "query": "Quel est le code de restauration ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 1.5390999997180188
+            },
+            {
+              "query": "Quelle est la pression étalon du capteur A17 ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 1.5249000007315772
+            },
+            {
+              "query": "Combien de temps attendre avec la procédure B29 ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 1.2442000006558374
+            },
+            {
+              "query": "Combien de roulements possède la pièce ROT-19 ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 1.1043999993489706
+            }
+          ]
+        },
+        "adaptive_compact": {
+          "evidence_at_5": 1,
+          "evidence_at_10": 1,
+          "page_recall_at_5": 1.0,
+          "median_ranking_ms_excluding_encoding": 0.04549999994196696,
+          "cases": [
+            {
+              "query": "Quelle pompe alimente le réservoir ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.04179999996267725
+            },
+            {
+              "query": "Comment réagit FLOW_LOW ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.970499999311869
+            },
+            {
+              "query": "Quel est le débit nominal du circuit secondaire ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.03169999945384916
+            },
+            {
+              "query": "Quel filtre équipe le circuit secondaire et quelle pompe équipe le primaire ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 1.0428999994473998
+            },
+            {
+              "query": "Quelle est la puissance du moteur Boréal ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.03769999966607429
+            },
+            {
+              "query": "Quel est le code de restauration ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.04549999994196696
+            },
+            {
+              "query": "Quelle est la pression étalon du capteur A17 ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.05059999966761097
+            },
+            {
+              "query": "Combien de temps attendre avec la procédure B29 ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.05469999996421393
+            },
+            {
+              "query": "Combien de roulements possède la pièce ROT-19 ?",
+              "evidence_at_5": 1,
+              "evidence_at_10": 1,
+              "page_recall_at_5": 1.0,
+              "ranking_ms": 0.03500000002532033
+            }
+          ]
+        }
+      }
+    }
+  },
+  "peak_process_memory": {
+    "bytes": 694284288,
+    "method": "Windows peak working set for entire benchmark process"
+  }
+}

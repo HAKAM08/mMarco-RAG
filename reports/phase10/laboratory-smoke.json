@@ -1,0 +1,69 @@
+{
+  "transport": "FastAPI TestClient with real cached Indra and retrieval models",
+  "labels": "Scripted synthetic UI/API workflow check, not human judgments",
+  "checks": {
+    "unprivileged_denied": true,
+    "artifacts_projected": true,
+    "curve_png": true,
+    "seven_scoped_branches": true,
+    "no_labels_no_scores": true,
+    "draft_freeze_rejected": true,
+    "labeled_group_recall": true,
+    "frozen_immutable": true,
+    "allowed_other_ledger_empty": true,
+    "allowed_other_document_denied": true,
+    "ocr_reference_comparison": true,
+    "runtime_instrumented": true
+  },
+  "ocr": {
+    "page": 4,
+    "normalization": "NFC, casefold and collapsed whitespace",
+    "reference_status": "reviewer_supplied",
+    "results": [
+      {
+        "method": "native",
+        "text": "",
+        "status": "measured",
+        "milliseconds": 0.14640000017607235,
+        "page_covered": false,
+        "cer": 1.0,
+        "wer": 1.0,
+        "numerical_token_recall": 0.0,
+        "accent_character_recall": 0.0
+      },
+      {
+        "method": "none",
+        "text": "Étalonnage du capteur A17. La pression étalon est 42 kPa. Vérifier le débit à 08:30.",
+        "status": "measured",
+        "milliseconds": 208.86590000009164,
+        "page_covered": true,
+        "cer": 0.0,
+        "wer": 0.0,
+        "numerical_token_recall": 1.0,
+        "accent_character_recall": 1.0
+      },
+      {
+        "method": "contrast",
+        "text": "Étalonnage du capteur A17. La pression étalon est 42 kPa. Vérifier le débit à 08:30.",
+        "status": "measured",
+        "milliseconds": 238.541400000031,
+        "page_covered": true,
+        "cer": 0.0,
+        "wer": 0.0,
+        "numerical_token_recall": 1.0,
+        "accent_character_recall": 1.0
+      },
+      {
+        "method": "advanced_index",
+        "text": "Étalonnage du capteur A17. La pression étalon est 42 kPa. Vérifier le débit à 08:30.",
+        "status": "measured",
+        "page_covered": true,
+        "cer": 0.0,
+        "wer": 0.0,
+        "numerical_token_recall": 1.0,
+        "accent_character_recall": 1.0
+      }
+    ]
+  },
+  "status": "passed"
+}

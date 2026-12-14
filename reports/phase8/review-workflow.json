@@ -1,0 +1,56 @@
+{
+  "status": "pending_human_review",
+  "language": "fr",
+  "reference_packets": [
+    "reports/phase4/pilot-final/annotations.csv",
+    "reports/phase5b/review-final/span-review.json",
+    "reports/phase6c/synthetic-review.json",
+    "reports/phase7/bigru-evaluation.json",
+    "reports/phase7/compact-evaluation.json"
+  ],
+  "development_case_design": [
+    ["native_course", "Définir un mécanisme à partir du cours PDF."],
+    ["technical", "Chercher un identifiant exact et expliquer son rôle."],
+    ["scan", "Localiser une phrase dans un PDF numérisé."],
+    ["ocr", "Vérifier un terme affecté par une erreur OCR."],
+    ["paraphrase", "Décrire le concept sans reprendre le vocabulaire du document."],
+    ["numerical", "Donner une valeur, son unité et sa condition d’application."],
+    ["multi_passage", "Combiner un prérequis et ses conséquences."],
+    ["multi_document", "Comparer la procédure entre deux documents."],
+    ["conflict", "Identifier le désaccord et citer les deux passages."],
+    ["unsupported", "Poser une question plausiblement hors corpus."],
+    ["cross_language", "Poser une question en anglais sur une source française."],
+    ["follow_up", "Utiliser une référence pronominale à la question précédente."]
+  ],
+  "final": {
+    "status": "unfrozen",
+    "cases": [],
+    "manifest_sha256": null
+  },
+  "case_schema": {
+    "case_id": null,
+    "split": null,
+    "category": null,
+    "question": null,
+    "prior_user_turns": [],
+    "authorized_document_fingerprints": [],
+    "answerable": null,
+    "expected_facts": [],
+    "evidence_groups": [],
+    "evidence_item_fields": ["source_sha256", "physical_page", "chunk_id", "exact_excerpt", "relevance_0_to_2"],
+    "reviewer_id": null,
+    "claim_judgment": null,
+    "citation_completeness": null,
+    "adjudicator_id": null,
+    "review_notes": null
+  },
+  "instructions": [
+    "Use documents you have permission to share in the benchmark. Freeze their bytes, extraction method and physical page numbering.",
+    "Create development cases for every category. Use a separate document collection and independently authored questions for the final split.",
+    "Assign two reviewers blind to ranking, model and answer provenance. Score 0 for irrelevant, 1 for supporting context and 2 for direct evidence.",
+    "Record exact excerpts and group interchangeable passages. For unsupported questions, record why the designated document scope provides no answer.",
+    "Review each generated claim for support, contradiction or ambiguity and check citation completeness against the adjudicated evidence groups.",
+    "Resolve disagreements with a third reviewer. Record ambiguous or unavailable sources explicitly and freeze the adjudicated final split and its SHA-256 before scoring.",
+    "Keep final labels outside the tuning workspace until routing thresholds, model choice and prompt versions have been frozen."
+  ]
+}

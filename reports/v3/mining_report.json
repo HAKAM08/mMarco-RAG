@@ -1,0 +1,17 @@
+{
+  "split_accessed": "train_only",
+  "smoke": false,
+  "seed": 42,
+  "train_sha256": "274b7f8e39ca42d37377e1b8f793d647630e516cef6c9c62730ea039f96c6b70",
+  "train_triplets": 16000,
+  "processed_distinct_questions": 15470,
+  "candidate_corpus_size": 3967,
+  "questions_with_mined_candidate": 15111,
+  "question_coverage": 0.9768,
+  "output_triplets": 16000,
+  "output_rows_with_hard_negative": 15626,
+  "candidate_window": 100,
+  "candidates_per_query": 1,
+  "max_positive_jaccard": 0.75,
+  "warning": "Candidates are UNJUDGED for their new query. Review before training."
+}

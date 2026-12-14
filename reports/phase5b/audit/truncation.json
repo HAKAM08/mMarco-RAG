@@ -1,0 +1,263 @@
+{
+  "candidate_corpus": {
+    "count": 2438,
+    "length_quantiles": {
+      "mean": 107.31870385561936,
+      "std": 43.230819563038054,
+      "p05": 53.0,
+      "median": 97.0,
+      "p95": 190.0
+    },
+    "caps": {
+      "128": {
+        "truncated_count": 599,
+        "truncated_fraction": 0.2456931911402789,
+        "fully_retained_fraction": 0.7543068088597211,
+        "discarded_token_fraction": 0.09425438479149069
+      },
+      "192": {
+        "truncated_count": 113,
+        "truncated_fraction": 0.04634946677604594,
+        "fully_retained_fraction": 0.9536505332239541,
+        "discarded_token_fraction": 0.014068788387229927
+      },
+      "256": {
+        "truncated_count": 15,
+        "truncated_fraction": 0.0061525840853158325,
+        "fully_retained_fraction": 0.9938474159146842,
+        "discarded_token_fraction": 0.001964508891887037
+      },
+      "384": {
+        "truncated_count": 0,
+        "truncated_fraction": 0.0,
+        "fully_retained_fraction": 1.0,
+        "discarded_token_fraction": 0.0
+      }
+    }
+  },
+  "splits": {
+    "train": {
+      "query": {
+        "count": 16000,
+        "length_quantiles": {
+          "mean": 11.131375,
+          "std": 4.069366118866057,
+          "p05": 6.0,
+          "median": 11.0,
+          "p95": 18.0
+        },
+        "caps": {
+          "128": {
+            "truncated_count": 0,
+            "truncated_fraction": 0.0,
+            "fully_retained_fraction": 1.0,
+            "discarded_token_fraction": 0.0
+          },
+          "192": {
+            "truncated_count": 0,
+            "truncated_fraction": 0.0,
+            "fully_retained_fraction": 1.0,
+            "discarded_token_fraction": 0.0
+          },
+          "256": {
+            "truncated_count": 0,
+            "truncated_fraction": 0.0,
+            "fully_retained_fraction": 1.0,
+            "discarded_token_fraction": 0.0
+          },
+          "384": {
+            "truncated_count": 0,
+            "truncated_fraction": 0.0,
+            "fully_retained_fraction": 1.0,
+            "discarded_token_fraction": 0.0
+          }
+        }
+      },
+      "positive": {
+        "count": 16000,
+        "length_quantiles": {
+          "mean": 109.344625,
+          "std": 44.40893472725252,
+          "p05": 54.0,
+          "median": 98.0,
+          "p95": 194.0
+        },
+        "caps": {
+          "128": {
+            "truncated_count": 4385,
+            "truncated_fraction": 0.2740625,
+            "fully_retained_fraction": 0.7259375,
+            "discarded_token_fraction": 0.10107835661789502
+          },
+          "192": {
+            "truncated_count": 851,
+            "truncated_fraction": 0.0531875,
+            "fully_retained_fraction": 0.9468125,
+            "discarded_token_fraction": 0.01583925593050413
+          },
+          "256": {
+            "truncated_count": 111,
+            "truncated_fraction": 0.0069375,
+            "fully_retained_fraction": 0.9930625,
+            "discarded_token_fraction": 0.0020399951072126317
+          },
+          "384": {
+            "truncated_count": 1,
+            "truncated_fraction": 6.25e-05,
+            "fully_retained_fraction": 0.9999375,
+            "discarded_token_fraction": 1.143174618779844e-06
+          }
+        }
+      },
+      "negative": {
+        "count": 16000,
+        "length_quantiles": {
+          "mean": 101.1326875,
+          "std": 41.27993558046504,
+          "p05": 49.0,
+          "median": 91.0,
+          "p95": 184.0
+        },
+        "caps": {
+          "128": {
+            "truncated_count": 3444,
+            "truncated_fraction": 0.21525,
+            "fully_retained_fraction": 0.78475,
+            "discarded_token_fraction": 0.08028128887606195
+          },
+          "192": {
+            "truncated_count": 535,
+            "truncated_fraction": 0.0334375,
+            "fully_retained_fraction": 0.9665625,
+            "discarded_token_fraction": 0.009643889864985543
+          },
+          "256": {
+            "truncated_count": 61,
+            "truncated_fraction": 0.0038125,
+            "fully_retained_fraction": 0.9961875,
+            "discarded_token_fraction": 0.0013416779812165083
+          },
+          "384": {
+            "truncated_count": 4,
+            "truncated_fraction": 0.00025,
+            "fully_retained_fraction": 0.99975,
+            "discarded_token_fraction": 4.202399941166401e-05
+          }
+        }
+      }
+    },
+    "validation": {
+      "query": {
+        "count": 2000,
+        "length_quantiles": {
+          "mean": 11.2635,
+          "std": 4.168221173354408,
+          "p05": 6.0,
+          "median": 11.0,
+          "p95": 19.0
+        },
+        "caps": {
+          "128": {
+            "truncated_count": 0,
+            "truncated_fraction": 0.0,
+            "fully_retained_fraction": 1.0,
+            "discarded_token_fraction": 0.0
+          },
+          "192": {
+            "truncated_count": 0,
+            "truncated_fraction": 0.0,
+            "fully_retained_fraction": 1.0,
+            "discarded_token_fraction": 0.0
+          },
+          "256": {
+            "truncated_count": 0,
+            "truncated_fraction": 0.0,
+            "fully_retained_fraction": 1.0,
+            "discarded_token_fraction": 0.0
+          },
+          "384": {
+            "truncated_count": 0,
+            "truncated_fraction": 0.0,
+            "fully_retained_fraction": 1.0,
+            "discarded_token_fraction": 0.0
+          }
+        }
+      },
+      "positive": {
+        "count": 2000,
+        "length_quantiles": {
+          "mean": 107.7875,
+          "std": 43.303294837113725,
+          "p05": 53.0,
+          "median": 97.0,
+          "p95": 192.0
+        },
+        "caps": {
+          "128": {
+            "truncated_count": 505,
+            "truncated_fraction": 0.2525,
+            "fully_retained_fraction": 0.7475,
+            "discarded_token_fraction": 0.09537747883567203
+          },
+          "192": {
+            "truncated_count": 98,
+            "truncated_fraction": 0.049,
+            "fully_retained_fraction": 0.951,
+            "discarded_token_fraction": 0.014013684332598864
+          },
+          "256": {
+            "truncated_count": 12,
+            "truncated_fraction": 0.006,
+            "fully_retained_fraction": 0.994,
+            "discarded_token_fraction": 0.0014519308825234837
+          },
+          "384": {
+            "truncated_count": 0,
+            "truncated_fraction": 0.0,
+            "fully_retained_fraction": 1.0,
+            "discarded_token_fraction": 0.0
+          }
+        }
+      },
+      "negative": {
+        "count": 2000,
+        "length_quantiles": {
+          "mean": 106.3705,
+          "std": 42.60822960121671,
+          "p05": 57.0,
+          "median": 94.0,
+          "p95": 186.0
+        },
+        "caps": {
+          "128": {
+            "truncated_count": 493,
+            "truncated_fraction": 0.2465,
+            "fully_retained_fraction": 0.7535,
+            "discarded_token_fraction": 0.09133171320995953
+          },
+          "192": {
+            "truncated_count": 84,
+            "truncated_fraction": 0.042,
+            "fully_retained_fraction": 0.958,
+            "discarded_token_fraction": 0.014604613121119107
+          },
+          "256": {
+            "truncated_count": 9,
+            "truncated_fraction": 0.0045,
+            "fully_retained_fraction": 0.9955,
+            "discarded_token_fraction": 0.002110547567229636
+          },
+          "384": {
+            "truncated_count": 0,
+            "truncated_fraction": 0.0,
+            "fully_retained_fraction": 1.0,
+            "discarded_token_fraction": 0.0
+          }
+        }
+      }
+    }
+  },
+  "draft_span_rows": 37,
+  "negative_review_rows": 48,
+  "offset_convention": "Original Python string character indexes, zero-based half-open. Byte pieces may share offsets."
+}

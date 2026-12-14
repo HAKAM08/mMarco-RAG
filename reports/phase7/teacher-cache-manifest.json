@@ -1,0 +1,34 @@
+{
+  "identity": {
+    "teacher": "57b2e39ec6995a336bc72ec36cda1256fa4975dfbe2e6a267d7e113906a1264c",
+    "dataset": "8b744ad7bf5585cb495a5bcab09d7587b9bd913154a249e86dbc9685e7e2794d",
+    "tokenizer": "613bbaef4682ee7a6c25e90953ee6dddb260694bc3a932b333625f2388ecc2bd",
+    "architecture": {
+      "vocab_size": 8000,
+      "pad_id": 0,
+      "max_length": 192,
+      "width": 128,
+      "layers": 2,
+      "heads": 4,
+      "feedforward": 256,
+      "output_dim": 128,
+      "dropout": 0.2
+    },
+    "shape": [
+      100000,
+      128
+    ],
+    "dtype": "<f4",
+    "sequence_cap": 192,
+    "mapping": "D100 row ordinal per role",
+    "normalization": "L2"
+  },
+  "files": {
+    "query.npy": "9e67cbc83f3a0030093d3fcceca8be442701c2a1e5730df0b06949d7b158e587",
+    "positive.npy": "d6ac84d8934373d8e0605ab0bbdcb642ea64d94b51dad4dd7763c545a3b92373",
+    "negative.npy": "802883d068b1d0dfaaf03ecc1210b0dff71d8ec3ffb5b1f474a4a7b524c1c08b"
+  },
+  "seconds": 655.0679715000442,
+  "bytes": 153600384,
+  "max_sampled_score_error": 1.7881393432617188e-07
+}

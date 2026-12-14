@@ -1,0 +1,19 @@
+{
+  "status": "quarantined",
+  "boundary": "quarantined acquisition, original held-out exclusion unverified",
+  "shard": {
+    "path": "french/partial/train/0007.parquet",
+    "bytes": 193969147,
+    "sha256": "eb0f32edf714fe0136bb719680e2b1c730839ae6945da995fb26e24ad8c0ef13"
+  },
+  "revision": "d2da87d4433168219522a69ef38c30de16bbce80",
+  "shard_rows": 562000,
+  "valid_rows": 124999,
+  "invalid_rows": 1,
+  "bytes_transferred_this_run": 193969147,
+  "parquet_seconds_this_run": 33.23610400001053,
+  "total_seconds_this_run": 44.806419100030325,
+  "quarantine_sha256": "3728192466196898f0aeb559035eaec8b53292aafc1170c7bffabcbacb90491b",
+  "quarantine_bytes": 136869455,
+  "recovered_parse": false
+}

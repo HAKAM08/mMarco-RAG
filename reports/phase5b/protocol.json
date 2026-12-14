@@ -1,0 +1,22 @@
+{
+  "protocol": "phase5b-v1",
+  "initialization_sha256": "4392d79c9f93997313bc5c3a7f17a6492f5be41dfc106f2981a18caf8372182a",
+  "training_sha256": "274b7f8e39ca42d37377e1b8f793d647630e516cef6c9c62730ea039f96c6b70",
+  "validation_sha256": "9e4548797ccba38eee2d6a80965b2f9edff98be0590fd8a72991a79fa99d1991",
+  "tokenizer_sha256": "613bbaef4682ee7a6c25e90953ee6dddb260694bc3a932b333625f2388ecc2bd",
+  "inference_only_caps": [192, 256],
+  "training": {
+    "caps": [192, 256], "seeds": [44, 45, 46], "fixed_updates": 100, "pilot_updates": 8,
+    "batch_size": 16, "threads": 2, "learning_rate": 0.0001, "weight_decay": 0.01,
+    "temperature": 0.1, "dropout": 0.2, "gradient_clipping": 1.0,
+    "optimizer": "fresh AdamW", "scheduler": null, "pooling": "masked mean",
+    "objective": "original V3 multi-positive", "data": "same 16000 row train pool, identical first 1600 distinct examples per matched seed pair",
+    "budget_rationale": "Phase 5A measured approximately 0.50 to 0.53 seconds per update at 192. Six full epochs would cost about 50 minutes before evaluation. Six 100-update runs target approximately 5–7 minutes of training and cover three seeds."
+  },
+  "primary": "matched L256 minus L192 Recall@5 at fixed endpoint",
+  "research_ranking": ["historical Recall@5", "historical MRR@10", "historical nDCG@10"],
+  "evaluation": {"historical_queries": 300, "sample_seed": 42, "supplementary_queries": 1654, "bootstrap_replicates": 2000, "benchmark_order": "same-checkpoint inference first, pilot, fixed endpoints, then supplementary scoring"},
+  "subsets": "any relevant passage in each length band; overlapping for multi-positive queries. Retain all gold labels as the query-level denominator and also report band-restricted gold recall.",
+  "attention": "Implement and test uniform initialization. Train only if sufficient compute remains after three pairs; no change to the principal schedule.",
+  "production": "No activation and no held-out data reads."
+}

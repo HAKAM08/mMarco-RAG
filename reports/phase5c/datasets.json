@@ -1,0 +1,259 @@
+{
+  "status": "expansion_development_only",
+  "original_heldout_exclusion": "unverified",
+  "datasets": {
+    "development": {
+      "rows": 2000,
+      "unique_query": 1717,
+      "unique_positive": 1729,
+      "unique_negative": 1209,
+      "duplicate_triplets": 0,
+      "repeated_{field}_counts": {
+        "query": {
+          "repeated_types": 248,
+          "max_occurrences": 4
+        },
+        "positive": {
+          "repeated_types": 243,
+          "max_occurrences": 4
+        },
+        "negative": {
+          "repeated_types": 505,
+          "max_occurrences": 9
+        }
+      },
+      "multi_positive_questions": 19,
+      "questions_with_label_conflict": 0,
+      "passage_types_in_both_roles": 15,
+      "shards": {
+        "french/partial/train/0007.parquet": 2000
+      },
+      "sha256": "7d646dc5857298a3cffe0b7883331a66deef522c5b5d5cf212f5d6c6db4e0b13",
+      "bytes": 2223296,
+      "added_to_D16": 0
+    },
+    "D16": {
+      "rows": 16000,
+      "unique_query": 15470,
+      "unique_positive": 15556,
+      "unique_negative": 3977,
+      "duplicate_triplets": 0,
+      "repeated_{field}_counts": {
+        "query": {
+          "repeated_types": 514,
+          "max_occurrences": 6
+        },
+        "positive": {
+          "repeated_types": 439,
+          "max_occurrences": 3
+        },
+        "negative": {
+          "repeated_types": 2917,
+          "max_occurrences": 72
+        }
+      },
+      "multi_positive_questions": 114,
+      "questions_with_label_conflict": 0,
+      "passage_types_in_both_roles": 10,
+      "shards": {
+        "original_D16": 16000
+      },
+      "sha256": "274b7f8e39ca42d37377e1b8f793d647630e516cef6c9c62730ea039f96c6b70",
+      "bytes": 14658733,
+      "added_to_D16": 0
+    },
+    "D50": {
+      "rows": 50000,
+      "unique_query": 43775,
+      "unique_positive": 44180,
+      "unique_negative": 23621,
+      "duplicate_triplets": 0,
+      "repeated_{field}_counts": {
+        "query": {
+          "repeated_types": 5480,
+          "max_occurrences": 7
+        },
+        "positive": {
+          "repeated_types": 5220,
+          "max_occurrences": 5
+        },
+        "negative": {
+          "repeated_types": 11180,
+          "max_occurrences": 72
+        }
+      },
+      "multi_positive_questions": 576,
+      "questions_with_label_conflict": 2,
+      "passage_types_in_both_roles": 279,
+      "shards": {
+        "original_D16": 16000,
+        "french/partial/train/0007.parquet": 34000
+      },
+      "sha256": "4a57898c53eee5890d00162e1d88342917d95d4258217229384d4d4ae5f25188",
+      "bytes": 52064191,
+      "added_to_D16": 34000
+    },
+    "D100": {
+      "rows": 100000,
+      "unique_query": 85357,
+      "unique_positive": 86147,
+      "unique_negative": 52534,
+      "duplicate_triplets": 0,
+      "repeated_{field}_counts": {
+        "query": {
+          "repeated_types": 12876,
+          "max_occurrences": 7
+        },
+        "positive": {
+          "repeated_types": 12360,
+          "max_occurrences": 5
+        },
+        "negative": {
+          "repeated_types": 23438,
+          "max_occurrences": 72
+        }
+      },
+      "multi_positive_questions": 1203,
+      "questions_with_label_conflict": 2,
+      "passage_types_in_both_roles": 643,
+      "shards": {
+        "original_D16": 16000,
+        "french/partial/train/0007.parquet": 84000
+      },
+      "sha256": "8b744ad7bf5585cb495a5bcab09d7587b9bd913154a249e86dbc9685e7e2794d",
+      "bytes": 106965671,
+      "added_to_D16": 84000
+    }
+  },
+  "audit": {
+    "normalized_duplicates_excluded": 431,
+    "exclusions": {
+      "old_validation_exact_component": 24010,
+      "protected_near_component": 360,
+      "reserved_expansion_development": 2000
+    },
+    "component_size_histogram": {
+      "1": 24155,
+      "2": 8669,
+      "3": 3983,
+      "4": 2078,
+      "5": 1200,
+      "6": 778,
+      "7": 581,
+      "8": 435,
+      "9": 289,
+      "10": 221,
+      "11": 185,
+      "12": 152,
+      "13": 118,
+      "14": 112,
+      "15": 77,
+      "16": 76,
+      "17": 54,
+      "18": 45,
+      "19": 26,
+      "20": 38,
+      "21": 43,
+      "22": 22,
+      "23": 27,
+      "24": 23,
+      "25": 17,
+      "26": 26,
+      "27": 20,
+      "28": 14,
+      "29": 17,
+      "30": 8,
+      "31": 18,
+      "32": 7,
+      "33": 11,
+      "34": 9,
+      "35": 8,
+      "36": 8,
+      "37": 8,
+      "38": 10,
+      "39": 4,
+      "40": 4,
+      "41": 7,
+      "42": 4,
+      "43": 4,
+      "44": 4,
+      "45": 2,
+      "46": 4,
+      "47": 4,
+      "48": 5,
+      "49": 5,
+      "50": 5,
+      "51": 4,
+      "52": 7,
+      "53": 1,
+      "54": 1,
+      "55": 4,
+      "56": 2,
+      "57": 5,
+      "58": 8,
+      "59": 5,
+      "60": 3,
+      "61": 2,
+      "62": 3,
+      "63": 2,
+      "64": 1,
+      "65": 2,
+      "67": 1,
+      "68": 1,
+      "69": 2,
+      "70": 2,
+      "72": 1,
+      "74": 1,
+      "75": 2,
+      "76": 2,
+      "77": 2,
+      "78": 1,
+      "81": 1,
+      "83": 1,
+      "88": 1,
+      "93": 2,
+      "95": 1,
+      "99": 1,
+      "102": 1,
+      "103": 1,
+      "104": 1,
+      "105": 1,
+      "115": 1,
+      "120": 1,
+      "123": 1,
+      "124": 1,
+      "145": 1,
+      "155": 1,
+      "166": 1,
+      "168": 3,
+      "175": 1,
+      "177": 1,
+      "178": 1,
+      "179": 1,
+      "180": 1,
+      "195": 1,
+      "212": 1,
+      "237": 1,
+      "251": 1,
+      "272": 1,
+      "277": 1,
+      "292": 1,
+      "308": 1,
+      "350": 1,
+      "398": 1,
+      "463": 1,
+      "675": 1,
+      "23868": 1
+    },
+    "unallocated": 14198,
+    "near_threshold": 0.82,
+    "max_component": 23868
+  },
+  "quarantine": "french-pinned",
+  "source_revision": "d2da87d4433168219522a69ef38c30de16bbce80",
+  "seed": 42,
+  "tokenizer_sha256": "613bbaef4682ee7a6c25e90953ee6dddb260694bc3a932b333625f2388ecc2bd",
+  "D16_reference_sha256": "274b7f8e39ca42d37377e1b8f793d647630e516cef6c9c62730ea039f96c6b70",
+  "old_validation_sha256": "9e4548797ccba38eee2d6a80965b2f9edff98be0590fd8a72991a79fa99d1991",
+  "seconds": 247.8630621000193
+}

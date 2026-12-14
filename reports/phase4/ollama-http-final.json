@@ -1,0 +1,272 @@
+{
+  "status": "passed",
+  "dataset": "spark-synthetic-phase4-v1",
+  "health": {
+    "status": "available",
+    "available": true,
+    "provider": "ollama",
+    "model": "qwen2.5:3b"
+  },
+  "cases": {
+    "support_off": {
+      "http": 200,
+      "wall_ms": 7771.199,
+      "response": {
+        "answer_id": "d6062b77-d2e6-4f2e-9b33-1fef4431baf7",
+        "question": "Quel composant de Spark traite les données en temps réel ?",
+        "status": "answered",
+        "answer": "Spark Structured Streaming traite les données en temps réel. [S1]",
+        "reason": null,
+        "citations": [
+          {
+            "citation_id": "S1",
+            "document_id": "fafeb71e2961527901f852ae765142727e7c47ab770143cc5cbc83e88f255e21",
+            "generation_id": "43f894aa5f2b4a13b4671d25723c8e97",
+            "chunk_id": "fafeb71e2961527901f852ae765142727e7c47ab770143cc5cbc83e88f255e21:p2:c0",
+            "filename": "spark.pdf",
+            "page": 2,
+            "extraction_method": "pdf_text",
+            "supporting_excerpt": "Spark Structured Streaming traite les données en temps réel.",
+            "truncated": false
+          }
+        ],
+        "claims": [
+          {
+            "text": "Spark Structured Streaming traite les données en temps réel.",
+            "evidence_ids": [
+              "S1"
+            ],
+            "claim_id": "C1",
+            "verification": "source_validated",
+            "findings": []
+          }
+        ],
+        "partial": false,
+        "conflict": false,
+        "retrieval": {
+          "requested_mode": "bm25",
+          "effective_mode": "bm25",
+          "top_k": 10,
+          "candidate_count": 2,
+          "context_passage_count": 2,
+          "fallback_reason": null,
+          "omitted_ranks": {},
+          "truncated_ranks": [],
+          "estimated_input_tokens": 1168
+        },
+        "generation": {
+          "provider": "ollama",
+          "model": "qwen2.5:3b",
+          "prompt_version": "fr-claims-v1",
+          "duration_ms": 7741.809,
+          "input_tokens": 250,
+          "output_tokens": 38,
+          "model_load_ms": 4.893,
+          "tokens_per_second": 8.209
+        },
+        "timings": {
+          "snapshot_ms": 10.293,
+          "retrieval_ms": 0.545,
+          "context_ms": 0.134,
+          "parsing_ms": 0.132,
+          "citation_validation_ms": 0.663,
+          "semantic_verification_ms": null,
+          "total_ms": 7753.973
+        }
+      }
+    },
+    "support_off_warm": {
+      "http": 200,
+      "wall_ms": 5755.966,
+      "response": {
+        "answer_id": "18d0e5cb-7f64-441a-bcdd-950928b59af2",
+        "question": "Quel composant de Spark traite les données en temps réel ?",
+        "status": "answered",
+        "answer": "Spark Structured Streaming traite les données en temps réel. [S1]",
+        "reason": null,
+        "citations": [
+          {
+            "citation_id": "S1",
+            "document_id": "fafeb71e2961527901f852ae765142727e7c47ab770143cc5cbc83e88f255e21",
+            "generation_id": "43f894aa5f2b4a13b4671d25723c8e97",
+            "chunk_id": "fafeb71e2961527901f852ae765142727e7c47ab770143cc5cbc83e88f255e21:p2:c0",
+            "filename": "spark.pdf",
+            "page": 2,
+            "extraction_method": "pdf_text",
+            "supporting_excerpt": "Spark Structured Streaming traite les données en temps réel.",
+            "truncated": false
+          }
+        ],
+        "claims": [
+          {
+            "text": "Spark Structured Streaming traite les données en temps réel.",
+            "evidence_ids": [
+              "S1"
+            ],
+            "claim_id": "C1",
+            "verification": "source_validated",
+            "findings": []
+          }
+        ],
+        "partial": false,
+        "conflict": false,
+        "retrieval": {
+          "requested_mode": "bm25",
+          "effective_mode": "bm25",
+          "top_k": 10,
+          "candidate_count": 2,
+          "context_passage_count": 2,
+          "fallback_reason": null,
+          "omitted_ranks": {},
+          "truncated_ranks": [],
+          "estimated_input_tokens": 1168
+        },
+        "generation": {
+          "provider": "ollama",
+          "model": "qwen2.5:3b",
+          "prompt_version": "fr-claims-v1",
+          "duration_ms": 5735.51,
+          "input_tokens": 250,
+          "output_tokens": 38,
+          "model_load_ms": 8.201,
+          "tokens_per_second": 7.806
+        },
+        "timings": {
+          "snapshot_ms": 0.8,
+          "retrieval_ms": 0.109,
+          "context_ms": 0.106,
+          "parsing_ms": 0.063,
+          "citation_validation_ms": 0.15,
+          "semantic_verification_ms": null,
+          "total_ms": 5736.925
+        }
+      }
+    },
+    "support_on": {
+      "http": 200,
+      "wall_ms": 5675.379,
+      "response": {
+        "answer_id": "e5b7231e-eefd-4022-84a4-5339397edc07",
+        "question": "Quel composant de Spark traite les données en temps réel ?",
+        "status": "answered",
+        "answer": "Spark Structured Streaming traite les données en temps réel. [S1]",
+        "reason": null,
+        "citations": [
+          {
+            "citation_id": "S1",
+            "document_id": "fafeb71e2961527901f852ae765142727e7c47ab770143cc5cbc83e88f255e21",
+            "generation_id": "43f894aa5f2b4a13b4671d25723c8e97",
+            "chunk_id": "fafeb71e2961527901f852ae765142727e7c47ab770143cc5cbc83e88f255e21:p2:c0",
+            "filename": "spark.pdf",
+            "page": 2,
+            "extraction_method": "pdf_text",
+            "supporting_excerpt": "Spark Structured Streaming traite les données en temps réel.",
+            "truncated": false
+          }
+        ],
+        "claims": [
+          {
+            "text": "Spark Structured Streaming traite les données en temps réel.",
+            "evidence_ids": [
+              "S1"
+            ],
+            "claim_id": "C1",
+            "verification": "support_estimated",
+            "findings": [
+              "literal_text_match"
+            ]
+          }
+        ],
+        "partial": false,
+        "conflict": false,
+        "retrieval": {
+          "requested_mode": "bm25",
+          "effective_mode": "bm25",
+          "top_k": 10,
+          "candidate_count": 2,
+          "context_passage_count": 2,
+          "fallback_reason": null,
+          "omitted_ranks": {},
+          "truncated_ranks": [],
+          "estimated_input_tokens": 1168
+        },
+        "generation": {
+          "provider": "ollama",
+          "model": "qwen2.5:3b",
+          "prompt_version": "fr-claims-v1",
+          "duration_ms": 5644.487,
+          "input_tokens": 250,
+          "output_tokens": 38,
+          "model_load_ms": 4.371,
+          "tokens_per_second": 8.072
+        },
+        "timings": {
+          "snapshot_ms": 1.064,
+          "retrieval_ms": 0.114,
+          "context_ms": 0.109,
+          "parsing_ms": 0.057,
+          "citation_validation_ms": 0.127,
+          "semantic_verification_ms": 0.106,
+          "total_ms": 5646.252
+        }
+      }
+    },
+    "unsupported": {
+      "http": 200,
+      "wall_ms": 4983.19,
+      "response": {
+        "answer_id": "22339000-5ec2-40b9-b863-104db7db16bc",
+        "question": "Quel est le budget annuel du projet Spark ?",
+        "status": "insufficient_evidence",
+        "answer": "Les passages consultés ne suffisent pas pour répondre de manière fiable à cette question.",
+        "reason": "model_abstained",
+        "citations": [],
+        "claims": [],
+        "partial": false,
+        "conflict": false,
+        "retrieval": {
+          "requested_mode": "bm25",
+          "effective_mode": "bm25",
+          "top_k": 10,
+          "candidate_count": 2,
+          "context_passage_count": 2,
+          "fallback_reason": null,
+          "omitted_ranks": {},
+          "truncated_ranks": [],
+          "estimated_input_tokens": 1151
+        },
+        "generation": {
+          "provider": "ollama",
+          "model": "qwen2.5:3b",
+          "prompt_version": "fr-claims-v1",
+          "duration_ms": 4952.62,
+          "input_tokens": 246,
+          "output_tokens": 14,
+          "model_load_ms": 5.093,
+          "tokens_per_second": 8.152
+        },
+        "timings": {
+          "snapshot_ms": 0.873,
+          "retrieval_ms": 0.103,
+          "context_ms": 0.104,
+          "parsing_ms": 0.045,
+          "citation_validation_ms": 0.056,
+          "semantic_verification_ms": null,
+          "total_ms": 4954.019
+        }
+      }
+    }
+  },
+  "upload_ms": 3377.989,
+  "source": {
+    "sha256": "343a695b6b9d25a6b83e20dc72c7ed4c0adc36395fbe56465b059aa01e432545",
+    "original_ms": 25.192,
+    "original_matches": true,
+    "preview_ms": 176.324,
+    "preview_status": 200,
+    "highlight": "chunk",
+    "page_count": "2",
+    "foreign_original_http": 404,
+    "foreign_preview_http": 404
+  }
+}

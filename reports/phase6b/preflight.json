@@ -1,0 +1,31 @@
+{
+  "phase": "6B",
+  "status": "validated_before_training",
+  "environment": {
+    "python": "3.11.9",
+    "torch": "2.15.0+cpu",
+    "cuda_available": false,
+    "cpu_physical_cores": 4,
+    "cpu_logical_threads": 8,
+    "torch_threads": 2,
+    "total_ram_bytes": 17050144768,
+    "available_ram_bytes": 9871912960,
+    "available_disk_bytes": 66155053056,
+    "git_head_available": false
+  },
+  "inputs": {
+    "d100_sha256": "8b744ad7bf5585cb495a5bcab09d7587b9bd913154a249e86dbc9685e7e2794d",
+    "replacement_development_sha256": "7d646dc5857298a3cffe0b7883331a66deef522c5b5d5cf212f5d6c6db4e0b13",
+    "tokenizer_sha256": "613bbaef4682ee7a6c25e90953ee6dddb260694bc3a932b333625f2388ecc2bd",
+    "serving_checkpoint_sha256": "4392d79c9f93997313bc5c3a7f17a6492f5be41dfc106f2981a18caf8372182a",
+    "original_heldout_exclusion_for_d100": "unverified"
+  },
+  "runs_before_training": {
+    "matched-bigru": "not_started",
+    "matched-transformer": "not_started",
+    "matched-bigru-s45": "not_started",
+    "matched-transformer-s45": "not_started",
+    "full-bigru-d100": "not_started",
+    "full-transformer-d100": "not_started"
+  }
+}

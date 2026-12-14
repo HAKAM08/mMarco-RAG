@@ -1,0 +1,9 @@
+fastapi>=0.110,<1
+uvicorn>=0.27,<1
+python-multipart>=0.0.9,<1
+pymupdf>=1.24,<2
+pymongo>=4.7,<5
+python-dotenv>=1.0,<2
+httpx>=0.27,<1
+# torch and tokenizers are already installed in the project's .venv.
+argon2-cffi>=25.1,<26

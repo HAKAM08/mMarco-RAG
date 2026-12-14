@@ -1,0 +1,418 @@
+{
+  "llm": {
+    "status": "available",
+    "available": true,
+    "provider": "ollama",
+    "model": "qwen2.5:3b"
+  },
+  "checks": {
+    "original_bytes": true,
+    "missing_embedding_fallback": true,
+    "published_v7-bigru": true,
+    "published_v7-compact": true,
+    "compatible_hybrid": true,
+    "idempotent_submission": true,
+    "cancel_during_generation_stage": true,
+    "cancelled_without_result": true,
+    "conversation_persisted": true,
+    "direct_claims": true,
+    "direct_source": true,
+    "follow_up_claims": true,
+    "follow_up_source": true,
+    "expansion_claims": true,
+    "expansion_source": true,
+    "follow_up_addresses_offsets": true,
+    "contextual_retrieval": true,
+    "unsupported_abstention": true,
+    "other_list_empty": true,
+    "other_open_denied": true,
+    "other_embeddings_denied": true,
+    "other_document_reindex_denied": true,
+    "other_original_denied": true,
+    "other_regenerate_denied": true,
+    "other_expand_denied": true,
+    "csrf_required": true
+  },
+  "v7-bigru_reindex_ms": 1442.32,
+  "v7-compact_reindex_ms": 1363.32,
+  "cases": {
+    "direct": {
+      "id": "3ecb5522fd9243f8ae3851629cfca3b4",
+      "role": "assistant",
+      "status": "completed",
+      "stage": "final",
+      "created_at": "2026-12-12T22:29:52.410535+00:00",
+      "request": {
+        "question": "Comment Apache Spark gere-t-il les pannes avec des points de controle ?",
+        "document_id": "5d0b0ddfeff30b849280b41ba82e44e65768b85e4062a5c25b4834f4d9430cf2",
+        "mode": "bm25",
+        "top_k": 1,
+        "verify_support": false,
+        "model": "v7-bigru",
+        "detail": "concise",
+        "contextual": true,
+        "recover_evidence": false,
+        "reformulate": false,
+        "submission_id": "df991eb1161e47b984a775d210ddbea8"
+      },
+      "previous_question": null,
+      "parent_id": null,
+      "action": "answer",
+      "result": {
+        "answer_id": "ea162ae1-bbd7-42f7-8cf4-06194576cba8",
+        "question": "Comment Apache Spark gere-t-il les pannes avec des points de controle ?",
+        "status": "answered",
+        "answer": "Apache Spark utilise le checkpointing pour gérer les pannes. [S1]",
+        "reason": null,
+        "citations": [
+          {
+            "citation_id": "S1",
+            "document_id": "5d0b0ddfeff30b849280b41ba82e44e65768b85e4062a5c25b4834f4d9430cf2",
+            "generation_id": "9d297e8ba0e64ba3827158c5fbd6aec7",
+            "chunk_id": "5d0b0ddfeff30b849280b41ba82e44e65768b85e4062a5c25b4834f4d9430cf2:p2:c0",
+            "filename": "spark.pdf",
+            "page": 2,
+            "extraction_method": "pdf_text",
+            "supporting_excerpt": "Apache Spark gere les pannes avec des points de controle (checkpointing).",
+            "truncated": false
+          }
+        ],
+        "claims": [
+          {
+            "text": "Apache Spark utilise le checkpointing pour gérer les pannes.",
+            "evidence_ids": [
+              "S1"
+            ],
+            "claim_id": "C1",
+            "verification": "source_validated",
+            "findings": []
+          }
+        ],
+        "partial": false,
+        "conflict": false,
+        "retrieval": {
+          "requested_mode": "bm25",
+          "effective_mode": "bm25",
+          "top_k": 1,
+          "candidate_count": 1,
+          "context_passage_count": 1,
+          "fallback_reason": null,
+          "omitted_ranks": {},
+          "truncated_ranks": [],
+          "estimated_input_tokens": 1205,
+          "routing": null
+        },
+        "generation": {
+          "provider": "ollama",
+          "model": "qwen2.5:3b",
+          "prompt_version": "fr-claims-v1-concise-v2",
+          "duration_ms": 11867.158,
+          "input_tokens": 255,
+          "output_tokens": 46,
+          "model_load_ms": 7.039,
+          "tokens_per_second": 5.991
+        },
+        "timings": {
+          "snapshot_ms": 4.586,
+          "retrieval_ms": 0.2,
+          "context_ms": 0.134,
+          "parsing_ms": 0.062,
+          "citation_validation_ms": 0.145,
+          "semantic_verification_ms": null,
+          "total_ms": 11971.804
+        }
+      },
+      "retrieval_rounds": 1,
+      "generations": [
+        [
+          "5d0b0ddfeff30b849280b41ba82e44e65768b85e4062a5c25b4834f4d9430cf2",
+          "9d297e8ba0e64ba3827158c5fbd6aec7"
+        ]
+      ],
+      "observed_stages": [
+        "generating",
+        "final"
+      ],
+      "wall_ms": 12003.57
+    },
+    "follow_up": {
+      "id": "734dc29772aa4c0b8745edffa56dc3a5",
+      "role": "assistant",
+      "status": "completed",
+      "stage": "final",
+      "created_at": "2026-12-12T22:30:04.515654+00:00",
+      "request": {
+        "question": "Et à quel offset reprend-il après une panne ?",
+        "document_id": "5d0b0ddfeff30b849280b41ba82e44e65768b85e4062a5c25b4834f4d9430cf2",
+        "mode": "bm25",
+        "top_k": 1,
+        "verify_support": false,
+        "model": "v7-bigru",
+        "detail": "detailed",
+        "contextual": true,
+        "recover_evidence": false,
+        "reformulate": true,
+        "submission_id": "1e73b021254740968d586a20a21856d8"
+      },
+      "previous_question": "Comment Apache Spark gere-t-il les pannes avec des points de controle ?",
+      "parent_id": null,
+      "action": "answer",
+      "retrieval_query": "À quel offset reprend-il Apache Spark après une panne avec des points de contrôle?",
+      "result": {
+        "answer_id": "f55ee1db-9fb9-4ee1-b99d-e782e60ae0e5",
+        "question": "Et à quel offset reprend-il après une panne ?",
+        "status": "answered",
+        "answer": "Apache Spark reprend au dernier offset du journal des points de contrôle après une panne. [S1]",
+        "reason": null,
+        "citations": [
+          {
+            "citation_id": "S1",
+            "document_id": "5d0b0ddfeff30b849280b41ba82e44e65768b85e4062a5c25b4834f4d9430cf2",
+            "generation_id": "9d297e8ba0e64ba3827158c5fbd6aec7",
+            "chunk_id": "5d0b0ddfeff30b849280b41ba82e44e65768b85e4062a5c25b4834f4d9430cf2:p3:c0",
+            "filename": "spark.pdf",
+            "page": 3,
+            "extraction_method": "pdf_text",
+            "supporting_excerpt": "Apres une panne, Spark reprend au dernier offset du journal des points de controle.",
+            "truncated": false
+          }
+        ],
+        "claims": [
+          {
+            "text": "Apache Spark reprend au dernier offset du journal des points de contrôle après une panne.",
+            "evidence_ids": [
+              "S1"
+            ],
+            "claim_id": "C1",
+            "verification": "source_validated",
+            "findings": []
+          }
+        ],
+        "partial": false,
+        "conflict": false,
+        "retrieval": {
+          "requested_mode": "bm25",
+          "effective_mode": "bm25",
+          "top_k": 1,
+          "candidate_count": 1,
+          "context_passage_count": 1,
+          "fallback_reason": null,
+          "omitted_ranks": {},
+          "truncated_ranks": [],
+          "estimated_input_tokens": 1221,
+          "routing": null
+        },
+        "generation": {
+          "provider": "ollama",
+          "model": "qwen2.5:3b",
+          "prompt_version": "fr-claims-v1-detailed-v2",
+          "duration_ms": 11726.239,
+          "input_tokens": 256,
+          "output_tokens": 45,
+          "model_load_ms": 7.845,
+          "tokens_per_second": 5.833
+        },
+        "timings": {
+          "snapshot_ms": 0.674,
+          "retrieval_ms": 0.17,
+          "context_ms": 0.155,
+          "parsing_ms": 0.432,
+          "citation_validation_ms": 0.175,
+          "semantic_verification_ms": null,
+          "total_ms": 22461.504
+        }
+      },
+      "retrieval_rounds": 1,
+      "generations": [
+        [
+          "5d0b0ddfeff30b849280b41ba82e44e65768b85e4062a5c25b4834f4d9430cf2",
+          "9d297e8ba0e64ba3827158c5fbd6aec7"
+        ]
+      ],
+      "observed_stages": [
+        "analyzing",
+        "reformulating",
+        "generating",
+        "final"
+      ],
+      "wall_ms": 22725.94
+    },
+    "expansion": {
+      "id": "882ef4443c984d1791beac5db23cbc50",
+      "role": "assistant",
+      "status": "completed",
+      "stage": "final",
+      "created_at": "2026-12-12T22:30:27.288802+00:00",
+      "request": {
+        "question": "Comment Apache Spark gere-t-il les pannes avec des points de controle ?",
+        "document_id": "5d0b0ddfeff30b849280b41ba82e44e65768b85e4062a5c25b4834f4d9430cf2",
+        "mode": "bm25",
+        "top_k": 1,
+        "verify_support": false,
+        "model": "v7-bigru",
+        "detail": "comprehensive",
+        "contextual": true,
+        "recover_evidence": false,
+        "reformulate": false,
+        "submission_id": "5f516556f6b54b90838754e0e3f55280"
+      },
+      "previous_question": null,
+      "parent_id": "3ecb5522fd9243f8ae3851629cfca3b4",
+      "action": "expand",
+      "result": {
+        "answer_id": "4764d9c8-3785-4891-8a81-0de9a498185a",
+        "question": "Comment Apache Spark gere-t-il les pannes avec des points de controle ?",
+        "status": "answered",
+        "answer": "Apache Spark utilise des points de contrôle pour reprendre l'exécution des tâches après une panne à partir du dernier offset du journal des points de contrôle. [S1]",
+        "reason": null,
+        "citations": [
+          {
+            "citation_id": "S1",
+            "document_id": "5d0b0ddfeff30b849280b41ba82e44e65768b85e4062a5c25b4834f4d9430cf2",
+            "generation_id": "9d297e8ba0e64ba3827158c5fbd6aec7",
+            "chunk_id": "5d0b0ddfeff30b849280b41ba82e44e65768b85e4062a5c25b4834f4d9430cf2:p3:c0",
+            "filename": "spark.pdf",
+            "page": 3,
+            "extraction_method": "pdf_text",
+            "supporting_excerpt": "Apres une panne, Spark reprend au dernier offset du journal des points de controle.",
+            "truncated": false
+          }
+        ],
+        "claims": [
+          {
+            "text": "Apache Spark utilise des points de contrôle pour reprendre l'exécution des tâches après une panne à partir du dernier offset du journal des points de contrôle.",
+            "evidence_ids": [
+              "S1"
+            ],
+            "claim_id": "C1",
+            "verification": "source_validated",
+            "findings": []
+          }
+        ],
+        "partial": true,
+        "conflict": false,
+        "retrieval": {
+          "requested_mode": "bm25",
+          "effective_mode": "bm25",
+          "top_k": 1,
+          "candidate_count": 3,
+          "context_passage_count": 3,
+          "fallback_reason": null,
+          "omitted_ranks": {},
+          "truncated_ranks": [],
+          "estimated_input_tokens": 1978,
+          "routing": null
+        },
+        "generation": {
+          "provider": "ollama",
+          "model": "qwen2.5:3b",
+          "prompt_version": "fr-claims-v1-comprehensive-v2-expansion-v2",
+          "duration_ms": 19688.228,
+          "input_tokens": 437,
+          "output_tokens": 60,
+          "model_load_ms": 11.298,
+          "tokens_per_second": 7.169
+        },
+        "timings": {
+          "snapshot_ms": 0.391,
+          "retrieval_ms": 0.484,
+          "context_ms": 0.172,
+          "parsing_ms": 0.049,
+          "citation_validation_ms": 0.117,
+          "semantic_verification_ms": null,
+          "total_ms": 20804.332
+        }
+      },
+      "retrieval_rounds": 2,
+      "generations": [
+        [
+          "5d0b0ddfeff30b849280b41ba82e44e65768b85e4062a5c25b4834f4d9430cf2",
+          "9d297e8ba0e64ba3827158c5fbd6aec7"
+        ]
+      ],
+      "observed_stages": [
+        "analyzing",
+        "generating",
+        "final"
+      ],
+      "wall_ms": 21076.71
+    },
+    "unsupported": {
+      "id": "3ea2f9b472ce45ef81fd52541621983a",
+      "role": "assistant",
+      "status": "completed",
+      "stage": "final",
+      "created_at": "2026-12-12T22:30:48.395438+00:00",
+      "request": {
+        "question": "Superficie géographique du Groenland ?",
+        "document_id": "5d0b0ddfeff30b849280b41ba82e44e65768b85e4062a5c25b4834f4d9430cf2",
+        "mode": "bm25",
+        "top_k": 10,
+        "verify_support": false,
+        "model": "v7-bigru",
+        "detail": null,
+        "contextual": true,
+        "recover_evidence": false,
+        "reformulate": false,
+        "submission_id": "5f31552412ea4a91b67225a4126f20a8"
+      },
+      "previous_question": "Et à quel offset reprend-il après une panne ?",
+      "parent_id": null,
+      "action": "answer",
+      "result": {
+        "answer_id": "adf65f16-1ec1-4d48-9610-06d6044ad41a",
+        "question": "Superficie géographique du Groenland ?",
+        "status": "insufficient_evidence",
+        "answer": "Les passages consultés ne suffisent pas pour répondre de manière fiable à cette question.",
+        "reason": "empty_retrieval",
+        "citations": [],
+        "claims": [],
+        "partial": false,
+        "conflict": false,
+        "retrieval": {
+          "requested_mode": "bm25",
+          "effective_mode": "bm25",
+          "top_k": 10,
+          "candidate_count": 0,
+          "context_passage_count": 0,
+          "fallback_reason": null,
+          "omitted_ranks": {},
+          "truncated_ranks": [],
+          "estimated_input_tokens": null,
+          "routing": null
+        },
+        "generation": {
+          "provider": "ollama",
+          "model": "qwen2.5:3b",
+          "prompt_version": "fr-claims-v1",
+          "duration_ms": null,
+          "input_tokens": null,
+          "output_tokens": null,
+          "model_load_ms": null,
+          "tokens_per_second": null
+        },
+        "timings": {
+          "snapshot_ms": 0.425,
+          "retrieval_ms": 0.111,
+          "context_ms": null,
+          "parsing_ms": null,
+          "citation_validation_ms": null,
+          "semantic_verification_ms": null,
+          "total_ms": 28.288
+        }
+      },
+      "retrieval_rounds": 1,
+      "generations": [
+        [
+          "5d0b0ddfeff30b849280b41ba82e44e65768b85e4062a5c25b4834f4d9430cf2",
+          "9d297e8ba0e64ba3827158c5fbd6aec7"
+        ]
+      ],
+      "observed_stages": [
+        "final"
+      ],
+      "wall_ms": 1025.86
+    }
+  },
+  "status": "passed"
+}

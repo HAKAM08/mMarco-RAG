@@ -1,0 +1,340 @@
+{
+  "scope": "expansion-development only; lexical language proxy",
+  "datasets": {
+    "D16": {
+      "inventory": {
+        "rows": 16000,
+        "unique_query": 15470,
+        "unique_positive": 15556,
+        "unique_negative": 3977,
+        "duplicate_triplets": 0,
+        "repeated_{field}_counts": {
+          "query": {
+            "repeated_types": 514,
+            "max_occurrences": 6
+          },
+          "positive": {
+            "repeated_types": 439,
+            "max_occurrences": 3
+          },
+          "negative": {
+            "repeated_types": 2917,
+            "max_occurrences": 72
+          }
+        },
+        "multi_positive_questions": 114,
+        "questions_with_label_conflict": 0,
+        "passage_types_in_both_roles": 10,
+        "shards": {
+          "original_D16": 16000
+        },
+        "sha256": "274b7f8e39ca42d37377e1b8f793d647630e516cef6c9c62730ea039f96c6b70",
+        "bytes": 14658733,
+        "added_to_D16": 0
+      },
+      "counts": {
+        "rows": 16000,
+        "queries_with_common_french_function_word": 14783,
+        "empty_fields": 0,
+        "replacement_character_fields": 0,
+        "truncated_query_at_192": 0,
+        "truncated_positive_at_192": 851,
+        "truncated_negative_at_192": 535
+      },
+      "token_lengths": {
+        "query": {
+          "mean": 11.131375,
+          "std": 4.069366118866057,
+          "p05": 6.0,
+          "median": 11.0,
+          "p95": 18.0
+        },
+        "positive": {
+          "mean": 109.344625,
+          "std": 44.40893472725252,
+          "p05": 54.0,
+          "median": 98.0,
+          "p95": 194.0
+        },
+        "negative": {
+          "mean": 101.1326875,
+          "std": 41.27993558046504,
+          "p05": 49.0,
+          "median": 91.0,
+          "p95": 184.0
+        }
+      },
+      "jaccard_overlap": {
+        "positive": {
+          "mean": 0.08991305631178555,
+          "std": 0.05321140550316316,
+          "p05": 0.023255813953488372,
+          "median": 0.08108108108108109,
+          "p95": 0.18181818181818182
+        },
+        "negative": {
+          "mean": 0.06435299061240549,
+          "std": 0.040746222919071755,
+          "p05": 0.010852402745995438,
+          "median": 0.057971014492753624,
+          "p95": 0.1388888888888889
+        }
+      },
+      "vocab_types_observed": 7827,
+      "unknown_tokens": 0,
+      "rare_types_at_most_five": 110
+    },
+    "D50": {
+      "inventory": {
+        "rows": 50000,
+        "unique_query": 43775,
+        "unique_positive": 44180,
+        "unique_negative": 23621,
+        "duplicate_triplets": 0,
+        "repeated_{field}_counts": {
+          "query": {
+            "repeated_types": 5480,
+            "max_occurrences": 7
+          },
+          "positive": {
+            "repeated_types": 5220,
+            "max_occurrences": 5
+          },
+          "negative": {
+            "repeated_types": 11180,
+            "max_occurrences": 72
+          }
+        },
+        "multi_positive_questions": 576,
+        "questions_with_label_conflict": 2,
+        "passage_types_in_both_roles": 279,
+        "shards": {
+          "original_D16": 16000,
+          "french/partial/train/0007.parquet": 34000
+        },
+        "sha256": "4a57898c53eee5890d00162e1d88342917d95d4258217229384d4d4ae5f25188",
+        "bytes": 52064191,
+        "added_to_D16": 34000
+      },
+      "counts": {
+        "rows": 50000,
+        "queries_with_common_french_function_word": 46258,
+        "empty_fields": 0,
+        "replacement_character_fields": 0,
+        "truncated_query_at_192": 0,
+        "truncated_positive_at_192": 2965,
+        "truncated_negative_at_192": 2172
+      },
+      "token_lengths": {
+        "query": {
+          "mean": 11.39,
+          "std": 4.2249852070746945,
+          "p05": 6.0,
+          "median": 11.0,
+          "p95": 19.0
+        },
+        "positive": {
+          "mean": 110.96504,
+          "std": 45.117394625558774,
+          "p05": 55.0,
+          "median": 99.0,
+          "p95": 198.0
+        },
+        "negative": {
+          "mean": 104.75066,
+          "std": 42.36788748054828,
+          "p05": 54.0,
+          "median": 94.0,
+          "p95": 188.0
+        }
+      },
+      "jaccard_overlap": {
+        "positive": {
+          "mean": 0.08960669377204855,
+          "std": 0.05361996096107921,
+          "p05": 0.023255813953488372,
+          "median": 0.08108108108108109,
+          "p95": 0.18181818181818182
+        },
+        "negative": {
+          "mean": 0.06283357161201504,
+          "std": 0.039002541108050987,
+          "p05": 0.0,
+          "median": 0.05714285714285714,
+          "p95": 0.13333333333333333
+        }
+      },
+      "vocab_types_observed": 7854,
+      "unknown_tokens": 0,
+      "rare_types_at_most_five": 45
+    },
+    "D100": {
+      "inventory": {
+        "rows": 100000,
+        "unique_query": 85357,
+        "unique_positive": 86147,
+        "unique_negative": 52534,
+        "duplicate_triplets": 0,
+        "repeated_{field}_counts": {
+          "query": {
+            "repeated_types": 12876,
+            "max_occurrences": 7
+          },
+          "positive": {
+            "repeated_types": 12360,
+            "max_occurrences": 5
+          },
+          "negative": {
+            "repeated_types": 23438,
+            "max_occurrences": 72
+          }
+        },
+        "multi_positive_questions": 1203,
+        "questions_with_label_conflict": 2,
+        "passage_types_in_both_roles": 643,
+        "shards": {
+          "original_D16": 16000,
+          "french/partial/train/0007.parquet": 84000
+        },
+        "sha256": "8b744ad7bf5585cb495a5bcab09d7587b9bd913154a249e86dbc9685e7e2794d",
+        "bytes": 106965671,
+        "added_to_D16": 84000
+      },
+      "counts": {
+        "rows": 100000,
+        "queries_with_common_french_function_word": 92618,
+        "empty_fields": 0,
+        "replacement_character_fields": 0,
+        "truncated_query_at_192": 0,
+        "truncated_positive_at_192": 5940,
+        "truncated_negative_at_192": 4547
+      },
+      "token_lengths": {
+        "query": {
+          "mean": 11.43187,
+          "std": 4.264729569749998,
+          "p05": 6.0,
+          "median": 11.0,
+          "p95": 19.0
+        },
+        "positive": {
+          "mean": 111.07136,
+          "std": 45.17483777226433,
+          "p05": 55.0,
+          "median": 100.0,
+          "p95": 198.0
+        },
+        "negative": {
+          "mean": 105.67999,
+          "std": 42.77113470086923,
+          "p05": 54.0,
+          "median": 94.0,
+          "p95": 190.0
+        }
+      },
+      "jaccard_overlap": {
+        "positive": {
+          "mean": 0.08951721240981281,
+          "std": 0.05335714471704546,
+          "p05": 0.023255813953488372,
+          "median": 0.08108108108108109,
+          "p95": 0.18181818181818182
+        },
+        "negative": {
+          "mean": 0.06249986643895301,
+          "std": 0.03880316288372651,
+          "p05": 0.0,
+          "median": 0.05714285714285714,
+          "p95": 0.13333333333333333
+        }
+      },
+      "vocab_types_observed": 7863,
+      "unknown_tokens": 0,
+      "rare_types_at_most_five": 26
+    },
+    "development": {
+      "inventory": {
+        "rows": 2000,
+        "unique_query": 1717,
+        "unique_positive": 1729,
+        "unique_negative": 1209,
+        "duplicate_triplets": 0,
+        "repeated_{field}_counts": {
+          "query": {
+            "repeated_types": 248,
+            "max_occurrences": 4
+          },
+          "positive": {
+            "repeated_types": 243,
+            "max_occurrences": 4
+          },
+          "negative": {
+            "repeated_types": 505,
+            "max_occurrences": 9
+          }
+        },
+        "multi_positive_questions": 19,
+        "questions_with_label_conflict": 0,
+        "passage_types_in_both_roles": 15,
+        "shards": {
+          "french/partial/train/0007.parquet": 2000
+        },
+        "sha256": "7d646dc5857298a3cffe0b7883331a66deef522c5b5d5cf212f5d6c6db4e0b13",
+        "bytes": 2223296,
+        "added_to_D16": 0
+      },
+      "counts": {
+        "rows": 2000,
+        "queries_with_common_french_function_word": 1869,
+        "empty_fields": 0,
+        "replacement_character_fields": 0,
+        "truncated_query_at_192": 0,
+        "truncated_positive_at_192": 126,
+        "truncated_negative_at_192": 116
+      },
+      "token_lengths": {
+        "query": {
+          "mean": 11.526,
+          "std": 4.146965637668101,
+          "p05": 6.0,
+          "median": 11.0,
+          "p95": 19.0
+        },
+        "positive": {
+          "mean": 111.008,
+          "std": 43.99774921515872,
+          "p05": 57.95,
+          "median": 100.0,
+          "p95": 198.0
+        },
+        "negative": {
+          "mean": 108.5525,
+          "std": 45.06734121012688,
+          "p05": 55.0,
+          "median": 97.0,
+          "p95": 197.0
+        }
+      },
+      "jaccard_overlap": {
+        "positive": {
+          "mean": 0.09136532882625584,
+          "std": 0.05471620520957862,
+          "p05": 0.025,
+          "median": 0.08333333333333333,
+          "p95": 0.18421052631578946
+        },
+        "negative": {
+          "mean": 0.06296775924859073,
+          "std": 0.04018769431237509,
+          "p05": 0.0,
+          "median": 0.057692307692307696,
+          "p95": 0.13636363636363635
+        }
+      },
+      "vocab_types_observed": 7486,
+      "unknown_tokens": 0,
+      "rare_types_at_most_five": 1110
+    }
+  },
+  "seconds": 78.47935819998384
+}

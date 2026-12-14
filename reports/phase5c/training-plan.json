@@ -1,0 +1,28 @@
+{
+  "status": "frozen_before_new_training",
+  "scientific_scope": "continuation from the D16-trained V3 Control model under expansion-development isolation",
+  "seeds": [44, 45],
+  "pilot_steps": 8,
+  "fixed_compute_steps": 100,
+  "max_steps": 6250,
+  "training": {
+    "learning_rate": 0.0001,
+    "weight_decay": 0.01,
+    "clip": 1.0,
+    "temperature": 0.1,
+    "dropout": 0.2,
+    "optimizer": "AdamW fresh state",
+    "objective": "original V3 multi-positive",
+    "threads": 2,
+    "batch_size": 16,
+    "pooling": "masked mean",
+    "sequence_cap": 192,
+    "output_dim": 128
+  },
+  "budget_rationale": "Phase 5B measured roughly 30-33 examples/s. Six 100-update runs target 5-6 minutes of model updates; 8-update pilots measure preparation and execution before running fixed-compute trials.",
+  "research_milestone": "+2 recall@5 percentage points over paired D16 endpoints on replacement development, supportive ranking metrics and replicated direction",
+  "primary_evaluation": "Frozen replacement development, full judged passage candidate pool",
+  "secondary_evaluation": "Historical and supplementary development continuity plus Phase 4 synthetic regression",
+  "selection": "sole trained endpoint per pool and seed; no training-length tuning against development",
+  "full_exposure": "Pending; one epoch per pool answers an unequal-update question. Separately run a matched-total-example protocol for exploration."
+}

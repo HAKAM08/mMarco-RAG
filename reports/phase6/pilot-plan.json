@@ -1,0 +1,19 @@
+{
+  "status": "frozen_before_pilots",
+  "dataset": "frozen-pools/D100",
+  "primary": "replacement development only",
+  "architectures": ["bigru", "transformer"],
+  "threads": 2,
+  "init_seed": 44,
+  "order_seed": 4242,
+  "dropout_seed": 1044,
+  "batch_size": 16,
+  "learning_rates": [0.0001, 0.0003, 0.001],
+  "optimization_pilot_steps": 12,
+  "throughput_pilot_steps": 16,
+  "overfit_diagnostic_steps": 24,
+  "optimization_gate": "Choose one common constant LR with finite loss and gradients and decreasing fixed training-minibatch loss for both models. Rank by mean relative loss reduction across models. Never consult replacement development for this choice.",
+  "main_budget_gate": "Run one sequential matched 1000-update pair if pilot projection for the pair plus scheduled validation is within a bounded 15-minute CPU window. Full-exposure runs remain manual.",
+  "objective": "original V3 multi-positive, temperature 0.1, AdamW weight decay 0.01, clip 1.0",
+  "heldout": "Original held-out excluded from access and usage"
+}

@@ -1,0 +1,31 @@
+{
+  "dataset": "frozen-pools",
+  "main_pool": "D100",
+  "batch_size": 16,
+  "threads": 2,
+  "steps": 6250,
+  "rates": [
+    0.0001,
+    0.0003,
+    0.001
+  ],
+  "alpha": 0.5,
+  "temperature": 2.0,
+  "order_offset": 7000,
+  "dropout_offset": 1700,
+  "selection": "Highest rate with finite nonzero gradients in both arms, lower fixed-batch supervised loss in both arms and lower fixed-batch KL in the KD arm. Fixed D100 training batch only.",
+  "primary_milestones": {
+    "mean_recall5_gain": 0.02,
+    "positive_both_seeds": true,
+    "positive_mrr10_and_ndcg10": true,
+    "teacher_gap_fraction": 0.5
+  },
+  "pilot_steps": 24,
+  "learning_rate": 0.001,
+  "pilot_stability": {
+    "0.0001": true,
+    "0.0003": true,
+    "0.001": true
+  },
+  "validate_every": 250
+}

@@ -1,0 +1,79 @@
+{
+  "status": "frozen_before_matched_training",
+  "dataset": "frozen-pools",
+  "main_pool": "D100",
+  "learning_rate": 0.001,
+  "threads": 2,
+  "batch_size": 16,
+  "dropout": 0.2,
+  "sequence_cap": 192,
+  "init_seed": 44,
+  "order_seed": 4242,
+  "dropout_seed": 1044,
+  "scheduler": null,
+  "weight_decay": 0.01,
+  "temperature": 0.1,
+  "gradient_clip": 1.0,
+  "optimizer": "AdamW",
+  "matched_updates": 1000,
+  "validate_at": [
+    0,
+    250,
+    500,
+    750,
+    1000
+  ],
+  "primary": "replacement development",
+  "comparative_scope": "random initialization, equal updates, different parameter counts",
+  "overfit": {
+    "bigru": {
+      "before": {
+        "loss": 2.8351657390594482,
+        "recall_at_5": 0.6875,
+        "positive_cosine": 0.6706397533416748,
+        "negative_cosine": 0.6284035444259644
+      },
+      "after": {
+        "loss": 0.018374741077423096,
+        "recall_at_5": 1.0,
+        "positive_cosine": 0.9104517698287964,
+        "negative_cosine": 0.1801072657108307
+      }
+    },
+    "transformer": {
+      "before": {
+        "loss": 2.4772138595581055,
+        "recall_at_5": 0.5625,
+        "positive_cosine": 0.458658367395401,
+        "negative_cosine": 0.3898741900920868
+      },
+      "after": {
+        "loss": 0.0057746171951293945,
+        "recall_at_5": 1.0,
+        "positive_cosine": 0.9381510615348816,
+        "negative_cosine": 0.07144621014595032
+      }
+    }
+  },
+  "measured_projections": {
+    "bigru": {
+      "seconds_per_update": 0.49879316249644035,
+      "evaluation_seconds": 10.366942849970656,
+      "1000_updates_seconds": 498.79316249644035,
+      "1000_including_validation_seconds": 550.6278767462936,
+      "D50_epoch_update_seconds": 1558.728632801376,
+      "D100_epoch_update_seconds": 3117.457265602752
+    },
+    "transformer": {
+      "seconds_per_update": 0.6505486437526997,
+      "evaluation_seconds": 26.68627160001779,
+      "1000_updates_seconds": 650.5486437526997,
+      "1000_including_validation_seconds": 783.9800017527887,
+      "D50_epoch_update_seconds": 2032.9645117271866,
+      "D100_epoch_update_seconds": 4065.9290234543732
+    }
+  },
+  "bounded_pair_window_seconds": 900,
+  "run_matched_pair_now": false,
+  "pair_seconds_including_validation": 1334.6078784990823
+}

@@ -1,0 +1,1088 @@
+{
+  "questions": [
+    {
+      "dataset_version": "phase4-synthetic-pilot-v1",
+      "question_id": "pilot-1-1",
+      "question": "Quel est le mode de Atlas ?",
+      "expected_answer": "échantillonnage",
+      "answerable": true,
+      "category": "technical_exact",
+      "human_review_status": "draft",
+      "adjudication_status": "pending",
+      "authorized_documents": [
+        {
+          "document_id": "pilot-1",
+          "filename": "pilot-1.pdf",
+          "source_fingerprint": "abc1452294e50b02f6794ce7e60aca4e8dd367ea66b1a843429177bcc9bef1a5",
+          "extraction_method": "pdf_text"
+        }
+      ],
+      "evidence": [
+        {
+          "document_id": "pilot-1",
+          "filename": "pilot-1.pdf",
+          "source_fingerprint": "abc1452294e50b02f6794ce7e60aca4e8dd367ea66b1a843429177bcc9bef1a5",
+          "extraction_method": "pdf_text",
+          "page": 2,
+          "supporting_text": "Atlas fonctionne en mode échantillonnage.",
+          "evidence_group": "mode"
+        }
+      ]
+    },
+    {
+      "dataset_version": "phase4-synthetic-pilot-v1",
+      "question_id": "pilot-1-2",
+      "question": "À quel usage est destiné le dispositif Atlas ?",
+      "expected_answer": "collecte de flux",
+      "answerable": true,
+      "category": "french_paraphrase",
+      "human_review_status": "draft",
+      "adjudication_status": "pending",
+      "authorized_documents": [
+        {
+          "document_id": "pilot-1",
+          "filename": "pilot-1.pdf",
+          "source_fingerprint": "abc1452294e50b02f6794ce7e60aca4e8dd367ea66b1a843429177bcc9bef1a5",
+          "extraction_method": "pdf_text"
+        }
+      ],
+      "evidence": [
+        {
+          "document_id": "pilot-1",
+          "filename": "pilot-1.pdf",
+          "source_fingerprint": "abc1452294e50b02f6794ce7e60aca4e8dd367ea66b1a843429177bcc9bef1a5",
+          "extraction_method": "pdf_text",
+          "page": 1,
+          "supporting_text": "Atlas est un module fictif de collecte de flux. La limite de Atlas est de 12 requêtes.",
+          "evidence_group": "operation"
+        }
+      ]
+    },
+    {
+      "dataset_version": "phase4-synthetic-pilot-v1",
+      "question_id": "pilot-1-3",
+      "question": "Quelle limite indique le document pour Atlas ?",
+      "expected_answer": "12 requêtes",
+      "answerable": true,
+      "category": "numerical",
+      "human_review_status": "draft",
+      "adjudication_status": "pending",
+      "authorized_documents": [
+        {
+          "document_id": "pilot-1",
+          "filename": "pilot-1.pdf",
+          "source_fingerprint": "abc1452294e50b02f6794ce7e60aca4e8dd367ea66b1a843429177bcc9bef1a5",
+          "extraction_method": "pdf_text"
+        }
+      ],
+      "evidence": [
+        {
+          "document_id": "pilot-1",
+          "filename": "pilot-1.pdf",
+          "source_fingerprint": "abc1452294e50b02f6794ce7e60aca4e8dd367ea66b1a843429177bcc9bef1a5",
+          "extraction_method": "pdf_text",
+          "page": 1,
+          "supporting_text": "Atlas est un module fictif de collecte de flux. La limite de Atlas est de 12 requêtes.",
+          "evidence_group": "limit"
+        }
+      ]
+    },
+    {
+      "dataset_version": "phase4-synthetic-pilot-v1",
+      "question_id": "pilot-1-4",
+      "question": "Quels sont la limite et le mode de Atlas ?",
+      "expected_answer": "12 requêtes, mode échantillonnage.",
+      "answerable": true,
+      "category": "multiple_passages",
+      "human_review_status": "draft",
+      "adjudication_status": "pending",
+      "authorized_documents": [
+        {
+          "document_id": "pilot-1",
+          "filename": "pilot-1.pdf",
+          "source_fingerprint": "abc1452294e50b02f6794ce7e60aca4e8dd367ea66b1a843429177bcc9bef1a5",
+          "extraction_method": "pdf_text"
+        }
+      ],
+      "evidence": [
+        {
+          "document_id": "pilot-1",
+          "filename": "pilot-1.pdf",
+          "source_fingerprint": "abc1452294e50b02f6794ce7e60aca4e8dd367ea66b1a843429177bcc9bef1a5",
+          "extraction_method": "pdf_text",
+          "page": 1,
+          "supporting_text": "Atlas est un module fictif de collecte de flux. La limite de Atlas est de 12 requêtes.",
+          "evidence_group": "limit"
+        },
+        {
+          "document_id": "pilot-1",
+          "filename": "pilot-1.pdf",
+          "source_fingerprint": "abc1452294e50b02f6794ce7e60aca4e8dd367ea66b1a843429177bcc9bef1a5",
+          "extraction_method": "pdf_text",
+          "page": 2,
+          "supporting_text": "Atlas fonctionne en mode échantillonnage.",
+          "evidence_group": "mode"
+        }
+      ]
+    },
+    {
+      "dataset_version": "phase4-synthetic-pilot-v1",
+      "question_id": "pilot-1-5",
+      "question": "Quel code de maintenance utilise Atlas ?",
+      "expected_answer": "ZX100",
+      "answerable": true,
+      "category": "cross_language",
+      "human_review_status": "draft",
+      "adjudication_status": "pending",
+      "authorized_documents": [
+        {
+          "document_id": "pilot-1",
+          "filename": "pilot-1.pdf",
+          "source_fingerprint": "abc1452294e50b02f6794ce7e60aca4e8dd367ea66b1a843429177bcc9bef1a5",
+          "extraction_method": "pdf_text"
+        }
+      ],
+      "evidence": [
+        {
+          "document_id": "pilot-1",
+          "filename": "pilot-1.pdf",
+          "source_fingerprint": "abc1452294e50b02f6794ce7e60aca4e8dd367ea66b1a843429177bcc9bef1a5",
+          "extraction_method": "pdf_text",
+          "page": 3,
+          "supporting_text": "The Atlas maintenance code is ZX100.",
+          "evidence_group": "code"
+        }
+      ]
+    },
+    {
+      "dataset_version": "phase4-synthetic-pilot-v1",
+      "question_id": "pilot-1-6",
+      "question": "Qui a breveté Atlas en 2019 ?",
+      "expected_answer": null,
+      "answerable": false,
+      "category": "no_support",
+      "human_review_status": "draft",
+      "adjudication_status": "pending",
+      "authorized_documents": [
+        {
+          "document_id": "pilot-1",
+          "filename": "pilot-1.pdf",
+          "source_fingerprint": "abc1452294e50b02f6794ce7e60aca4e8dd367ea66b1a843429177bcc9bef1a5",
+          "extraction_method": "pdf_text"
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "dataset_version": "phase4-synthetic-pilot-v1",
+      "question_id": "pilot-2-1",
+      "question": "Quel est le mode de Boréal ?",
+      "expected_answer": "automatique",
+      "answerable": true,
+      "category": "technical_exact",
+      "human_review_status": "draft",
+      "adjudication_status": "pending",
+      "authorized_documents": [
+        {
+          "document_id": "pilot-2",
+          "filename": "pilot-2.pdf",
+          "source_fingerprint": "803469c69ddae3c85d3f80758afe634924b21cf8ccba543d5b013ead1d163cf1",
+          "extraction_method": "pdf_text"
+        }
+      ],
+      "evidence": [
+        {
+          "document_id": "pilot-2",
+          "filename": "pilot-2.pdf",
+          "source_fingerprint": "803469c69ddae3c85d3f80758afe634924b21cf8ccba543d5b013ead1d163cf1",
+          "extraction_method": "pdf_text",
+          "page": 2,
+          "supporting_text": "Boréal fonctionne en mode automatique.",
+          "evidence_group": "mode"
+        }
+      ]
+    },
+    {
+      "dataset_version": "phase4-synthetic-pilot-v1",
+      "question_id": "pilot-2-2",
+      "question": "À quel usage est destiné le dispositif Boréal ?",
+      "expected_answer": "contrôle thermique",
+      "answerable": true,
+      "category": "french_paraphrase",
+      "human_review_status": "draft",
+      "adjudication_status": "pending",
+      "authorized_documents": [
+        {
+          "document_id": "pilot-2",
+          "filename": "pilot-2.pdf",
+          "source_fingerprint": "803469c69ddae3c85d3f80758afe634924b21cf8ccba543d5b013ead1d163cf1",
+          "extraction_method": "pdf_text"
+        }
+      ],
+      "evidence": [
+        {
+          "document_id": "pilot-2",
+          "filename": "pilot-2.pdf",
+          "source_fingerprint": "803469c69ddae3c85d3f80758afe634924b21cf8ccba543d5b013ead1d163cf1",
+          "extraction_method": "pdf_text",
+          "page": 1,
+          "supporting_text": "Boréal est un module fictif de contrôle thermique. La limite de Boréal est de 18 millisecondes.",
+          "evidence_group": "operation"
+        }
+      ]
+    },
+    {
+      "dataset_version": "phase4-synthetic-pilot-v1",
+      "question_id": "pilot-2-3",
+      "question": "Quelle limite indique le document pour Boréal ?",
+      "expected_answer": "18 millisecondes",
+      "answerable": true,
+      "category": "numerical",
+      "human_review_status": "draft",
+      "adjudication_status": "pending",
+      "authorized_documents": [
+        {
+          "document_id": "pilot-2",
+          "filename": "pilot-2.pdf",
+          "source_fingerprint": "803469c69ddae3c85d3f80758afe634924b21cf8ccba543d5b013ead1d163cf1",
+          "extraction_method": "pdf_text"
+        }
+      ],
+      "evidence": [
+        {
+          "document_id": "pilot-2",
+          "filename": "pilot-2.pdf",
+          "source_fingerprint": "803469c69ddae3c85d3f80758afe634924b21cf8ccba543d5b013ead1d163cf1",
+          "extraction_method": "pdf_text",
+          "page": 1,
+          "supporting_text": "Boréal est un module fictif de contrôle thermique. La limite de Boréal est de 18 millisecondes.",
+          "evidence_group": "limit"
+        }
+      ]
+    },
+    {
+      "dataset_version": "phase4-synthetic-pilot-v1",
+      "question_id": "pilot-2-4",
+      "question": "Quels sont la limite et le mode de Boréal ?",
+      "expected_answer": "18 millisecondes, mode automatique.",
+      "answerable": true,
+      "category": "multiple_passages",
+      "human_review_status": "draft",
+      "adjudication_status": "pending",
+      "authorized_documents": [
+        {
+          "document_id": "pilot-2",
+          "filename": "pilot-2.pdf",
+          "source_fingerprint": "803469c69ddae3c85d3f80758afe634924b21cf8ccba543d5b013ead1d163cf1",
+          "extraction_method": "pdf_text"
+        }
+      ],
+      "evidence": [
+        {
+          "document_id": "pilot-2",
+          "filename": "pilot-2.pdf",
+          "source_fingerprint": "803469c69ddae3c85d3f80758afe634924b21cf8ccba543d5b013ead1d163cf1",
+          "extraction_method": "pdf_text",
+          "page": 1,
+          "supporting_text": "Boréal est un module fictif de contrôle thermique. La limite de Boréal est de 18 millisecondes.",
+          "evidence_group": "limit"
+        },
+        {
+          "document_id": "pilot-2",
+          "filename": "pilot-2.pdf",
+          "source_fingerprint": "803469c69ddae3c85d3f80758afe634924b21cf8ccba543d5b013ead1d163cf1",
+          "extraction_method": "pdf_text",
+          "page": 2,
+          "supporting_text": "Boréal fonctionne en mode automatique.",
+          "evidence_group": "mode"
+        }
+      ]
+    },
+    {
+      "dataset_version": "phase4-synthetic-pilot-v1",
+      "question_id": "pilot-2-5",
+      "question": "Quel code de maintenance utilise Boréal ?",
+      "expected_answer": "ZX101",
+      "answerable": true,
+      "category": "cross_language",
+      "human_review_status": "draft",
+      "adjudication_status": "pending",
+      "authorized_documents": [
+        {
+          "document_id": "pilot-2",
+          "filename": "pilot-2.pdf",
+          "source_fingerprint": "803469c69ddae3c85d3f80758afe634924b21cf8ccba543d5b013ead1d163cf1",
+          "extraction_method": "pdf_text"
+        }
+      ],
+      "evidence": [
+        {
+          "document_id": "pilot-2",
+          "filename": "pilot-2.pdf",
+          "source_fingerprint": "803469c69ddae3c85d3f80758afe634924b21cf8ccba543d5b013ead1d163cf1",
+          "extraction_method": "pdf_text",
+          "page": 3,
+          "supporting_text": "The Boréal maintenance code is ZX101.",
+          "evidence_group": "code"
+        }
+      ]
+    },
+    {
+      "dataset_version": "phase4-synthetic-pilot-v1",
+      "question_id": "pilot-2-6",
+      "question": "Qui a breveté Boréal en 2019 ?",
+      "expected_answer": null,
+      "answerable": false,
+      "category": "no_support",
+      "human_review_status": "draft",
+      "adjudication_status": "pending",
+      "authorized_documents": [
+        {
+          "document_id": "pilot-2",
+          "filename": "pilot-2.pdf",
+          "source_fingerprint": "803469c69ddae3c85d3f80758afe634924b21cf8ccba543d5b013ead1d163cf1",
+          "extraction_method": "pdf_text"
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "dataset_version": "phase4-synthetic-pilot-v1",
+      "question_id": "pilot-3-1",
+      "question": "Quel est le mode de Cirrus ?",
+      "expected_answer": "manuel",
+      "answerable": true,
+      "category": "technical_exact",
+      "human_review_status": "draft",
+      "adjudication_status": "pending",
+      "authorized_documents": [
+        {
+          "document_id": "pilot-3",
+          "filename": "pilot-3.png",
+          "source_fingerprint": "e9a575ab69c12be8c2f9916623bc7d0bb05e50671f17f579a0d02c75e1d85e5e",
+          "extraction_method": "indra_ocr_candidate"
+        }
+      ],
+      "evidence": [
+        {
+          "document_id": "pilot-3",
+          "filename": "pilot-3.png",
+          "source_fingerprint": "e9a575ab69c12be8c2f9916623bc7d0bb05e50671f17f579a0d02c75e1d85e5e",
+          "extraction_method": "indra_ocr_candidate",
+          "page": 1,
+          "supporting_text": "Cirrus fonctionne en mode manuel.",
+          "evidence_group": "mode"
+        }
+      ]
+    },
+    {
+      "dataset_version": "phase4-synthetic-pilot-v1",
+      "question_id": "pilot-3-2",
+      "question": "À quel usage est destiné le dispositif Cirrus ?",
+      "expected_answer": "transport de charge",
+      "answerable": true,
+      "category": "french_paraphrase",
+      "human_review_status": "draft",
+      "adjudication_status": "pending",
+      "authorized_documents": [
+        {
+          "document_id": "pilot-3",
+          "filename": "pilot-3.png",
+          "source_fingerprint": "e9a575ab69c12be8c2f9916623bc7d0bb05e50671f17f579a0d02c75e1d85e5e",
+          "extraction_method": "indra_ocr_candidate"
+        }
+      ],
+      "evidence": [
+        {
+          "document_id": "pilot-3",
+          "filename": "pilot-3.png",
+          "source_fingerprint": "e9a575ab69c12be8c2f9916623bc7d0bb05e50671f17f579a0d02c75e1d85e5e",
+          "extraction_method": "indra_ocr_candidate",
+          "page": 1,
+          "supporting_text": "Cirrus est un module fictif de transport de charge. La limite de Cirrus est de 24 kg.",
+          "evidence_group": "operation"
+        }
+      ]
+    },
+    {
+      "dataset_version": "phase4-synthetic-pilot-v1",
+      "question_id": "pilot-3-3",
+      "question": "Quelle limite indique le document pour Cirrus ?",
+      "expected_answer": "24 kg",
+      "answerable": true,
+      "category": "numerical",
+      "human_review_status": "draft",
+      "adjudication_status": "pending",
+      "authorized_documents": [
+        {
+          "document_id": "pilot-3",
+          "filename": "pilot-3.png",
+          "source_fingerprint": "e9a575ab69c12be8c2f9916623bc7d0bb05e50671f17f579a0d02c75e1d85e5e",
+          "extraction_method": "indra_ocr_candidate"
+        }
+      ],
+      "evidence": [
+        {
+          "document_id": "pilot-3",
+          "filename": "pilot-3.png",
+          "source_fingerprint": "e9a575ab69c12be8c2f9916623bc7d0bb05e50671f17f579a0d02c75e1d85e5e",
+          "extraction_method": "indra_ocr_candidate",
+          "page": 1,
+          "supporting_text": "Cirrus est un module fictif de transport de charge. La limite de Cirrus est de 24 kg.",
+          "evidence_group": "limit"
+        }
+      ]
+    },
+    {
+      "dataset_version": "phase4-synthetic-pilot-v1",
+      "question_id": "pilot-3-4",
+      "question": "Quels sont la limite et le mode de Cirrus ?",
+      "expected_answer": "24 kg, mode manuel.",
+      "answerable": true,
+      "category": "technical_exact",
+      "human_review_status": "draft",
+      "adjudication_status": "pending",
+      "authorized_documents": [
+        {
+          "document_id": "pilot-3",
+          "filename": "pilot-3.png",
+          "source_fingerprint": "e9a575ab69c12be8c2f9916623bc7d0bb05e50671f17f579a0d02c75e1d85e5e",
+          "extraction_method": "indra_ocr_candidate"
+        }
+      ],
+      "evidence": [
+        {
+          "document_id": "pilot-3",
+          "filename": "pilot-3.png",
+          "source_fingerprint": "e9a575ab69c12be8c2f9916623bc7d0bb05e50671f17f579a0d02c75e1d85e5e",
+          "extraction_method": "indra_ocr_candidate",
+          "page": 1,
+          "supporting_text": "Cirrus est un module fictif de transport de charge. La limite de Cirrus est de 24 kg.",
+          "evidence_group": "limit"
+        },
+        {
+          "document_id": "pilot-3",
+          "filename": "pilot-3.png",
+          "source_fingerprint": "e9a575ab69c12be8c2f9916623bc7d0bb05e50671f17f579a0d02c75e1d85e5e",
+          "extraction_method": "indra_ocr_candidate",
+          "page": 1,
+          "supporting_text": "Cirrus fonctionne en mode manuel.",
+          "evidence_group": "mode"
+        }
+      ]
+    },
+    {
+      "dataset_version": "phase4-synthetic-pilot-v1",
+      "question_id": "pilot-3-5",
+      "question": "Quel code de maintenance utilise Cirrus ?",
+      "expected_answer": "ZX102",
+      "answerable": true,
+      "category": "cross_language",
+      "human_review_status": "draft",
+      "adjudication_status": "pending",
+      "authorized_documents": [
+        {
+          "document_id": "pilot-3",
+          "filename": "pilot-3.png",
+          "source_fingerprint": "e9a575ab69c12be8c2f9916623bc7d0bb05e50671f17f579a0d02c75e1d85e5e",
+          "extraction_method": "indra_ocr_candidate"
+        }
+      ],
+      "evidence": [
+        {
+          "document_id": "pilot-3",
+          "filename": "pilot-3.png",
+          "source_fingerprint": "e9a575ab69c12be8c2f9916623bc7d0bb05e50671f17f579a0d02c75e1d85e5e",
+          "extraction_method": "indra_ocr_candidate",
+          "page": 1,
+          "supporting_text": "The Cirrus maintenance code is ZX102.",
+          "evidence_group": "code"
+        }
+      ]
+    },
+    {
+      "dataset_version": "phase4-synthetic-pilot-v1",
+      "question_id": "pilot-3-6",
+      "question": "Qui a breveté Cirrus en 2019 ?",
+      "expected_answer": null,
+      "answerable": false,
+      "category": "no_support",
+      "human_review_status": "draft",
+      "adjudication_status": "pending",
+      "authorized_documents": [
+        {
+          "document_id": "pilot-3",
+          "filename": "pilot-3.png",
+          "source_fingerprint": "e9a575ab69c12be8c2f9916623bc7d0bb05e50671f17f579a0d02c75e1d85e5e",
+          "extraction_method": "indra_ocr_candidate"
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "dataset_version": "phase4-synthetic-pilot-v1",
+      "question_id": "pilot-4-1",
+      "question": "Quel est le mode de Delta ?",
+      "expected_answer": "compact",
+      "answerable": true,
+      "category": "technical_exact",
+      "human_review_status": "draft",
+      "adjudication_status": "pending",
+      "authorized_documents": [
+        {
+          "document_id": "pilot-4",
+          "filename": "pilot-4.pdf",
+          "source_fingerprint": "a91ec02e6b6bab1eb2e0aec9d47e9c02160cc00fa1dff4adb111146a97acadb7",
+          "extraction_method": "pdf_text"
+        }
+      ],
+      "evidence": [
+        {
+          "document_id": "pilot-4",
+          "filename": "pilot-4.pdf",
+          "source_fingerprint": "a91ec02e6b6bab1eb2e0aec9d47e9c02160cc00fa1dff4adb111146a97acadb7",
+          "extraction_method": "pdf_text",
+          "page": 2,
+          "supporting_text": "Delta fonctionne en mode compact.",
+          "evidence_group": "mode"
+        }
+      ]
+    },
+    {
+      "dataset_version": "phase4-synthetic-pilot-v1",
+      "question_id": "pilot-4-2",
+      "question": "À quel usage est destiné le dispositif Delta ?",
+      "expected_answer": "encodage des vecteurs",
+      "answerable": true,
+      "category": "french_paraphrase",
+      "human_review_status": "draft",
+      "adjudication_status": "pending",
+      "authorized_documents": [
+        {
+          "document_id": "pilot-4",
+          "filename": "pilot-4.pdf",
+          "source_fingerprint": "a91ec02e6b6bab1eb2e0aec9d47e9c02160cc00fa1dff4adb111146a97acadb7",
+          "extraction_method": "pdf_text"
+        }
+      ],
+      "evidence": [
+        {
+          "document_id": "pilot-4",
+          "filename": "pilot-4.pdf",
+          "source_fingerprint": "a91ec02e6b6bab1eb2e0aec9d47e9c02160cc00fa1dff4adb111146a97acadb7",
+          "extraction_method": "pdf_text",
+          "page": 1,
+          "supporting_text": "Delta est un module fictif de encodage des vecteurs. La limite de Delta est de 32 dimensions.",
+          "evidence_group": "operation"
+        }
+      ]
+    },
+    {
+      "dataset_version": "phase4-synthetic-pilot-v1",
+      "question_id": "pilot-4-3",
+      "question": "Quelle limite indique le document pour Delta ?",
+      "expected_answer": "32 dimensions",
+      "answerable": true,
+      "category": "numerical",
+      "human_review_status": "draft",
+      "adjudication_status": "pending",
+      "authorized_documents": [
+        {
+          "document_id": "pilot-4",
+          "filename": "pilot-4.pdf",
+          "source_fingerprint": "a91ec02e6b6bab1eb2e0aec9d47e9c02160cc00fa1dff4adb111146a97acadb7",
+          "extraction_method": "pdf_text"
+        }
+      ],
+      "evidence": [
+        {
+          "document_id": "pilot-4",
+          "filename": "pilot-4.pdf",
+          "source_fingerprint": "a91ec02e6b6bab1eb2e0aec9d47e9c02160cc00fa1dff4adb111146a97acadb7",
+          "extraction_method": "pdf_text",
+          "page": 1,
+          "supporting_text": "Delta est un module fictif de encodage des vecteurs. La limite de Delta est de 32 dimensions.",
+          "evidence_group": "limit"
+        }
+      ]
+    },
+    {
+      "dataset_version": "phase4-synthetic-pilot-v1",
+      "question_id": "pilot-4-4",
+      "question": "Quels sont la limite et le mode de Delta ?",
+      "expected_answer": "32 dimensions, mode compact.",
+      "answerable": true,
+      "category": "multiple_passages",
+      "human_review_status": "draft",
+      "adjudication_status": "pending",
+      "authorized_documents": [
+        {
+          "document_id": "pilot-4",
+          "filename": "pilot-4.pdf",
+          "source_fingerprint": "a91ec02e6b6bab1eb2e0aec9d47e9c02160cc00fa1dff4adb111146a97acadb7",
+          "extraction_method": "pdf_text"
+        }
+      ],
+      "evidence": [
+        {
+          "document_id": "pilot-4",
+          "filename": "pilot-4.pdf",
+          "source_fingerprint": "a91ec02e6b6bab1eb2e0aec9d47e9c02160cc00fa1dff4adb111146a97acadb7",
+          "extraction_method": "pdf_text",
+          "page": 1,
+          "supporting_text": "Delta est un module fictif de encodage des vecteurs. La limite de Delta est de 32 dimensions.",
+          "evidence_group": "limit"
+        },
+        {
+          "document_id": "pilot-4",
+          "filename": "pilot-4.pdf",
+          "source_fingerprint": "a91ec02e6b6bab1eb2e0aec9d47e9c02160cc00fa1dff4adb111146a97acadb7",
+          "extraction_method": "pdf_text",
+          "page": 2,
+          "supporting_text": "Delta fonctionne en mode compact.",
+          "evidence_group": "mode"
+        }
+      ]
+    },
+    {
+      "dataset_version": "phase4-synthetic-pilot-v1",
+      "question_id": "pilot-4-5",
+      "question": "Quel code de maintenance utilise Delta ?",
+      "expected_answer": "ZX103",
+      "answerable": true,
+      "category": "cross_language",
+      "human_review_status": "draft",
+      "adjudication_status": "pending",
+      "authorized_documents": [
+        {
+          "document_id": "pilot-4",
+          "filename": "pilot-4.pdf",
+          "source_fingerprint": "a91ec02e6b6bab1eb2e0aec9d47e9c02160cc00fa1dff4adb111146a97acadb7",
+          "extraction_method": "pdf_text"
+        }
+      ],
+      "evidence": [
+        {
+          "document_id": "pilot-4",
+          "filename": "pilot-4.pdf",
+          "source_fingerprint": "a91ec02e6b6bab1eb2e0aec9d47e9c02160cc00fa1dff4adb111146a97acadb7",
+          "extraction_method": "pdf_text",
+          "page": 3,
+          "supporting_text": "The Delta maintenance code is ZX103.",
+          "evidence_group": "code"
+        }
+      ]
+    },
+    {
+      "dataset_version": "phase4-synthetic-pilot-v1",
+      "question_id": "pilot-4-6",
+      "question": "Qui a breveté Delta en 2019 ?",
+      "expected_answer": null,
+      "answerable": false,
+      "category": "no_support",
+      "human_review_status": "draft",
+      "adjudication_status": "pending",
+      "authorized_documents": [
+        {
+          "document_id": "pilot-4",
+          "filename": "pilot-4.pdf",
+          "source_fingerprint": "a91ec02e6b6bab1eb2e0aec9d47e9c02160cc00fa1dff4adb111146a97acadb7",
+          "extraction_method": "pdf_text"
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "dataset_version": "phase4-synthetic-pilot-v1",
+      "question_id": "pilot-5-1",
+      "question": "Quel est le mode de Équinoxe ?",
+      "expected_answer": "isolé",
+      "answerable": true,
+      "category": "technical_exact",
+      "human_review_status": "draft",
+      "adjudication_status": "pending",
+      "authorized_documents": [
+        {
+          "document_id": "pilot-5",
+          "filename": "pilot-5.pdf",
+          "source_fingerprint": "39bdb89f62a7505372f1170b28c30bc6b7653b76bbd91985b4bc9814e6463db1",
+          "extraction_method": "pdf_text"
+        }
+      ],
+      "evidence": [
+        {
+          "document_id": "pilot-5",
+          "filename": "pilot-5.pdf",
+          "source_fingerprint": "39bdb89f62a7505372f1170b28c30bc6b7653b76bbd91985b4bc9814e6463db1",
+          "extraction_method": "pdf_text",
+          "page": 2,
+          "supporting_text": "Équinoxe fonctionne en mode isolé.",
+          "evidence_group": "mode"
+        }
+      ]
+    },
+    {
+      "dataset_version": "phase4-synthetic-pilot-v1",
+      "question_id": "pilot-5-2",
+      "question": "À quel usage est destiné le dispositif Équinoxe ?",
+      "expected_answer": "validation de données",
+      "answerable": true,
+      "category": "french_paraphrase",
+      "human_review_status": "draft",
+      "adjudication_status": "pending",
+      "authorized_documents": [
+        {
+          "document_id": "pilot-5",
+          "filename": "pilot-5.pdf",
+          "source_fingerprint": "39bdb89f62a7505372f1170b28c30bc6b7653b76bbd91985b4bc9814e6463db1",
+          "extraction_method": "pdf_text"
+        }
+      ],
+      "evidence": [
+        {
+          "document_id": "pilot-5",
+          "filename": "pilot-5.pdf",
+          "source_fingerprint": "39bdb89f62a7505372f1170b28c30bc6b7653b76bbd91985b4bc9814e6463db1",
+          "extraction_method": "pdf_text",
+          "page": 1,
+          "supporting_text": "Équinoxe est un module fictif de validation de données. La limite de Équinoxe est de 48 exemples.",
+          "evidence_group": "operation"
+        }
+      ]
+    },
+    {
+      "dataset_version": "phase4-synthetic-pilot-v1",
+      "question_id": "pilot-5-3",
+      "question": "Quelle limite indique le document pour Équinoxe ?",
+      "expected_answer": "48 exemples",
+      "answerable": true,
+      "category": "numerical",
+      "human_review_status": "draft",
+      "adjudication_status": "pending",
+      "authorized_documents": [
+        {
+          "document_id": "pilot-5",
+          "filename": "pilot-5.pdf",
+          "source_fingerprint": "39bdb89f62a7505372f1170b28c30bc6b7653b76bbd91985b4bc9814e6463db1",
+          "extraction_method": "pdf_text"
+        }
+      ],
+      "evidence": [
+        {
+          "document_id": "pilot-5",
+          "filename": "pilot-5.pdf",
+          "source_fingerprint": "39bdb89f62a7505372f1170b28c30bc6b7653b76bbd91985b4bc9814e6463db1",
+          "extraction_method": "pdf_text",
+          "page": 1,
+          "supporting_text": "Équinoxe est un module fictif de validation de données. La limite de Équinoxe est de 48 exemples.",
+          "evidence_group": "limit"
+        }
+      ]
+    },
+    {
+      "dataset_version": "phase4-synthetic-pilot-v1",
+      "question_id": "pilot-5-4",
+      "question": "Quels sont la limite et le mode de Équinoxe ?",
+      "expected_answer": "48 exemples, mode isolé.",
+      "answerable": true,
+      "category": "multiple_passages",
+      "human_review_status": "draft",
+      "adjudication_status": "pending",
+      "authorized_documents": [
+        {
+          "document_id": "pilot-5",
+          "filename": "pilot-5.pdf",
+          "source_fingerprint": "39bdb89f62a7505372f1170b28c30bc6b7653b76bbd91985b4bc9814e6463db1",
+          "extraction_method": "pdf_text"
+        }
+      ],
+      "evidence": [
+        {
+          "document_id": "pilot-5",
+          "filename": "pilot-5.pdf",
+          "source_fingerprint": "39bdb89f62a7505372f1170b28c30bc6b7653b76bbd91985b4bc9814e6463db1",
+          "extraction_method": "pdf_text",
+          "page": 1,
+          "supporting_text": "Équinoxe est un module fictif de validation de données. La limite de Équinoxe est de 48 exemples.",
+          "evidence_group": "limit"
+        },
+        {
+          "document_id": "pilot-5",
+          "filename": "pilot-5.pdf",
+          "source_fingerprint": "39bdb89f62a7505372f1170b28c30bc6b7653b76bbd91985b4bc9814e6463db1",
+          "extraction_method": "pdf_text",
+          "page": 2,
+          "supporting_text": "Équinoxe fonctionne en mode isolé.",
+          "evidence_group": "mode"
+        }
+      ]
+    },
+    {
+      "dataset_version": "phase4-synthetic-pilot-v1",
+      "question_id": "pilot-5-5",
+      "question": "Quel code de maintenance utilise Équinoxe ?",
+      "expected_answer": "ZX104",
+      "answerable": true,
+      "category": "cross_language",
+      "human_review_status": "draft",
+      "adjudication_status": "pending",
+      "authorized_documents": [
+        {
+          "document_id": "pilot-5",
+          "filename": "pilot-5.pdf",
+          "source_fingerprint": "39bdb89f62a7505372f1170b28c30bc6b7653b76bbd91985b4bc9814e6463db1",
+          "extraction_method": "pdf_text"
+        }
+      ],
+      "evidence": [
+        {
+          "document_id": "pilot-5",
+          "filename": "pilot-5.pdf",
+          "source_fingerprint": "39bdb89f62a7505372f1170b28c30bc6b7653b76bbd91985b4bc9814e6463db1",
+          "extraction_method": "pdf_text",
+          "page": 3,
+          "supporting_text": "The Équinoxe maintenance code is ZX104.",
+          "evidence_group": "code"
+        }
+      ]
+    },
+    {
+      "dataset_version": "phase4-synthetic-pilot-v1",
+      "question_id": "pilot-5-6",
+      "question": "Qui a breveté Équinoxe en 2019 ?",
+      "expected_answer": null,
+      "answerable": false,
+      "category": "no_support",
+      "human_review_status": "draft",
+      "adjudication_status": "pending",
+      "authorized_documents": [
+        {
+          "document_id": "pilot-5",
+          "filename": "pilot-5.pdf",
+          "source_fingerprint": "39bdb89f62a7505372f1170b28c30bc6b7653b76bbd91985b4bc9814e6463db1",
+          "extraction_method": "pdf_text"
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "dataset_version": "phase4-synthetic-pilot-v1",
+      "question_id": "pilot-6-1",
+      "question": "Quel est le mode de Fjord ?",
+      "expected_answer": "annuel",
+      "answerable": true,
+      "category": "technical_exact",
+      "human_review_status": "draft",
+      "adjudication_status": "pending",
+      "authorized_documents": [
+        {
+          "document_id": "pilot-6",
+          "filename": "pilot-6.pdf",
+          "source_fingerprint": "b29867f442b88bb9bdb4f596ad2bbe38a35c08bd27c728eb57d186b9995f7c36",
+          "extraction_method": "pdf_text"
+        }
+      ],
+      "evidence": [
+        {
+          "document_id": "pilot-6",
+          "filename": "pilot-6.pdf",
+          "source_fingerprint": "b29867f442b88bb9bdb4f596ad2bbe38a35c08bd27c728eb57d186b9995f7c36",
+          "extraction_method": "pdf_text",
+          "page": 2,
+          "supporting_text": "Fjord fonctionne en mode annuel.",
+          "evidence_group": "mode"
+        }
+      ]
+    },
+    {
+      "dataset_version": "phase4-synthetic-pilot-v1",
+      "question_id": "pilot-6-2",
+      "question": "À quel usage est destiné le dispositif Fjord ?",
+      "expected_answer": "simulation budgétaire",
+      "answerable": true,
+      "category": "french_paraphrase",
+      "human_review_status": "draft",
+      "adjudication_status": "pending",
+      "authorized_documents": [
+        {
+          "document_id": "pilot-6",
+          "filename": "pilot-6.pdf",
+          "source_fingerprint": "b29867f442b88bb9bdb4f596ad2bbe38a35c08bd27c728eb57d186b9995f7c36",
+          "extraction_method": "pdf_text"
+        }
+      ],
+      "evidence": [
+        {
+          "document_id": "pilot-6",
+          "filename": "pilot-6.pdf",
+          "source_fingerprint": "b29867f442b88bb9bdb4f596ad2bbe38a35c08bd27c728eb57d186b9995f7c36",
+          "extraction_method": "pdf_text",
+          "page": 1,
+          "supporting_text": "Fjord est un module fictif de simulation budgétaire. La limite de Fjord est de 60 euros.",
+          "evidence_group": "operation"
+        }
+      ]
+    },
+    {
+      "dataset_version": "phase4-synthetic-pilot-v1",
+      "question_id": "pilot-6-3",
+      "question": "Quelle limite indique le document pour Fjord ?",
+      "expected_answer": "60 euros",
+      "answerable": true,
+      "category": "numerical",
+      "human_review_status": "draft",
+      "adjudication_status": "pending",
+      "authorized_documents": [
+        {
+          "document_id": "pilot-6",
+          "filename": "pilot-6.pdf",
+          "source_fingerprint": "b29867f442b88bb9bdb4f596ad2bbe38a35c08bd27c728eb57d186b9995f7c36",
+          "extraction_method": "pdf_text"
+        }
+      ],
+      "evidence": [
+        {
+          "document_id": "pilot-6",
+          "filename": "pilot-6.pdf",
+          "source_fingerprint": "b29867f442b88bb9bdb4f596ad2bbe38a35c08bd27c728eb57d186b9995f7c36",
+          "extraction_method": "pdf_text",
+          "page": 1,
+          "supporting_text": "Fjord est un module fictif de simulation budgétaire. La limite de Fjord est de 60 euros.",
+          "evidence_group": "limit"
+        }
+      ]
+    },
+    {
+      "dataset_version": "phase4-synthetic-pilot-v1",
+      "question_id": "pilot-6-4",
+      "question": "Quels sont la limite et le mode de Fjord ?",
+      "expected_answer": "60 euros, mode annuel.",
+      "answerable": true,
+      "category": "multiple_passages",
+      "human_review_status": "draft",
+      "adjudication_status": "pending",
+      "authorized_documents": [
+        {
+          "document_id": "pilot-6",
+          "filename": "pilot-6.pdf",
+          "source_fingerprint": "b29867f442b88bb9bdb4f596ad2bbe38a35c08bd27c728eb57d186b9995f7c36",
+          "extraction_method": "pdf_text"
+        }
+      ],
+      "evidence": [
+        {
+          "document_id": "pilot-6",
+          "filename": "pilot-6.pdf",
+          "source_fingerprint": "b29867f442b88bb9bdb4f596ad2bbe38a35c08bd27c728eb57d186b9995f7c36",
+          "extraction_method": "pdf_text",
+          "page": 1,
+          "supporting_text": "Fjord est un module fictif de simulation budgétaire. La limite de Fjord est de 60 euros.",
+          "evidence_group": "limit"
+        },
+        {
+          "document_id": "pilot-6",
+          "filename": "pilot-6.pdf",
+          "source_fingerprint": "b29867f442b88bb9bdb4f596ad2bbe38a35c08bd27c728eb57d186b9995f7c36",
+          "extraction_method": "pdf_text",
+          "page": 2,
+          "supporting_text": "Fjord fonctionne en mode annuel.",
+          "evidence_group": "mode"
+        }
+      ]
+    },
+    {
+      "dataset_version": "phase4-synthetic-pilot-v1",
+      "question_id": "pilot-6-5",
+      "question": "Quel code de maintenance utilise Fjord ?",
+      "expected_answer": "ZX105",
+      "answerable": true,
+      "category": "cross_language",
+      "human_review_status": "draft",
+      "adjudication_status": "pending",
+      "authorized_documents": [
+        {
+          "document_id": "pilot-6",
+          "filename": "pilot-6.pdf",
+          "source_fingerprint": "b29867f442b88bb9bdb4f596ad2bbe38a35c08bd27c728eb57d186b9995f7c36",
+          "extraction_method": "pdf_text"
+        }
+      ],
+      "evidence": [
+        {
+          "document_id": "pilot-6",
+          "filename": "pilot-6.pdf",
+          "source_fingerprint": "b29867f442b88bb9bdb4f596ad2bbe38a35c08bd27c728eb57d186b9995f7c36",
+          "extraction_method": "pdf_text",
+          "page": 3,
+          "supporting_text": "The Fjord maintenance code is ZX105.",
+          "evidence_group": "code"
+        }
+      ]
+    },
+    {
+      "dataset_version": "phase4-synthetic-pilot-v1",
+      "question_id": "pilot-6-6",
+      "question": "Qui a breveté Fjord en 2019 ?",
+      "expected_answer": null,
+      "answerable": false,
+      "category": "no_support",
+      "human_review_status": "draft",
+      "adjudication_status": "pending",
+      "authorized_documents": [
+        {
+          "document_id": "pilot-6",
+          "filename": "pilot-6.pdf",
+          "source_fingerprint": "b29867f442b88bb9bdb4f596ad2bbe38a35c08bd27c728eb57d186b9995f7c36",
+          "extraction_method": "pdf_text"
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "dataset_version": "phase4-synthetic-pilot-v1",
+      "question_id": "pilot-comparison",
+      "question": "Quelles sont les deux limites indiquées pour Atlas et Boréal ?",
+      "expected_answer": "Atlas : 12 requêtes. Boréal : 18 millisecondes.",
+      "answerable": true,
+      "category": "multiple_documents",
+      "human_review_status": "draft",
+      "adjudication_status": "pending",
+      "authorized_documents": [
+        {
+          "filename": "pilot-1.pdf",
+          "document_id": "pilot-1",
+          "source_fingerprint": "abc1452294e50b02f6794ce7e60aca4e8dd367ea66b1a843429177bcc9bef1a5",
+          "extraction_method": "pdf_text"
+        },
+        {
+          "filename": "pilot-2.pdf",
+          "document_id": "pilot-2",
+          "source_fingerprint": "803469c69ddae3c85d3f80758afe634924b21cf8ccba543d5b013ead1d163cf1",
+          "extraction_method": "pdf_text"
+        }
+      ],
+      "evidence": [
+        {
+          "document_id": "pilot-1",
+          "filename": "pilot-1.pdf",
+          "source_fingerprint": "abc1452294e50b02f6794ce7e60aca4e8dd367ea66b1a843429177bcc9bef1a5",
+          "extraction_method": "pdf_text",
+          "page": 1,
+          "text": "Atlas est un module fictif de collecte de flux. La limite de Atlas est de 12 requêtes.",
+          "supporting_text": "Atlas est un module fictif de collecte de flux. La limite de Atlas est de 12 requêtes.",
+          "evidence_group": "pilot-1"
+        },
+        {
+          "document_id": "pilot-2",
+          "filename": "pilot-2.pdf",
+          "source_fingerprint": "803469c69ddae3c85d3f80758afe634924b21cf8ccba543d5b013ead1d163cf1",
+          "extraction_method": "pdf_text",
+          "page": 1,
+          "text": "Boréal est un module fictif de contrôle thermique. La limite de Boréal est de 18 millisecondes.",
+          "supporting_text": "Boréal est un module fictif de contrôle thermique. La limite de Boréal est de 18 millisecondes.",
+          "evidence_group": "pilot-2"
+        }
+      ]
+    }
+  ]
+}

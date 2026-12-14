@@ -1,0 +1,33 @@
+{
+  "split": "validation",
+  "seed": 42,
+  "queries": 300,
+  "passages": 2438,
+  "metrics": {
+    "V2_extended": {
+      "Recall@1": 0.14,
+      "Recall@5": 0.275,
+      "MRR@10": 0.204,
+      "nDCG@10": 0.2417
+    },
+    "V3_control": {
+      "Recall@1": 0.15,
+      "Recall@5": 0.29,
+      "MRR@10": 0.2121,
+      "nDCG@10": 0.2488
+    },
+    "V3_mined": {
+      "Recall@1": 0.1367,
+      "Recall@5": 0.2933,
+      "MRR@10": 0.2058,
+      "nDCG@10": 0.244
+    },
+    "BM25": {
+      "Recall@1": 0.64,
+      "Recall@5": 0.8667,
+      "MRR@10": 0.7372,
+      "nDCG@10": 0.7734
+    }
+  },
+  "note": "Unjudged mined negatives may include relevant passages; evaluation labels are incomplete."
+}

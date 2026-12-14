@@ -1,0 +1,19 @@
+{
+  "base_plan": "reports/phase6/training-plan.json",
+  "pool": "D100",
+  "steps": 6250,
+  "validation_every": 250,
+  "seed_triplets": [[44, 4242, 1044], [45, 4243, 1045]],
+  "reuse_seed44_controls": ["full-bigru-d100", "full-transformer-d100"],
+  "compact": {"width": 64, "heads": 4, "layers": 2, "feedforward": 128, "output_dim": 128},
+  "primary": "replacement_development",
+  "compact_milestones": {
+    "minimum_recall5_delta_vs_full": -0.02,
+    "minimum_indexing_rate_ratio_vs_full": 1.5,
+    "minimum_mrr10_and_ndcg10_delta_vs_full": -0.02,
+    "minimum_recall5_delta_vs_bigru_exclusive": 0,
+    "maximum_parameter_difference_fraction_vs_bigru": 0.05
+  },
+  "bootstrap": "paired queries conditional on fixed seeds, 2000 replicates, seed 42",
+  "original_heldout": "excluded from this protocol"
+}

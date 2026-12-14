@@ -1,0 +1,42 @@
+{
+  "source_pages": [
+    "Spark SQL uses batch label 311 in this synthetic manual.",
+    "The toy index contains 17 archived records."
+  ],
+  "questions": [
+    {
+      "dataset_version": "synthetic-v1",
+      "question_id": "s1",
+      "question": "Quelle etiquette utilise Spark SQL ?",
+      "expected_answer": "311",
+      "answerable": true,
+      "category": "technical_exact",
+      "human_review_status": "synthetic",
+      "evidence": [
+        {"document_id": "synthetic-manual", "page": 1, "supporting_text": "batch label 311"}
+      ]
+    },
+    {
+      "dataset_version": "synthetic-v1",
+      "question_id": "s2",
+      "question": "Combien d'enregistrements sont archives ?",
+      "expected_answer": "17",
+      "answerable": true,
+      "category": "numerical",
+      "human_review_status": "synthetic",
+      "evidence": [
+        {"document_id": "synthetic-manual", "page": 2, "supporting_text": "17 archived records"}
+      ]
+    },
+    {
+      "dataset_version": "synthetic-v1",
+      "question_id": "s3",
+      "question": "Que contient le chapitre neuf ?",
+      "expected_answer": null,
+      "answerable": false,
+      "category": "no_support",
+      "human_review_status": "synthetic",
+      "evidence": []
+    }
+  ]
+}

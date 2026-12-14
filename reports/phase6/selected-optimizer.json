@@ -1,0 +1,48 @@
+{
+  "learning_rate": 0.001,
+  "rates": {
+    "0.0001": {
+      "bigru": {
+        "initial_loss": 2.8351657390594482,
+        "final_loss": 2.520585775375366,
+        "relative_drop": 0.11095646344415912,
+        "all_gradient_norms_positive": true
+      },
+      "transformer": {
+        "initial_loss": 2.4772138595581055,
+        "final_loss": 1.0585813522338867,
+        "relative_drop": 0.5726726022666769,
+        "all_gradient_norms_positive": true
+      }
+    },
+    "0.0003": {
+      "bigru": {
+        "initial_loss": 2.8351657390594482,
+        "final_loss": 1.8486521244049072,
+        "relative_drop": 0.34795624152181376,
+        "all_gradient_norms_positive": true
+      },
+      "transformer": {
+        "initial_loss": 2.4772138595581055,
+        "final_loss": 0.09131854772567749,
+        "relative_drop": 0.9631365909837243,
+        "all_gradient_norms_positive": true
+      }
+    },
+    "0.001": {
+      "bigru": {
+        "initial_loss": 2.8351657390594482,
+        "final_loss": 0.21991103887557983,
+        "relative_drop": 0.9224345032652186,
+        "all_gradient_norms_positive": true
+      },
+      "transformer": {
+        "initial_loss": 2.4772138595581055,
+        "final_loss": 0.013279080390930176,
+        "relative_drop": 0.9946395098914476,
+        "all_gradient_norms_positive": true
+      }
+    }
+  },
+  "selection": "training-only mean relative objective drop"
+}

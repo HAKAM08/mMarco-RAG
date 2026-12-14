@@ -1,0 +1,31 @@
+name: pfa-phase1c-mongo
+services:
+  phase1c-mongodb:
+    image: ${PFA_PHASE1C_MONGO_IMAGE:-mongo:8.0}
+    pull_policy: never
+    restart: "no"
+    command: ["mongod", "--replSet", "pfa-phase1c-rs", "--bind_ip_all"]
+    ports:
+      - "127.0.0.1:27183:27017"
+    tmpfs:
+      - /data/db
+      - /data/configdb
+    healthcheck:
+      test:
+        - CMD
+        - mongosh
+        - --quiet
+        - --norc
+        - mongodb://127.0.0.1:27017/admin?directConnection=true
+        - --eval
+        - >-
+          const state = db.hello();
+          if (!state.setName) {
+            rs.initiate({_id:"pfa-phase1c-rs",members:[{_id:0,host:"phase1c-mongodb:27017"}]});
+          }
+          const ready = db.hello();
+          quit(ready.setName === "pfa-phase1c-rs" && ready.isWritablePrimary ? 0 : 1);
+      interval: 3s
+      timeout: 5s
+      retries: 30
+      start_period: 10s

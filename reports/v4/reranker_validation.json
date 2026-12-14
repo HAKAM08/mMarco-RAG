@@ -1,0 +1,47 @@
+{
+  "split": "validation",
+  "queries": 300,
+  "candidate_passages": 2438,
+  "bm25_pool_size": 20,
+  "checkpoint": "checkpoints\\v4_reranker\\best.pt",
+  "baseline": {
+    "Recall@1": 0.64,
+    "Recall@5": 0.8667,
+    "MRR@10": 0.7372,
+    "nDCG@10": 0.7734
+  },
+  "oracle_recall_at_5": 0.9167,
+  "candidate_rank_mixtures": {
+    "BM25_plus_reranker_rank_alpha_0": {
+      "Recall@1": 0.64,
+      "Recall@5": 0.8667,
+      "MRR@10": 0.7372,
+      "nDCG@10": 0.7734
+    },
+    "BM25_plus_reranker_rank_alpha_0.1": {
+      "Recall@1": 0.6467,
+      "Recall@5": 0.86,
+      "MRR@10": 0.7398,
+      "nDCG@10": 0.7752
+    },
+    "BM25_plus_reranker_rank_alpha_0.25": {
+      "Recall@1": 0.585,
+      "Recall@5": 0.8367,
+      "MRR@10": 0.6985,
+      "nDCG@10": 0.7456
+    },
+    "BM25_plus_reranker_rank_alpha_0.5": {
+      "Recall@1": 0.435,
+      "Recall@5": 0.7467,
+      "MRR@10": 0.5788,
+      "nDCG@10": 0.6455
+    },
+    "BM25_plus_reranker_rank_alpha_1": {
+      "Recall@1": 0.1733,
+      "Recall@5": 0.51,
+      "MRR@10": 0.3269,
+      "nDCG@10": 0.4216
+    }
+  },
+  "caution": "Validation exploratory blends; do not choose and report an alpha on this set as an unbiased test result. Annotated relevance is incomplete."
+}

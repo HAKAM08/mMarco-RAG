@@ -1,0 +1,436 @@
+{
+  "llm": {
+    "status": "available",
+    "available": true,
+    "provider": "ollama",
+    "model": "qwen2.5:3b"
+  },
+  "checks": {
+    "original_bytes": true,
+    "missing_embedding_fallback": true,
+    "published_v7-bigru": true,
+    "published_v7-compact": true,
+    "compatible_hybrid": true,
+    "idempotent_submission": true,
+    "cancelled_without_result": true,
+    "conversation_persisted": true,
+    "direct_claims": true,
+    "direct_source": true,
+    "follow_up_claims": true,
+    "follow_up_source": true,
+    "expansion_claims": false,
+    "contextual_retrieval": true,
+    "unsupported_abstention": true,
+    "other_list_empty": true,
+    "other_open_denied": true,
+    "other_embeddings_denied": true,
+    "other_document_reindex_denied": true,
+    "other_original_denied": true,
+    "other_regenerate_denied": true,
+    "other_expand_denied": true,
+    "csrf_required": true
+  },
+  "v7-bigru_reindex_ms": 2038.07,
+  "v7-compact_reindex_ms": 2504.7,
+  "cases": {
+    "direct": {
+      "id": "afef6b908dba46118c46ad891af04a31",
+      "role": "assistant",
+      "status": "completed",
+      "stage": "final",
+      "created_at": "2026-12-12T21:21:09.459197+00:00",
+      "request": {
+        "question": "Quel composant Apache Spark traite les donnees en temps reel ?",
+        "document_id": "cee5ca708337b72fd7178b6b8abdc3184187d4508108785a772e87b1d29cc037",
+        "mode": "bm25",
+        "top_k": 10,
+        "verify_support": false,
+        "model": "v7-bigru",
+        "detail": "concise",
+        "contextual": true,
+        "recover_evidence": false,
+        "reformulate": false,
+        "submission_id": "03b878dd0eaf476497dd26f67b39f71f"
+      },
+      "previous_question": null,
+      "parent_id": null,
+      "action": "answer",
+      "result": {
+        "answer_id": "0c6bc8fd-8db1-4c0a-a7b0-630352b85782",
+        "question": "Quel composant Apache Spark traite les donnees en temps reel ?",
+        "status": "answered",
+        "answer": "Apache Spark utilise Structured Streaming pour traiter les données en temps réel. [S1]",
+        "reason": null,
+        "citations": [
+          {
+            "citation_id": "S1",
+            "document_id": "cee5ca708337b72fd7178b6b8abdc3184187d4508108785a772e87b1d29cc037",
+            "generation_id": "2de4450901324c3789c9744356cc288f",
+            "chunk_id": "cee5ca708337b72fd7178b6b8abdc3184187d4508108785a772e87b1d29cc037:p1:c0",
+            "filename": "spark.pdf",
+            "page": 1,
+            "extraction_method": "pdf_text",
+            "supporting_excerpt": "Apache Spark utilise Structured Streaming pour traiter les donnees en temps reel.",
+            "truncated": false
+          }
+        ],
+        "claims": [
+          {
+            "text": "Apache Spark utilise Structured Streaming pour traiter les données en temps réel.",
+            "evidence_ids": [
+              "S1"
+            ],
+            "claim_id": "C1",
+            "verification": "source_validated",
+            "findings": []
+          }
+        ],
+        "partial": false,
+        "conflict": false,
+        "retrieval": {
+          "requested_mode": "bm25",
+          "effective_mode": "bm25",
+          "top_k": 10,
+          "candidate_count": 3,
+          "context_passage_count": 3,
+          "fallback_reason": null,
+          "omitted_ranks": {},
+          "truncated_ranks": [],
+          "estimated_input_tokens": 1406,
+          "routing": null
+        },
+        "generation": {
+          "provider": "ollama",
+          "model": "qwen2.5:3b",
+          "prompt_version": "fr-claims-v1-concise",
+          "duration_ms": 25142.58,
+          "input_tokens": 304,
+          "output_tokens": 41,
+          "model_load_ms": 7202.874,
+          "tokens_per_second": 7.779
+        },
+        "timings": {
+          "snapshot_ms": 1.501,
+          "retrieval_ms": 0.252,
+          "context_ms": 0.49,
+          "parsing_ms": 0.149,
+          "citation_validation_ms": 0.611,
+          "semantic_verification_ms": null,
+          "total_ms": 25241.683
+        }
+      },
+      "retrieval_rounds": 1,
+      "generations": [
+        [
+          "cee5ca708337b72fd7178b6b8abdc3184187d4508108785a772e87b1d29cc037",
+          "2de4450901324c3789c9744356cc288f"
+        ]
+      ],
+      "observed_stages": [
+        "searching",
+        "generating",
+        "final"
+      ],
+      "wall_ms": 25520.29
+    },
+    "follow_up": {
+      "id": "fcf59d0425324d74a8cf0bf79f09f9e2",
+      "role": "assistant",
+      "status": "completed",
+      "stage": "final",
+      "created_at": "2026-12-12T21:21:35.043711+00:00",
+      "request": {
+        "question": "Et comment gere-t-il les pannes ?",
+        "document_id": "cee5ca708337b72fd7178b6b8abdc3184187d4508108785a772e87b1d29cc037",
+        "mode": "bm25",
+        "top_k": 10,
+        "verify_support": false,
+        "model": "v7-bigru",
+        "detail": "detailed",
+        "contextual": true,
+        "recover_evidence": false,
+        "reformulate": true,
+        "submission_id": "487da668c54f4d9fb1410299a8bbf9cf"
+      },
+      "previous_question": "Quel composant Apache Spark traite les donnees en temps reel ?",
+      "parent_id": null,
+      "action": "answer",
+      "retrieval_query": "comment gère-t-il les pannes dans apache spark",
+      "result": {
+        "answer_id": "e862a413-55b2-4544-8490-d75075336e16",
+        "question": "Et comment gere-t-il les pannes ?",
+        "status": "answered",
+        "answer": "Apache Spark gère les pannes avec des points de contrôle (checkpointing). [S1]\nApache Spark conserve les offsets des flux dans le journal des points de contrôle. [S2]\nApache Spark utilise Structured Streaming pour traiter les données en temps réel. [S3]",
+        "reason": null,
+        "citations": [
+          {
+            "citation_id": "S1",
+            "document_id": "cee5ca708337b72fd7178b6b8abdc3184187d4508108785a772e87b1d29cc037",
+            "generation_id": "2de4450901324c3789c9744356cc288f",
+            "chunk_id": "cee5ca708337b72fd7178b6b8abdc3184187d4508108785a772e87b1d29cc037:p2:c0",
+            "filename": "spark.pdf",
+            "page": 2,
+            "extraction_method": "pdf_text",
+            "supporting_excerpt": "Apache Spark gere les pannes avec des points de controle (checkpointing).",
+            "truncated": false
+          },
+          {
+            "citation_id": "S2",
+            "document_id": "cee5ca708337b72fd7178b6b8abdc3184187d4508108785a772e87b1d29cc037",
+            "generation_id": "2de4450901324c3789c9744356cc288f",
+            "chunk_id": "cee5ca708337b72fd7178b6b8abdc3184187d4508108785a772e87b1d29cc037:p3:c0",
+            "filename": "spark.pdf",
+            "page": 3,
+            "extraction_method": "pdf_text",
+            "supporting_excerpt": "Apache Spark conserve les offsets des flux dans le journal des points de controle.",
+            "truncated": false
+          },
+          {
+            "citation_id": "S3",
+            "document_id": "cee5ca708337b72fd7178b6b8abdc3184187d4508108785a772e87b1d29cc037",
+            "generation_id": "2de4450901324c3789c9744356cc288f",
+            "chunk_id": "cee5ca708337b72fd7178b6b8abdc3184187d4508108785a772e87b1d29cc037:p1:c0",
+            "filename": "spark.pdf",
+            "page": 1,
+            "extraction_method": "pdf_text",
+            "supporting_excerpt": "Apache Spark utilise Structured Streaming pour traiter les donnees en temps reel.",
+            "truncated": false
+          }
+        ],
+        "claims": [
+          {
+            "text": "Apache Spark gère les pannes avec des points de contrôle (checkpointing).",
+            "evidence_ids": [
+              "S1"
+            ],
+            "claim_id": "C1",
+            "verification": "source_validated",
+            "findings": []
+          },
+          {
+            "text": "Apache Spark conserve les offsets des flux dans le journal des points de contrôle.",
+            "evidence_ids": [
+              "S2"
+            ],
+            "claim_id": "C2",
+            "verification": "source_validated",
+            "findings": []
+          },
+          {
+            "text": "Apache Spark utilise Structured Streaming pour traiter les données en temps réel.",
+            "evidence_ids": [
+              "S3"
+            ],
+            "claim_id": "C3",
+            "verification": "source_validated",
+            "findings": []
+          }
+        ],
+        "partial": false,
+        "conflict": false,
+        "retrieval": {
+          "requested_mode": "bm25",
+          "effective_mode": "bm25",
+          "top_k": 10,
+          "candidate_count": 3,
+          "context_passage_count": 3,
+          "fallback_reason": null,
+          "omitted_ranks": {},
+          "truncated_ranks": [],
+          "estimated_input_tokens": 1409,
+          "routing": null
+        },
+        "generation": {
+          "provider": "ollama",
+          "model": "qwen2.5:3b",
+          "prompt_version": "fr-claims-v1-detailed",
+          "duration_ms": 22054.395,
+          "input_tokens": 302,
+          "output_tokens": 93,
+          "model_load_ms": 4.633,
+          "tokens_per_second": 6.245
+        },
+        "timings": {
+          "snapshot_ms": 0.801,
+          "retrieval_ms": 0.253,
+          "context_ms": 0.28,
+          "parsing_ms": 0.071,
+          "citation_validation_ms": 0.254,
+          "semantic_verification_ms": null,
+          "total_ms": 28649.079
+        }
+      },
+      "retrieval_rounds": 1,
+      "generations": [
+        [
+          "cee5ca708337b72fd7178b6b8abdc3184187d4508108785a772e87b1d29cc037",
+          "2de4450901324c3789c9744356cc288f"
+        ]
+      ],
+      "observed_stages": [
+        "analyzing",
+        "reformulating",
+        "generating",
+        "final"
+      ],
+      "wall_ms": 28908.4
+    },
+    "expansion": {
+      "id": "b1b10a360e8e42cf8a93172e23f6d171",
+      "role": "assistant",
+      "status": "completed",
+      "stage": "final",
+      "created_at": "2026-12-12T21:22:04.009823+00:00",
+      "request": {
+        "question": "Quel composant Apache Spark traite les donnees en temps reel ?",
+        "document_id": "cee5ca708337b72fd7178b6b8abdc3184187d4508108785a772e87b1d29cc037",
+        "mode": "bm25",
+        "top_k": 10,
+        "verify_support": false,
+        "model": "v7-bigru",
+        "detail": "comprehensive",
+        "contextual": true,
+        "recover_evidence": false,
+        "reformulate": false,
+        "submission_id": "11e7f8a17a374553bc51e450e69ee5b9"
+      },
+      "previous_question": null,
+      "parent_id": "afef6b908dba46118c46ad891af04a31",
+      "action": "expand",
+      "result": {
+        "answer_id": "60134860-f62b-4fc4-8207-a24ed316d7b6",
+        "question": "Quel composant Apache Spark traite les donnees en temps reel ?",
+        "status": "insufficient_evidence",
+        "answer": "Les passages consultés ne suffisent pas pour répondre de manière fiable à cette question.",
+        "reason": "model_abstained",
+        "citations": [],
+        "claims": [],
+        "partial": false,
+        "conflict": false,
+        "retrieval": {
+          "requested_mode": "bm25",
+          "effective_mode": "bm25",
+          "top_k": 10,
+          "candidate_count": 2,
+          "context_passage_count": 2,
+          "fallback_reason": null,
+          "omitted_ranks": {},
+          "truncated_ranks": [],
+          "estimated_input_tokens": 1366,
+          "routing": null
+        },
+        "generation": {
+          "provider": "ollama",
+          "model": "qwen2.5:3b",
+          "prompt_version": "fr-claims-v1-comprehensive-expansion",
+          "duration_ms": 8454.366,
+          "input_tokens": 280,
+          "output_tokens": 14,
+          "model_load_ms": 12.919,
+          "tokens_per_second": 6.772
+        },
+        "timings": {
+          "snapshot_ms": 0.781,
+          "retrieval_ms": 0.762,
+          "context_ms": 0.226,
+          "parsing_ms": 0.035,
+          "citation_validation_ms": 0.041,
+          "semantic_verification_ms": null,
+          "total_ms": 8593.412
+        }
+      },
+      "retrieval_rounds": 2,
+      "generations": [
+        [
+          "cee5ca708337b72fd7178b6b8abdc3184187d4508108785a772e87b1d29cc037",
+          "2de4450901324c3789c9744356cc288f"
+        ]
+      ],
+      "observed_stages": [
+        "analyzing",
+        "generating",
+        "final"
+      ],
+      "wall_ms": 8829.18
+    },
+    "unsupported": {
+      "id": "8cff44b9e0084c6097d722ff5c8e9b19",
+      "role": "assistant",
+      "status": "completed",
+      "stage": "final",
+      "created_at": "2026-12-12T21:22:12.977724+00:00",
+      "request": {
+        "question": "Quel est le budget annuel du projet Apache Spark ?",
+        "document_id": "cee5ca708337b72fd7178b6b8abdc3184187d4508108785a772e87b1d29cc037",
+        "mode": "bm25",
+        "top_k": 10,
+        "verify_support": false,
+        "model": "v7-bigru",
+        "detail": null,
+        "contextual": true,
+        "recover_evidence": false,
+        "reformulate": false,
+        "submission_id": "b3e7cedcad3b4091879d1645405ff0c1"
+      },
+      "previous_question": "Et comment gere-t-il les pannes ?",
+      "parent_id": null,
+      "action": "answer",
+      "result": {
+        "answer_id": "a65c0e94-6fac-4017-97a5-1766f47eaf11",
+        "question": "Quel est le budget annuel du projet Apache Spark ?",
+        "status": "insufficient_evidence",
+        "answer": "Les passages consultés ne suffisent pas pour répondre de manière fiable à cette question.",
+        "reason": "model_abstained",
+        "citations": [],
+        "claims": [],
+        "partial": false,
+        "conflict": false,
+        "retrieval": {
+          "requested_mode": "bm25",
+          "effective_mode": "bm25",
+          "top_k": 10,
+          "candidate_count": 3,
+          "context_passage_count": 3,
+          "fallback_reason": null,
+          "omitted_ranks": {},
+          "truncated_ranks": [],
+          "estimated_input_tokens": 1335,
+          "routing": null
+        },
+        "generation": {
+          "provider": "ollama",
+          "model": "qwen2.5:3b",
+          "prompt_version": "fr-claims-v1",
+          "duration_ms": 9437.959,
+          "input_tokens": 289,
+          "output_tokens": 14,
+          "model_load_ms": 30.538,
+          "tokens_per_second": 6.197
+        },
+        "timings": {
+          "snapshot_ms": 0.716,
+          "retrieval_ms": 0.164,
+          "context_ms": 0.262,
+          "parsing_ms": 0.041,
+          "citation_validation_ms": 0.054,
+          "semantic_verification_ms": null,
+          "total_ms": 9545.46
+        }
+      },
+      "retrieval_rounds": 1,
+      "generations": [
+        [
+          "cee5ca708337b72fd7178b6b8abdc3184187d4508108785a772e87b1d29cc037",
+          "2de4450901324c3789c9744356cc288f"
+        ]
+      ],
+      "observed_stages": [
+        "analyzing",
+        "generating",
+        "final"
+      ],
+      "wall_ms": 9800.94
+    }
+  },
+  "status": "failed"
+}

@@ -1,0 +1,128 @@
+{
+  "dataset": "spark-synthetic-pdf-v1",
+  "execution_status": "passed",
+  "health": {
+    "status": "available",
+    "available": true,
+    "provider": "ollama",
+    "model": "qwen2.5:3b"
+  },
+  "settings": {
+    "provider": "ollama",
+    "model": "qwen2.5:3b",
+    "timeout_seconds": 180,
+    "connect_seconds": 2,
+    "context_window": 4096,
+    "max_output_tokens": 384,
+    "temperature": 0.1,
+    "evidence_budget": 2400,
+    "max_passages": 5
+  },
+  "upload": {
+    "document_id": "b2c0c8e86438735c8f037d8b87792003166eefcabf0f66aa6c421baa81c9b807",
+    "filename": "spark-synthetique.pdf",
+    "pages_with_text": 2,
+    "chunks": 2,
+    "embedding_dimensions": 128,
+    "generation_id": "b904c9004e3e4332b7a31d371263bd93",
+    "embedding_space_id": "dcaba3359a50e93e9b55b3ef7106cc57575ccd0e13a3ca2ce607918c13f5b880"
+  },
+  "retrieval": {
+    "mode": "bm25",
+    "top_k": 10
+  },
+  "cases": [
+    {
+      "http_status": 200,
+      "response": {
+        "answer_id": "58027566-b4d4-467b-8745-60207f2e3243",
+        "question": "Quel composant de Spark permet de traiter les données en temps réel ?",
+        "status": "answered",
+        "answer": "Spark Structured Streaming [S1]",
+        "reason": null,
+        "citations": [
+          {
+            "citation_id": "S1",
+            "document_id": "b2c0c8e86438735c8f037d8b87792003166eefcabf0f66aa6c421baa81c9b807",
+            "generation_id": "b904c9004e3e4332b7a31d371263bd93",
+            "chunk_id": "b2c0c8e86438735c8f037d8b87792003166eefcabf0f66aa6c421baa81c9b807:p2:c0",
+            "filename": "spark-synthetique.pdf",
+            "page": 2,
+            "extraction_method": null,
+            "supporting_excerpt": "Spark Structured Streaming permet de traiter les données en temps réel.",
+            "truncated": false
+          }
+        ],
+        "retrieval": {
+          "requested_mode": "bm25",
+          "effective_mode": "bm25",
+          "top_k": 10,
+          "candidate_count": 2,
+          "context_passage_count": 2,
+          "fallback_reason": null,
+          "omitted_ranks": {},
+          "truncated_ranks": [],
+          "estimated_input_tokens": 1362
+        },
+        "generation": {
+          "provider": "ollama",
+          "model": "qwen2.5:3b",
+          "prompt_version": "fr-grounded-v2",
+          "duration_ms": 7842.496,
+          "input_tokens": 290,
+          "output_tokens": 13,
+          "model_load_ms": 4.169,
+          "tokens_per_second": 8.603
+        },
+        "timings": {
+          "snapshot_ms": 0.602,
+          "retrieval_ms": 0.492,
+          "context_ms": 0.164,
+          "parsing_ms": 0.046,
+          "citation_validation_ms": 0.554,
+          "total_ms": 7855.431
+        }
+      }
+    },
+    {
+      "http_status": 200,
+      "response": {
+        "answer_id": "0e8e8c91-902b-4716-ab4a-f706d7ef3ccf",
+        "question": "Quel est le budget annuel en euros du projet Spark ?",
+        "status": "insufficient_evidence",
+        "answer": "Les passages consultés ne suffisent pas pour répondre de manière fiable à cette question.",
+        "reason": "model_abstained",
+        "citations": [],
+        "retrieval": {
+          "requested_mode": "bm25",
+          "effective_mode": "bm25",
+          "top_k": 10,
+          "candidate_count": 2,
+          "context_passage_count": 2,
+          "fallback_reason": null,
+          "omitted_ranks": {},
+          "truncated_ranks": [],
+          "estimated_input_tokens": 1343
+        },
+        "generation": {
+          "provider": "ollama",
+          "model": "qwen2.5:3b",
+          "prompt_version": "fr-grounded-v2",
+          "duration_ms": 3590.695,
+          "input_tokens": 286,
+          "output_tokens": 5,
+          "model_load_ms": 5.545,
+          "tokens_per_second": 9.478
+        },
+        "timings": {
+          "snapshot_ms": 0.71,
+          "retrieval_ms": 0.194,
+          "context_ms": 0.191,
+          "parsing_ms": 0.038,
+          "citation_validation_ms": 0.013,
+          "total_ms": 3592.806
+        }
+      }
+    }
+  ]
+}

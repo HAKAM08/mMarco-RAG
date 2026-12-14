@@ -1,0 +1,21 @@
+{
+  "repository": "unicamp-dl/mmarco",
+  "configuration": "french",
+  "split": "train",
+  "card_revision": "6d039c4638c0ba3e46a9cb7b498b145e7edc6230",
+  "revision": "d2da87d4433168219522a69ef38c30de16bbce80",
+  "shards": [{
+    "path": "french/partial/train/0007.parquet",
+    "bytes": 193969147,
+    "sha256": "eb0f32edf714fe0136bb719680e2b1c730839ae6945da995fb26e24ad8c0ef13"
+  }],
+  "max_transfer_bytes": 205000000,
+  "max_workspace_bytes": 1000000000,
+  "minimum_free_bytes": 2000000000,
+  "sample_rows": 125000,
+  "seed": 42,
+  "sample_method": "Sample zero-based physical row positions uniformly without replacement from one checksum-pinned French training shard. Record every accepted ordinal. Publish in ascending physical order.",
+  "boundary": "quarantined acquisition, original held-out exclusion unverified",
+  "development_targets": [16000, 50000, 100000],
+  "expansion_development_rows_target": 2000
+}

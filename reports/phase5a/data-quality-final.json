@@ -1,0 +1,254 @@
+{
+  "software": {
+    "git_commit": null,
+    "os": "Windows-10-10.0.19045-SP0",
+    "cpu": "Intel(R) Core(TM) i7-4770HQ CPU @ 2.20GHz",
+    "logical_cpus": 8,
+    "python": "3.11.9",
+    "torch": "2.15.0+cpu",
+    "numpy": "2.4.6",
+    "tokenizers": "0.23.3",
+    "torch_threads": 2,
+    "python_hash_seed": null
+  },
+  "train_sha256": "274b7f8e39ca42d37377e1b8f793d647630e516cef6c9c62730ea039f96c6b70",
+  "validation_sha256": "9e4548797ccba38eee2d6a80965b2f9edff98be0590fd8a72991a79fa99d1991",
+  "tokenizer_sha256": "613bbaef4682ee7a6c25e90953ee6dddb260694bc3a932b333625f2388ecc2bd",
+  "initialization_sha256": "4392d79c9f93997313bc5c3a7f17a6492f5be41dfc106f2981a18caf8372182a",
+  "checkpoint_metadata": {
+    "model_args": {
+      "vocab_size": 8000,
+      "pad_id": 0,
+      "embedding_dim": 64,
+      "hidden_dim": 64,
+      "output_dim": 128,
+      "dropout": 0.2
+    },
+    "max_length": 192,
+    "seed": 42,
+    "tokenizer_sha256": "613bbaef4682ee7a6c25e90953ee6dddb260694bc3a932b333625f2388ecc2bd",
+    "best_epoch": 2,
+    "best_val_loss": 1.9039451932907105,
+    "best_val_pairwise_accuracy": 0.722,
+    "source_checkpoint": "checkpoints/v2_extension/encoder_v2_extended_final.pt",
+    "continuation_learning_rate": 0.0001,
+    "continuation_extra_epoch": 4,
+    "v3_variant": "control",
+    "v3_mined_weight": 0.0,
+    "v3_mined_candidates_used": 0,
+    "v3_seed": 44,
+    "v3_learning_rate": 0.0001,
+    "v3_train_sha256": "fbae0d563d1078b765818eb5f8c7387876f378a8d9065356eba7c111e2d3a0b4"
+  },
+  "split_overlap": {
+    "queries": 0,
+    "passages": 0
+  },
+  "training": {
+    "rows": 16000,
+    "unique_exact": {
+      "query": 15470,
+      "positive": 15556,
+      "negative": 3977
+    },
+    "unique_normalized": {
+      "query": 15470,
+      "positive": 15556,
+      "negative": 3977
+    },
+    "repeated_rows_by_field": {
+      "query": 530,
+      "positive": 444,
+      "negative": 12023
+    },
+    "exact_duplicate_triplets": 0,
+    "normalized_duplicate_triplets": 0,
+    "queries_with_multiple_positives": 114,
+    "queries_with_positive_negative_label_conflicts": 0,
+    "passages_in_both_roles_across_queries": 10,
+    "empty_fields": 0,
+    "fields_with_replacement_character": 0,
+    "characters": {
+      "query": {
+        "mean": 42.1746875,
+        "std": 16.221218258113158,
+        "p05": 21.0,
+        "median": 40.0,
+        "p95": 71.0
+      },
+      "positive": {
+        "mean": 409.555625,
+        "std": 166.49522900329418,
+        "p05": 201.0,
+        "median": 364.0,
+        "p95": 731.0
+      },
+      "negative": {
+        "mean": 390.5994375,
+        "std": 158.67791390796512,
+        "p05": 196.0,
+        "median": 351.0,
+        "p95": 704.0
+      }
+    },
+    "token_lengths": {
+      "query": {
+        "mean": 11.131375,
+        "std": 4.069366118866057,
+        "p05": 6.0,
+        "median": 11.0,
+        "p95": 18.0
+      },
+      "positive": {
+        "mean": 109.344625,
+        "std": 44.40893472725252,
+        "p05": 54.0,
+        "median": 98.0,
+        "p95": 194.0
+      },
+      "negative": {
+        "mean": 101.1326875,
+        "std": 41.27993558046504,
+        "p05": 49.0,
+        "median": 91.0,
+        "p95": 184.0
+      }
+    },
+    "truncated_count": {
+      "query": 0,
+      "positive": 851,
+      "negative": 535
+    },
+    "jaccard_query_passage": {
+      "positive": {
+        "mean": 0.08991305631178555,
+        "std": 0.05321140550316316,
+        "p05": 0.023255813953488372,
+        "median": 0.08108108108108109,
+        "p95": 0.18181818181818182
+      },
+      "negative": {
+        "mean": 0.06435299061240549,
+        "std": 0.040746222919071755,
+        "p05": 0.010852402745995438,
+        "median": 0.057971014492753624,
+        "p95": 0.1388888888888889
+      }
+    },
+    "positive_overlap_above_negative": 0.7060625,
+    "seen_bpe_types": 7827,
+    "single_occurrence_types": 27,
+    "types_seen_at_most_five_times": 110,
+    "unknown_tokens": 0,
+    "distinct_text_own_positive_negative_same_prefix": 0
+  },
+  "validation": {
+    "rows": 2000,
+    "unique_exact": {
+      "query": 1954,
+      "positive": 1962,
+      "negative": 477
+    },
+    "unique_normalized": {
+      "query": 1954,
+      "positive": 1962,
+      "negative": 477
+    },
+    "repeated_rows_by_field": {
+      "query": 46,
+      "positive": 38,
+      "negative": 1523
+    },
+    "exact_duplicate_triplets": 0,
+    "normalized_duplicate_triplets": 0,
+    "queries_with_multiple_positives": 10,
+    "queries_with_positive_negative_label_conflicts": 0,
+    "passages_in_both_roles_across_queries": 1,
+    "empty_fields": 0,
+    "fields_with_replacement_character": 0,
+    "characters": {
+      "query": {
+        "mean": 42.114,
+        "std": 16.627958503676872,
+        "p05": 21.0,
+        "median": 39.0,
+        "p95": 73.0
+      },
+      "positive": {
+        "mean": 398.125,
+        "std": 159.12115627722167,
+        "p05": 194.95,
+        "median": 358.0,
+        "p95": 697.0
+      },
+      "negative": {
+        "mean": 401.2685,
+        "std": 161.30897497582086,
+        "p05": 217.0,
+        "median": 358.0,
+        "p95": 717.0
+      }
+    },
+    "token_lengths": {
+      "query": {
+        "mean": 11.2635,
+        "std": 4.168221173354408,
+        "p05": 6.0,
+        "median": 11.0,
+        "p95": 19.0
+      },
+      "positive": {
+        "mean": 107.7875,
+        "std": 43.303294837113725,
+        "p05": 53.0,
+        "median": 97.0,
+        "p95": 192.0
+      },
+      "negative": {
+        "mean": 106.3705,
+        "std": 42.60822960121671,
+        "p05": 57.0,
+        "median": 94.0,
+        "p95": 186.0
+      }
+    },
+    "truncated_count": {
+      "query": 0,
+      "positive": 98,
+      "negative": 84
+    },
+    "jaccard_query_passage": {
+      "positive": {
+        "mean": 0.09012663293157007,
+        "std": 0.05173477936852067,
+        "p05": 0.022702020202020202,
+        "median": 0.08,
+        "p95": 0.18604651162790697
+      },
+      "negative": {
+        "mean": 0.06261587854010192,
+        "std": 0.039821582267028234,
+        "p05": 0.0,
+        "median": 0.05714285714285714,
+        "p95": 0.13636363636363635
+      }
+    },
+    "positive_overlap_above_negative": 0.722,
+    "seen_bpe_types": 7363,
+    "single_occurrence_types": 299,
+    "types_seen_at_most_five_times": 1468,
+    "unknown_tokens": 0,
+    "distinct_text_own_positive_negative_same_prefix": 0
+  },
+  "historical_epoch1_masking": {
+    "batches": 1000,
+    "anchors": 16000,
+    "candidate_pairs": 512000,
+    "known_positive_offdiagonal_p_columns": 0,
+    "known_positive_n_columns_masked": 0,
+    "known_positive_columns_left_as_negative": 0,
+    "batches_with_duplicate_candidate_text": 53,
+    "duplicate_candidate_columns": 55,
+    "anchors_with_repeated_eligible_negative": 848
+  }
+}

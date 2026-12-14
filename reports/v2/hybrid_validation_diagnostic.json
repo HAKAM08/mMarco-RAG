@@ -1,0 +1,33 @@
+{
+  "split": "validation",
+  "queries": 300,
+  "passages": 2438,
+  "bm25_weight": 0.85,
+  "rrf_k": 60,
+  "metrics": {
+    "BiGRU_V2": {
+      "Recall@1": 0.1133,
+      "Recall@5": 0.2533,
+      "MRR@10": 0.1786,
+      "nDCG@10": 0.2126
+    },
+    "BM25": {
+      "Recall@1": 0.64,
+      "Recall@5": 0.8667,
+      "MRR@10": 0.7372,
+      "nDCG@10": 0.7734
+    },
+    "Hybrid_RRF": {
+      "Recall@1": 0.5183,
+      "Recall@5": 0.8333,
+      "MRR@10": 0.6557,
+      "nDCG@10": 0.7149
+    }
+  },
+  "complementarity_at_5": {
+    "both": 75,
+    "bm25_only": 186,
+    "neural_only": 1,
+    "neither": 38
+  }
+}

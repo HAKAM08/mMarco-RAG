@@ -1,0 +1,41 @@
+{
+  "checkpoint": "checkpoints/v7/transformer-compact-s44-control/endpoint.pt",
+  "embedding": {
+    "embedding_space_id": "dfa36e103c777ab7130d044b2b80185e6255b759656529dc9c47d0ebc40edda4",
+    "architecture": "TransformerEncoderV6",
+    "model_version": "v6-research-weights-v1",
+    "checkpoint_sha256": "cfdac9512e3bd2370fc19efe85fef77a7e2d7e9369f1b714911fd4519bb3bccc",
+    "tokenizer_sha256": "613bbaef4682ee7a6c25e90953ee6dddb260694bc3a932b333625f2388ecc2bd",
+    "vocabulary_size": 8000,
+    "max_sequence_length": 192,
+    "dimensions": 128,
+    "token_embedding_width": 64,
+    "hidden_width": 64,
+    "dropout": 0.2,
+    "pad_id": 0,
+    "unk_id": 1,
+    "schema_version": 1,
+    "pooling": "length-masked mean",
+    "normalization": "L2",
+    "similarity": "cosine",
+    "preprocessing_version": "byte-bpe-nfc-case-preserved-prefix-right-pad-v1",
+    "numeric_representation": "float32"
+  },
+  "parameters": 599552,
+  "checkpoint_file_sha256": "4728b5d15906031a83df24595b29c593b1cde5679ae7d883c745a90504099e07",
+  "passage_encode_including_tokenization_seconds": 6.692020000016782,
+  "passages_per_second": 436.78889184322065,
+  "query_encode_including_tokenization": {
+    "samples": 60,
+    "median_ms": 1.2022,
+    "p95_ms": 1.4006
+  },
+  "query_vector_sha256": "94c6d30170dc519111200f613225a0e3e91a2cb4f1d2b86fb2fc3d5b0b57f9e5",
+  "passage_vector_sha256": "67aba06e1329e591836799cfb5da6966c91bd2a62b0947dbf438e001a5741af5",
+  "checkpoint_bytes": 10304541,
+  "peak_process_memory": {
+    "bytes": 522416128,
+    "method": "Windows peak working set for entire benchmark process"
+  },
+  "weights_bytes": 2398208
+}

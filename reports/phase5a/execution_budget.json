@@ -1,0 +1,9 @@
+{
+  "protocol": "phase5a-v1",
+  "decision": "Use 500 updates per matched arm, restarting from V3 Control",
+  "reason": "The first 24-update pilot took 11.227 seconds of training. At that rate two complete 1000-step epochs require about 15.6 minutes training alone, beyond the 12-minute pilot gate.",
+  "total_examples_per_arm": 8000,
+  "sampling": "Same deterministic first 500 batches from the complete 16000-row training split, with full-split positive labels",
+  "checkpoint_selection": "The fixed-budget endpoint is the only trained evaluation checkpoint per arm",
+  "run_ids": ["matched-a", "matched-b"]
+}

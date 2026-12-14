@@ -1,0 +1,44 @@
+{
+  "status": "passed",
+  "manifest_sha256": "017b6817065554ca95703dbba8946c81b2634aa74f60ebf53c451d27916c04be",
+  "checks": {
+    "D16": {
+      "expansion_exact_query_passage_overlap": [
+        0,
+        0
+      ],
+      "expansion_near_matching_rows": 0,
+      "historical_exact_query_passage_overlap": [
+        0,
+        0
+      ],
+      "historical_near_matching_added_rows": 0
+    },
+    "D50": {
+      "expansion_exact_query_passage_overlap": [
+        0,
+        0
+      ],
+      "expansion_near_matching_rows": 0,
+      "historical_exact_query_passage_overlap": [
+        0,
+        0
+      ],
+      "historical_near_matching_added_rows": 0
+    },
+    "D100": {
+      "expansion_exact_query_passage_overlap": [
+        0,
+        0
+      ],
+      "expansion_near_matching_rows": 0,
+      "historical_exact_query_passage_overlap": [
+        0,
+        0
+      ],
+      "historical_near_matching_added_rows": 0
+    }
+  },
+  "legacy_D16_historical_near_matching_rows": 15,
+  "original_heldout_exclusion": "unverified"
+}

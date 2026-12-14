@@ -1,0 +1,501 @@
+{
+  "settings": {
+    "dataset": "frozen-pools",
+    "pool": "D100",
+    "stage": "full",
+    "steps": 6250,
+    "lr": 0.001,
+    "threads": 2,
+    "batch_size": 16,
+    "save_every": 100,
+    "evaluate_every": 250,
+    "temperature": 0.1,
+    "weight_decay": 0.01,
+    "clip": 1.0,
+    "scheduler": null
+  },
+  "seeds": [
+    {
+      "seed": 44,
+      "order_seed": 4242,
+      "dropout_seed": 1044,
+      "metrics": {
+        "bigru endpoint": {
+          "Recall@1": 0.1886,
+          "Recall@3": 0.292,
+          "Recall@5": 0.3405,
+          "Recall@10": 0.4122,
+          "MRR@10": 0.2567,
+          "nDCG@10": 0.293,
+          "Hit@5": 0.3425
+        },
+        "transformer endpoint": {
+          "Recall@1": 0.2699,
+          "Recall@3": 0.3863,
+          "Recall@5": 0.4425,
+          "Recall@10": 0.5196,
+          "MRR@10": 0.3463,
+          "nDCG@10": 0.3868,
+          "Hit@5": 0.445
+        }
+      },
+      "paired_recall5": {
+        "queries": 1717,
+        "mean": 0.10201902543195496,
+        "wins": 331,
+        "losses": 157,
+        "ties": 1229,
+        "paired_query_bootstrap_95": [
+          0.07775189283634246,
+          0.12832702387885844
+        ]
+      }
+    },
+    {
+      "seed": 45,
+      "order_seed": 4243,
+      "dropout_seed": 1045,
+      "metrics": {
+        "bigru endpoint": {
+          "Recall@1": 0.2103,
+          "Recall@3": 0.2938,
+          "Recall@5": 0.3448,
+          "Recall@10": 0.4117,
+          "MRR@10": 0.2713,
+          "nDCG@10": 0.3036,
+          "Hit@5": 0.3471
+        },
+        "transformer endpoint": {
+          "Recall@1": 0.2665,
+          "Recall@3": 0.382,
+          "Recall@5": 0.4334,
+          "Recall@10": 0.4959,
+          "MRR@10": 0.3389,
+          "nDCG@10": 0.376,
+          "Hit@5": 0.4351
+        }
+      },
+      "paired_recall5": {
+        "queries": 1717,
+        "mean": 0.08862356823917687,
+        "wins": 336,
+        "losses": 185,
+        "ties": 1196,
+        "paired_query_bootstrap_95": [
+          0.06183265385362066,
+          0.11444865074742766
+        ]
+      }
+    }
+  ],
+  "metrics_across_seeds": {
+    "bigru endpoint": {
+      "Recall@1": {
+        "mean": 0.19945,
+        "seed_sample_sd": 0.01534421715174808
+      },
+      "Recall@3": {
+        "mean": 0.2929,
+        "seed_sample_sd": 0.0012727922061358025
+      },
+      "Recall@5": {
+        "mean": 0.34265,
+        "seed_sample_sd": 0.0030405591591021333
+      },
+      "Recall@10": {
+        "mean": 0.41195000000000004,
+        "seed_sample_sd": 0.0003535533905932741
+      },
+      "MRR@10": {
+        "mean": 0.264,
+        "seed_sample_sd": 0.010323759005323596
+      },
+      "nDCG@10": {
+        "mean": 0.2983,
+        "seed_sample_sd": 0.007495331880577403
+      },
+      "Hit@5": {
+        "mean": 0.3448,
+        "seed_sample_sd": 0.0032526911934581135
+      }
+    },
+    "transformer endpoint": {
+      "Recall@1": {
+        "mean": 0.2682,
+        "seed_sample_sd": 0.0024041630560342323
+      },
+      "Recall@3": {
+        "mean": 0.38415,
+        "seed_sample_sd": 0.0030405591591021333
+      },
+      "Recall@5": {
+        "mean": 0.43795,
+        "seed_sample_sd": 0.00643467170879758
+      },
+      "Recall@10": {
+        "mean": 0.5077499999999999,
+        "seed_sample_sd": 0.016758430714121135
+      },
+      "MRR@10": {
+        "mean": 0.3426,
+        "seed_sample_sd": 0.005232590180780464
+      },
+      "nDCG@10": {
+        "mean": 0.38139999999999996,
+        "seed_sample_sd": 0.007636753236814697
+      },
+      "Hit@5": {
+        "mean": 0.44005,
+        "seed_sample_sd": 0.007000357133746834
+      }
+    }
+  },
+  "paired_recall5": {
+    "fixed_seeds_paired_query_bootstrap": {
+      "queries": 1717,
+      "mean": 0.09532129683556592,
+      "wins": 479,
+      "losses": 241,
+      "ties": 997,
+      "paired_query_bootstrap_95": [
+        0.07644025431954961,
+        0.1151232770335857
+      ]
+    },
+    "seed_delta_sample_sd": 0.009472018618107507
+  },
+  "compact_minus_bigru": {
+    "settings": {
+      "dataset": "frozen-pools",
+      "pool": "D100",
+      "stage": "full",
+      "steps": 6250,
+      "lr": 0.001,
+      "threads": 2,
+      "batch_size": 16,
+      "save_every": 100,
+      "evaluate_every": 250,
+      "temperature": 0.1,
+      "weight_decay": 0.01,
+      "clip": 1.0,
+      "scheduler": null
+    },
+    "seeds": [
+      {
+        "seed": 44,
+        "order_seed": 4242,
+        "dropout_seed": 1044,
+        "metrics": {
+          "bigru endpoint": {
+            "Recall@1": 0.1886,
+            "Recall@3": 0.292,
+            "Recall@5": 0.3405,
+            "Recall@10": 0.4122,
+            "MRR@10": 0.2567,
+            "nDCG@10": 0.293,
+            "Hit@5": 0.3425
+          },
+          "transformer-compact endpoint": {
+            "Recall@1": 0.209,
+            "Recall@3": 0.3182,
+            "Recall@5": 0.3645,
+            "Recall@10": 0.4294,
+            "MRR@10": 0.2793,
+            "nDCG@10": 0.3142,
+            "Hit@5": 0.3669
+          }
+        },
+        "paired_recall5": {
+          "queries": 1717,
+          "mean": 0.023975927004465155,
+          "wins": 194,
+          "losses": 155,
+          "ties": 1368,
+          "paired_query_bootstrap_95": [
+            0.0020384391380314504,
+            0.04533585711512326
+          ]
+        }
+      },
+      {
+        "seed": 45,
+        "order_seed": 4243,
+        "dropout_seed": 1045,
+        "metrics": {
+          "bigru endpoint": {
+            "Recall@1": 0.2103,
+            "Recall@3": 0.2938,
+            "Recall@5": 0.3448,
+            "Recall@10": 0.4117,
+            "MRR@10": 0.2713,
+            "nDCG@10": 0.3036,
+            "Hit@5": 0.3471
+          },
+          "transformer-compact endpoint": {
+            "Recall@1": 0.2094,
+            "Recall@3": 0.3095,
+            "Recall@5": 0.359,
+            "Recall@10": 0.4319,
+            "MRR@10": 0.2747,
+            "nDCG@10": 0.3116,
+            "Hit@5": 0.3605
+          }
+        },
+        "paired_recall5": {
+          "queries": 1717,
+          "mean": 0.014172005435837702,
+          "wins": 191,
+          "losses": 169,
+          "ties": 1357,
+          "paired_query_bootstrap_95": [
+            -0.008736167734420501,
+            0.03514123471170645
+          ]
+        }
+      }
+    ],
+    "metrics_across_seeds": {
+      "bigru endpoint": {
+        "Recall@1": {
+          "mean": 0.19945,
+          "seed_sample_sd": 0.01534421715174808
+        },
+        "Recall@3": {
+          "mean": 0.2929,
+          "seed_sample_sd": 0.0012727922061358025
+        },
+        "Recall@5": {
+          "mean": 0.34265,
+          "seed_sample_sd": 0.0030405591591021333
+        },
+        "Recall@10": {
+          "mean": 0.41195000000000004,
+          "seed_sample_sd": 0.0003535533905932741
+        },
+        "MRR@10": {
+          "mean": 0.264,
+          "seed_sample_sd": 0.010323759005323596
+        },
+        "nDCG@10": {
+          "mean": 0.2983,
+          "seed_sample_sd": 0.007495331880577403
+        },
+        "Hit@5": {
+          "mean": 0.3448,
+          "seed_sample_sd": 0.0032526911934581135
+        }
+      },
+      "transformer-compact endpoint": {
+        "Recall@1": {
+          "mean": 0.2092,
+          "seed_sample_sd": 0.0002828427124746271
+        },
+        "Recall@3": {
+          "mean": 0.31384999999999996,
+          "seed_sample_sd": 0.006151828996322954
+        },
+        "Recall@5": {
+          "mean": 0.36175,
+          "seed_sample_sd": 0.003889087296526015
+        },
+        "Recall@10": {
+          "mean": 0.43065,
+          "seed_sample_sd": 0.0017677669529663704
+        },
+        "MRR@10": {
+          "mean": 0.277,
+          "seed_sample_sd": 0.0032526911934581135
+        },
+        "nDCG@10": {
+          "mean": 0.31289999999999996,
+          "seed_sample_sd": 0.0018384776310850174
+        },
+        "Hit@5": {
+          "mean": 0.3637,
+          "seed_sample_sd": 0.004525483399593916
+        }
+      }
+    },
+    "paired_recall5": {
+      "fixed_seeds_paired_query_bootstrap": {
+        "queries": 1717,
+        "mean": 0.019073966220151426,
+        "wins": 299,
+        "losses": 260,
+        "ties": 1158,
+        "paired_query_bootstrap_95": [
+          0.0027142787808192587,
+          0.03480270821199765
+        ]
+      },
+      "seed_delta_sample_sd": 0.006932419423397525
+    }
+  },
+  "compact_minus_transformer": {
+    "settings": {
+      "dataset": "frozen-pools",
+      "pool": "D100",
+      "stage": "full",
+      "steps": 6250,
+      "lr": 0.001,
+      "threads": 2,
+      "batch_size": 16,
+      "save_every": 100,
+      "evaluate_every": 250,
+      "temperature": 0.1,
+      "weight_decay": 0.01,
+      "clip": 1.0,
+      "scheduler": null
+    },
+    "seeds": [
+      {
+        "seed": 44,
+        "order_seed": 4242,
+        "dropout_seed": 1044,
+        "metrics": {
+          "transformer endpoint": {
+            "Recall@1": 0.2699,
+            "Recall@3": 0.3863,
+            "Recall@5": 0.4425,
+            "Recall@10": 0.5196,
+            "MRR@10": 0.3463,
+            "nDCG@10": 0.3868,
+            "Hit@5": 0.445
+          },
+          "transformer-compact endpoint": {
+            "Recall@1": 0.209,
+            "Recall@3": 0.3182,
+            "Recall@5": 0.3645,
+            "Recall@10": 0.4294,
+            "MRR@10": 0.2793,
+            "nDCG@10": 0.3142,
+            "Hit@5": 0.3669
+          }
+        },
+        "paired_recall5": {
+          "queries": 1717,
+          "mean": -0.07804309842748981,
+          "wins": 167,
+          "losses": 302,
+          "ties": 1248,
+          "paired_query_bootstrap_95": [
+            -0.10192923704135119,
+            -0.053858474082702466
+          ]
+        }
+      },
+      {
+        "seed": 45,
+        "order_seed": 4243,
+        "dropout_seed": 1045,
+        "metrics": {
+          "transformer endpoint": {
+            "Recall@1": 0.2665,
+            "Recall@3": 0.382,
+            "Recall@5": 0.4334,
+            "Recall@10": 0.4959,
+            "MRR@10": 0.3389,
+            "nDCG@10": 0.376,
+            "Hit@5": 0.4351
+          },
+          "transformer-compact endpoint": {
+            "Recall@1": 0.2094,
+            "Recall@3": 0.3095,
+            "Recall@5": 0.359,
+            "Recall@10": 0.4319,
+            "MRR@10": 0.2747,
+            "nDCG@10": 0.3116,
+            "Hit@5": 0.3605
+          }
+        },
+        "paired_recall5": {
+          "queries": 1717,
+          "mean": -0.07445156280333916,
+          "wins": 179,
+          "losses": 309,
+          "ties": 1229,
+          "paired_query_bootstrap_95": [
+            -0.10047078237235489,
+            -0.050669772859638904
+          ]
+        }
+      }
+    ],
+    "metrics_across_seeds": {
+      "transformer endpoint": {
+        "Recall@1": {
+          "mean": 0.2682,
+          "seed_sample_sd": 0.0024041630560342323
+        },
+        "Recall@3": {
+          "mean": 0.38415,
+          "seed_sample_sd": 0.0030405591591021333
+        },
+        "Recall@5": {
+          "mean": 0.43795,
+          "seed_sample_sd": 0.00643467170879758
+        },
+        "Recall@10": {
+          "mean": 0.5077499999999999,
+          "seed_sample_sd": 0.016758430714121135
+        },
+        "MRR@10": {
+          "mean": 0.3426,
+          "seed_sample_sd": 0.005232590180780464
+        },
+        "nDCG@10": {
+          "mean": 0.38139999999999996,
+          "seed_sample_sd": 0.007636753236814697
+        },
+        "Hit@5": {
+          "mean": 0.44005,
+          "seed_sample_sd": 0.007000357133746834
+        }
+      },
+      "transformer-compact endpoint": {
+        "Recall@1": {
+          "mean": 0.2092,
+          "seed_sample_sd": 0.0002828427124746271
+        },
+        "Recall@3": {
+          "mean": 0.31384999999999996,
+          "seed_sample_sd": 0.006151828996322954
+        },
+        "Recall@5": {
+          "mean": 0.36175,
+          "seed_sample_sd": 0.003889087296526015
+        },
+        "Recall@10": {
+          "mean": 0.43065,
+          "seed_sample_sd": 0.0017677669529663704
+        },
+        "MRR@10": {
+          "mean": 0.277,
+          "seed_sample_sd": 0.0032526911934581135
+        },
+        "nDCG@10": {
+          "mean": 0.31289999999999996,
+          "seed_sample_sd": 0.0018384776310850174
+        },
+        "Hit@5": {
+          "mean": 0.3637,
+          "seed_sample_sd": 0.004525483399593916
+        }
+      }
+    },
+    "paired_recall5": {
+      "fixed_seeds_paired_query_bootstrap": {
+        "queries": 1717,
+        "mean": -0.07624733061541447,
+        "wins": 241,
+        "losses": 442,
+        "ties": 1034,
+        "paired_query_bootstrap_95": [
+          -0.09410794020578528,
+          -0.058677926616191034
+        ]
+      },
+      "seed_delta_sample_sd": 0.0025395991947099873
+    }
+  }
+}

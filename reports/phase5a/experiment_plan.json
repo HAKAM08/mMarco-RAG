@@ -1,0 +1,13 @@
+{
+  "protocol": "phase5a-v1",
+  "inputs": ["data/processed/v2/train.jsonl", "data/processed/v2/validation.jsonl", "models/v2/tokenizer.json", "checkpoints/v3/control_best.pt"],
+  "initialization": "V3 Control weights, new AdamW state",
+  "arms": {"A": "historical V3 Control multi-positive loss", "B": "same relevance masks, equal weight per normalized passage via log-mean-exp over repeated eligible columns"},
+  "training": {"seed": 44, "epochs": 1, "batch_size": 16, "threads": 2, "learning_rate": 0.0001, "temperature": 0.1, "weight_decay": 0.01, "gradient_clip": 1.0, "scheduler": null},
+  "pilot": {"steps_per_arm": 24, "restart_from_initial_weights_for_full_experiment": true},
+  "full_experiment_policy": "Attempt one complete epoch per arm if the pilot extrapolates to at most 12 minutes total and resources remain available. Otherwise cap both arms at the same recorded update count.",
+  "selection": "Evaluate at step 0 and at the fixed endpoint. Rank trained candidates by Recall@5, MRR@10, nDCG@10 in that order. Compare with step 0 separately.",
+  "evaluation": {"seed": 42, "selection_queries": 300, "supplementary": "Evaluate frozen endpoint checkpoints on the other 1654 validation queries", "bootstrap": 2000, "secondary": "Phase 4 synthetic benchmark"},
+  "negative_sampling_ablation": "Defer C and D until the matched A/B comparison and collision audit justify a specific change. V3 already compared weak mined candidates.",
+  "promotion": "None. A one-seed development result is exploratory; require supplementary consistency, additional seeds and real document judgments before considering serving changes."
+}
